@@ -725,14 +725,14 @@ delivering personalized messages at scale."</code></pre></div>
 <h2 id="section-4" class="section-title"><span class="section-number">4.</span> Требования</h2>
 
 <ul class="content-list">
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-41099" class="checklist-checkbox" > <span class="checklist-text">Определение в первых 100 словах</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-61239" class="checklist-checkbox" > <span class="checklist-text">Минимум 5 визуализаций</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-19424" class="checklist-checkbox" > <span class="checklist-text">2-3 реальных кейса с цифрами</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-25078" class="checklist-checkbox" > <span class="checklist-text">FAQ Schema разметка</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-99537" class="checklist-checkbox" > <span class="checklist-text">Article Schema</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-49818" class="checklist-checkbox" > <span class="checklist-text">Внутренние ссылки на релевантные статьи</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-6543" class="checklist-checkbox" > <span class="checklist-text">Дата публикации: 2026</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-61286" class="checklist-checkbox" > <span class="checklist-text">Автор с биографией</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-30272" class="checklist-checkbox" > <span class="checklist-text">Определение в первых 100 словах</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-32045" class="checklist-checkbox" > <span class="checklist-text">Минимум 5 визуализаций</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-64566" class="checklist-checkbox" > <span class="checklist-text">2-3 реальных кейса с цифрами</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-44058" class="checklist-checkbox" > <span class="checklist-text">FAQ Schema разметка</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-41586" class="checklist-checkbox" > <span class="checklist-text">Article Schema</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-29833" class="checklist-checkbox" > <span class="checklist-text">Внутренние ссылки на релевантные статьи</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-38484" class="checklist-checkbox" > <span class="checklist-text">Дата публикации: 2026</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-57603" class="checklist-checkbox" > <span class="checklist-text">Автор с биографией</span></label></li>
 </ul>
 <p><div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">**Результат реализации (через 3 месяца):**
 
@@ -806,7 +806,43 @@ delivering personalized messages at scale."</code></pre></div>
 
 ---
 
-## 3. Контент-план
+## 3. Search Experience Optimization (SXO)
+
+**Search Experience Optimization (SXO)** устраняет разрыв между техническим SEO и пользовательским опытом (UX). Это ответ на частый вопрос: *"Почему моя страница идеально оптимизирована (95/100 по SEO), но не ранжируется?"*
+
+Главная причина — **Page-Type Mismatch (несоответствие типа страницы)**. 
+
+### Концепция SERP Consensus (Консенсус выдачи)
+Google ранжирует страницы на основе того, что пользователи хотят видеть по конкретному запросу. 
+Если по запросу `email marketing software` Google показывает:
+- 8 рейтингов/сравнений (Listicles)
+- 2 лендинга продуктов
+- 0 блог-статей
+
+**Вывод:** Если вы напишете идеальную обучающую блог-статью на 5000 слов, она **никогда** не выйдет в топ. Google ожидает другой формат.
+
+### Как рассчитать SXO Gap
+1. Соберите топ-10 результатов.
+2. Классифицируйте каждую страницу (Product, Blog, Category, Tool, Comparison).
+3. Определите доминирующий тип (например, &gt;60% — это Comparison).
+4. Сравните с типом вашей страницы.
+   - **CRITICAL MISMATCH:** Ваша страница — блог, выдача ждет категорию товаров. (Действие: менять тип страницы).
+   - **HIGH MISMATCH:** Ваша страница — лендинг, выдача ждет калькулятор. (Действие: встроить инструмент).
+   - **ALIGNED:** Типы совпадают. Переходите к анализу контента.
+
+### User Stories на основе SERP-сигналов
+Для SXO мы извлекаем "боли" пользователей прямо из выдачи (блоки People Also Ask и тексты рекламных объявлений).
+
+**Пример формирования User Story:**
+- *Сигнал из рекламы:* "Setup in 5 minutes, no coding"
+- *Сигнал из PAA:* "Is email marketing automation hard to learn?"
+- **User Story:** "Как маркетолог без опыта в IT, я хочу настроить автоматизацию быстро, потому что боюсь сложных интерфейсов, но меня останавливает страх сломать текущую базу."
+
+*Решение в контенте:* Добавить блок "Интеграция за 5 минут: не требует кода" с визуальными скриншотами.
+
+---
+
+## 4. Контент-план
 
 **Контент-план** — документ, планирующий создание и публикацию контента на определённый период.
 
@@ -835,7 +871,7 @@ delivering personalized messages at scale."</code></pre></div>
 
 ---
 
-## 4. Content Decay (Деградация контента)
+## 5. Content Decay (Деградация контента)
 
 **Content Decay** — постепенная потеря трафика и позиций ранее успешным контентом.
 
@@ -1155,7 +1191,7 @@ delivering personalized messages at scale."</code></pre></div>
 
 ---
 
-## 5. Контент-аудит и Pruning
+## 6. Контент-аудит и Pruning
 
 ### Что такое Content Pruning
 
@@ -1415,31 +1451,31 @@ Google оценивает сайт целиком, а не только стра
 
 <h2 id="section-11" class="section-title"><span class="section-number">11.</span> Delete (152 pages)</h2>
 <ul class="content-list">
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-14264" class="checklist-checkbox" > <span class="checklist-text">Удалить страницы</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-56580" class="checklist-checkbox" > <span class="checklist-text">Настроить 404/410</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-60081" class="checklist-checkbox" > <span class="checklist-text">Удалить из sitemap</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-5647" class="checklist-checkbox" > <span class="checklist-text">Срок: 2 недели</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-90561" class="checklist-checkbox" > <span class="checklist-text">Удалить страницы</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-15965" class="checklist-checkbox" > <span class="checklist-text">Настроить 404/410</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-45583" class="checklist-checkbox" > <span class="checklist-text">Удалить из sitemap</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-47287" class="checklist-checkbox" > <span class="checklist-text">Срок: 2 недели</span></label></li>
 
 </ul>
 <h2 id="section-12" class="section-title"><span class="section-number">12.</span> Consolidate (142 → 47 pages)</h2>
 <ul class="content-list">
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-83997" class="checklist-checkbox" > <span class="checklist-text">Группа 1: Email subjects (5 → 1)</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-56255" class="checklist-checkbox" > <span class="checklist-text">Группа 2: SEO tools (8 → 2)</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-94080" class="checklist-checkbox" > <span class="checklist-text">...</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-78682" class="checklist-checkbox" > <span class="checklist-text">Срок: 6 недель</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-84194" class="checklist-checkbox" > <span class="checklist-text">Группа 1: Email subjects (5 → 1)</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-59665" class="checklist-checkbox" > <span class="checklist-text">Группа 2: SEO tools (8 → 2)</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-78897" class="checklist-checkbox" > <span class="checklist-text">...</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-96038" class="checklist-checkbox" > <span class="checklist-text">Срок: 6 недель</span></label></li>
 
 </ul>
 <h2 id="section-13" class="section-title"><span class="section-number">13.</span> Update (67 pages)</h2>
 <ul class="content-list">
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-64554" class="checklist-checkbox" > <span class="checklist-text">Приоритет 1: 20 страниц (2 недели)</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-33238" class="checklist-checkbox" > <span class="checklist-text">Приоритет 2: 47 страниц (6 недель)</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-570" class="checklist-checkbox" > <span class="checklist-text">Срок: 8 недель</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-63532" class="checklist-checkbox" > <span class="checklist-text">Приоритет 1: 20 страниц (2 недели)</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-59500" class="checklist-checkbox" > <span class="checklist-text">Приоритет 2: 47 страниц (6 недель)</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-95948" class="checklist-checkbox" > <span class="checklist-text">Срок: 8 недель</span></label></li>
 
 </ul>
 <h2 id="section-14" class="section-title"><span class="section-number">14.</span> Keep (89 pages)</h2>
 <ul class="content-list">
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-48624" class="checklist-checkbox" > <span class="checklist-text">Создать график обновлений</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-76624" class="checklist-checkbox" > <span class="checklist-text">Мониторинг метрик</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-96966" class="checklist-checkbox" > <span class="checklist-text">Создать график обновлений</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-44500" class="checklist-checkbox" > <span class="checklist-text">Мониторинг метрик</span></label></li>
 </ul>
 <p><div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">### Инструменты для Content Audit
 
@@ -1494,15 +1530,15 @@ Google оценивает сайт целиком, а не только стра
 <h3 class="subsection-title">Практический чек-лист статьи перед публикацией</h3>
 
 <ul class="content-list">
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-75119" class="checklist-checkbox" > <span class="checklist-text">Интент соответствует формату и структуре страницы?</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-40364" class="checklist-checkbox" > <span class="checklist-text">В тексте есть уникальный опыт/данные?</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-94975" class="checklist-checkbox" > <span class="checklist-text">Есть чёткие ответы на основные вопросы?</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-48763" class="checklist-checkbox" > <span class="checklist-text">Заполнены Title, H1, Meta Description?</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-89615" class="checklist-checkbox" > <span class="checklist-text">Добавлены Schema-разметка (Article, FAQ)?</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-42338" class="checklist-checkbox" > <span class="checklist-text">Проставлены внутренние ссылки на связанный контент?</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-62302" class="checklist-checkbox" > <span class="checklist-text">Есть профиль автора с регалиями?</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-67654" class="checklist-checkbox" > <span class="checklist-text">Добавлена дата публикации и обновления?</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-55595" class="checklist-checkbox" > <span class="checklist-text">Контент проверен фактически?</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-3076" class="checklist-checkbox" > <span class="checklist-text">Интент соответствует формату и структуре страницы?</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-45988" class="checklist-checkbox" > <span class="checklist-text">В тексте есть уникальный опыт/данные?</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-18008" class="checklist-checkbox" > <span class="checklist-text">Есть чёткие ответы на основные вопросы?</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-49198" class="checklist-checkbox" > <span class="checklist-text">Заполнены Title, H1, Meta Description?</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-17592" class="checklist-checkbox" > <span class="checklist-text">Добавлены Schema-разметка (Article, FAQ)?</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-15876" class="checklist-checkbox" > <span class="checklist-text">Проставлены внутренние ссылки на связанный контент?</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-79497" class="checklist-checkbox" > <span class="checklist-text">Есть профиль автора с регалиями?</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-51790" class="checklist-checkbox" > <span class="checklist-text">Добавлена дата публикации и обновления?</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-67414" class="checklist-checkbox" > <span class="checklist-text">Контент проверен фактически?</span></label></li>
 
 </ul>
 <hr class="section-divider">
@@ -1516,25 +1552,25 @@ Google оценивает сайт целиком, а не только стра
 <h2 id="checklist" class="section-title checklist-title"><span class="section-icon">✓</span> Чек-лист знаний модуля</h2>
 
 <ul class="content-list">
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-79004" class="checklist-checkbox" > <span class="checklist-text">Понимаю эволюцию SERP и новые метрики 2026 (SOV, Coverage).</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-95943" class="checklist-checkbox" > <span class="checklist-text">Умею рассчитать Share of Voice и SERP Feature Coverage.</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-81548" class="checklist-checkbox" > <span class="checklist-text">Умею проводить детальный SERP-анализ перед созданием контента.</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-31859" class="checklist-checkbox" > <span class="checklist-text">Знаю, как анализировать топ-10 конкурентов (7 параметров).</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-91914" class="checklist-checkbox" > <span class="checklist-text">Умею создать контент-бриф на основе SERP-анализа.</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-26472" class="checklist-checkbox" > <span class="checklist-text">Знаю, как составить контент-план с приоритизацией.</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-59468" class="checklist-checkbox" > <span class="checklist-text">Понимаю, что такое Content Decay и 5 причин его возникновения.</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-53552" class="checklist-checkbox" > <span class="checklist-text">Умею обнаружить Content Decay через GSC и GA4.</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-12211" class="checklist-checkbox" > <span class="checklist-text">Знаю формулу Priority Score для приоритизации восстановления.</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-44881" class="checklist-checkbox" > <span class="checklist-text">Умею провести восстановление статьи с измеримыми результатами.</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-4181" class="checklist-checkbox" > <span class="checklist-text">Знаю, как автоматизировать мониторинг Content Decay через Python.</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-24522" class="checklist-checkbox" > <span class="checklist-text">Понимаю, что такое Content Pruning и когда его применять.</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-84737" class="checklist-checkbox" > <span class="checklist-text">Умею классифицировать страницы (Keep/Update/Consolidate/Delete).</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-38034" class="checklist-checkbox" > <span class="checklist-text">Знаю формулу Content Score для классификации.</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-27290" class="checklist-checkbox" > <span class="checklist-text">Умею провести консолидацию нескольких страниц в одну.</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-31000" class="checklist-checkbox" > <span class="checklist-text">Понимаю влияние Helpful Content System на Pruning.</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-52475" class="checklist-checkbox" > <span class="checklist-text">Знаю, как измерить ROI от Content Decay восстановления.</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-76345" class="checklist-checkbox" > <span class="checklist-text">Умею создать план Content Pruning для 400+ страниц.</span></label></li>
-<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-4845" class="checklist-checkbox" > <span class="checklist-text">Понимаю требования к AI-ready контенту.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-63493" class="checklist-checkbox" > <span class="checklist-text">Понимаю эволюцию SERP и новые метрики 2026 (SOV, Coverage).</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-9873" class="checklist-checkbox" > <span class="checklist-text">Умею рассчитать Share of Voice и SERP Feature Coverage.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-96623" class="checklist-checkbox" > <span class="checklist-text">Умею проводить детальный SERP-анализ перед созданием контента.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-96547" class="checklist-checkbox" > <span class="checklist-text">Знаю, как анализировать топ-10 конкурентов (7 параметров).</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-17178" class="checklist-checkbox" > <span class="checklist-text">Умею создать контент-бриф на основе SERP-анализа.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-5260" class="checklist-checkbox" > <span class="checklist-text">Знаю, как составить контент-план с приоритизацией.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-98437" class="checklist-checkbox" > <span class="checklist-text">Понимаю, что такое Content Decay и 5 причин его возникновения.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-15881" class="checklist-checkbox" > <span class="checklist-text">Умею обнаружить Content Decay через GSC и GA4.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-75763" class="checklist-checkbox" > <span class="checklist-text">Знаю формулу Priority Score для приоритизации восстановления.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-12280" class="checklist-checkbox" > <span class="checklist-text">Умею провести восстановление статьи с измеримыми результатами.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-86426" class="checklist-checkbox" > <span class="checklist-text">Знаю, как автоматизировать мониторинг Content Decay через Python.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-38379" class="checklist-checkbox" > <span class="checklist-text">Понимаю, что такое Content Pruning и когда его применять.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-54485" class="checklist-checkbox" > <span class="checklist-text">Умею классифицировать страницы (Keep/Update/Consolidate/Delete).</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-90070" class="checklist-checkbox" > <span class="checklist-text">Знаю формулу Content Score для классификации.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-87279" class="checklist-checkbox" > <span class="checklist-text">Умею провести консолидацию нескольких страниц в одну.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-26139" class="checklist-checkbox" > <span class="checklist-text">Понимаю влияние Helpful Content System на Pruning.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-66346" class="checklist-checkbox" > <span class="checklist-text">Знаю, как измерить ROI от Content Decay восстановления.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-82999" class="checklist-checkbox" > <span class="checklist-text">Умею создать план Content Pruning для 400+ страниц.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-03-77398" class="checklist-checkbox" > <span class="checklist-text">Понимаю требования к AI-ready контенту.</span></label></li>
 
 </ul>
 <hr class="section-divider">
