@@ -1,0 +1,1244 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Модуль P-Sen: Senior Практика — Practice SEO</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+    <div class="app-layout">
+        <aside class="app-sidebar">
+            <div class="sidebar-logo"><h3>SEO Курс</h3><span class="logo-sub">Junior • Middle • Senior</span></div><nav class="sidebar-nav"><a href="../index.html" class="sidebar-link "><span class="link-icon">📊</span> <span class="link-text">Дашборд курса</span></a><div class="nav-divider">JUNIOR МОДУЛИ</div>
+            <a href="../Junior/Pre-Junior_Основы_Интернета.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Junior</span>
+            </a>
+            <div class="nav-divider">MIDDLE МОДУЛИ</div>
+            <a href="../Middle/M-01_Технический_аудит.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Middle</span>
+            </a>
+            <div class="nav-divider">SENIOR МОДУЛИ</div>
+            <a href="../Senior/S-01_Переход_от_специалиста_к_лидеру.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Senior</span>
+            </a>
+            <div class="nav-divider">PRACTICE МОДУЛИ</div>
+                <a href="../Practice/Junior_Practice.html" class="sidebar-link " data-module-id="P-Jun">
+                    <span class="link-icon-num">P-Jun</span>
+                    <div class="link-details">
+                        <span class="link-title">Junior Практика</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 15-20 ч</span>
+                            <span class="link-progress-badge" id="badge-P-Jun">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Practice/Middle_Practice.html" class="sidebar-link " data-module-id="P-Mid">
+                    <span class="link-icon-num">P-Mid</span>
+                    <div class="link-details">
+                        <span class="link-title">Middle Практика</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 20-30 ч</span>
+                            <span class="link-progress-badge" id="badge-P-Mid">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Practice/Senior_Practice.html" class="sidebar-link active" data-module-id="P-Sen">
+                    <span class="link-icon-num">P-Sen</span>
+                    <div class="link-details">
+                        <span class="link-title">Senior Практика</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 30-40 ч</span>
+                            <span class="link-progress-badge" id="badge-P-Sen">0%</span>
+                        </div>
+                    </div>
+                </a>
+                <div class="nav-divider">TOOLS МОДУЛИ</div>
+            <a href="../Tools/Python_Scripts.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Tools</span>
+            </a>
+            </nav>
+    <div class="sidebar-footer">
+        <button id="theme-toggle-btn" class="theme-toggle-btn" onclick="toggleTheme()">
+            <span class="theme-icon-dark">🌙 Тёмная тема</span>
+            <span class="theme-icon-light">☀️ Светлая тема Apple</span>
+        </button>
+    </div>
+    
+        </aside>
+        <div class="main-wrapper">
+                        <header class="app-header">
+                <button class="mobile-nav-toggle" id="mobile-toggle" onclick="toggleMobileSidebar()">
+                    <span></span><span></span><span></span>
+                </button>
+                <div class="header-breadcrumbs">
+                    <a href="../index.html" class="crumb-link">Главная</a> <span class="crumb-separator">/</span>
+                    <span class="crumb">Practice</span> <span class="crumb-separator">/</span>
+                    <span class="crumb active">Senior Практика</span>
+                </div>
+                
+                <div class="header-search-container">
+                    <input type="text" id="global-search" placeholder="Поиск по курсу..." autocomplete="off">
+                    <div id="search-results" class="search-results-dropdown hidden"></div>
+                </div>
+
+                <button class="theme-toggle" id="theme-toggle" onclick="toggleTheme()" aria-label="Сменить тему">
+                    <span class="theme-icon light-icon">🌙</span>
+                    <span class="theme-icon dark-icon">☀️</span>
+                </button>
+            </header>
+            <div class="content-layout">
+                <main class="reading-pane">
+                    <article class="module-content">
+                        <h1 class="main-title">Практика: SEO Senior / Team Lead — Задания и артефакты</h1>
+
+<div class="callout callout-success"><div class="callout-header"><span class="callout-icon">🏆</span> <span class="callout-title">Результат</span></div><div class="callout-body">Senior-уровень — это не «больше теории», а <strong>управленческие и стратегические артефакты</strong>.<br>Каждое задание производит документ или процесс, который реально применяется в команде/компании.<br>Формат кейса: <strong>Контекст → Решение → Внедрение → Результат (метрики)</strong>.</div></div>
+
+<hr class="section-divider">
+
+<h2 id="section-1" class="section-title"><span class="section-number">1.</span> 🟣 Практика к Модулю S-01: Переход от специалиста к лидеру</h2>
+
+<h3 class="subsection-title">Задание S1.1 — План первых 90 дней Team Lead</h3>
+
+<p><strong>Контекст:</strong> Вы получили оффер на позицию SEO Team Lead в компании, где раньше работали как Senior IC. Команда — 4 человека, процессы фрагментарные.</p>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Опишите гипотетическую (или реальную) компанию: индустрия, размер, текущее состояние SEO.</li>
+<li>Составьте план первых 90 дней по фазам:</li>
+</ol>
+<ul class="content-list">
+<li>Дни 1–30: Listen & Learn (стейкхолдеры, команда, текущие процессы, метрики).</li>
+<li>Дни 31–60: Diagnose & Align (приоритеты, gaps, quick wins).</li>
+<li>Дни 61–90: Plan & Execute (стратегия, OKR, первые видимые результаты).</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Зафиксируйте: что делегируете, что оставляете на себе, какие risk areas.</li>
+<li>Подготовьте чек-лист «отказ от привычек IC»: список из 10 задач, которые вы перестанете делать сами.</li>
+
+</ol>
+<p><strong>Артефакт в портфолио:</strong></p>
+<ul class="content-list">
+<li><strong>90-Day Plan документ</strong> (5–7 страниц) с таблицами и метриками успеха для каждой фазы.</li>
+<li><strong>Stakeholder Map</strong>: 8–15 ключевых людей × (роль / влияние / интерес / стратегия коммуникации).</li>
+<li><strong>Delegation Matrix</strong>: список задач, которые вы делегируете (кому / когда / как контролируете).</li>
+
+</ul>
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание S1.2 — Личный анти-pattern журнал</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>В течение 2 недель ведите журнал: каждый раз, когда вы делаете задачу, которую <em>должны</em> были делегировать — записывайте.</li>
+<li>Анализируйте: почему вы сделали сами? Страх, недоверие, синдром «быстрее самому»?</li>
+<li>Сформулируйте 5 «триггеров возврата в IC-режим» и анти-стратегии для каждого.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Личный документ «My IC-to-Lead Anti-Patterns» (1–2 страницы). Использовать на 1-on-1 с ментором/коучем.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-2" class="section-title"><span class="section-number">2.</span> 🟣 Практика к Модулю S-02: Найм и развитие SEO-команды</h2>
+
+<h3 class="subsection-title">Задание S2.1 — Полный найм-пакет под одну роль</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Выберите конкретную роль для найма: Middle SEO Specialist / Senior Technical SEO / Content SEO Lead.</li>
+<li>Создайте пакет документов под эту роль:</li>
+</ol>
+<ul class="content-list">
+<li><strong>Job Description</strong> (1 страница): миссия роли, ответственности, требования, что компания даёт.</li>
+<li><strong>Hiring Scorecard</strong>: 8–12 критериев × шкала 1–5 × вес × минимальный порог.</li>
+<li><strong>Interview Guide на 4 этапа</strong>: HR-скрининг, технический скрининг, кейс-интервью (с готовым кейсом), финал с CEO/CMO.</li>
+<li><strong>Take-home assignment</strong> (если применимо): техзадание на 2–4 часа + критерии оценки.</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Опишите целевой портрет ICP-кандидата: где работает сейчас, чем недоволен, что вы предложите как уникальный pull-фактор.</li>
+
+</ol>
+<p><strong>Артефакт в портфолио:</strong> Hiring Kit (всё в одном Notion/Google Doc, 10–15 страниц).</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание S2.2 — Карьерная лестница SEO-команды</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Постройте Career Ladder на 5 уровней: Junior → Middle → Senior → Lead → Principal/Head.</li>
+<li>Для каждого уровня опишите по 5 измерений: Hard Skills / Soft Skills / Impact / Autonomy / Leadership.</li>
+<li>Зафиксируйте критерии перехода (что должно быть продемонстрировано для повышения).</li>
+<li>Привяжите к диапазонам компенсации (используйте levels.fyi / GlassDoor для бенчмарков).</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Career Ladder Document (3–5 страниц, таблица в Notion/Coda). Использовать для performance review и 1-on-1.</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание S2.3 — Performance Review кейс</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Выберите 3 гипотетических профиля сотрудника:</li>
+</ol>
+<ul class="content-list">
+<li>High performer, готов к повышению.</li>
+<li>Average performer, плато.</li>
+<li>Underperformer, требует PIP (Performance Improvement Plan).</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Для каждого напишите формальный Performance Review (используйте шаблон из S-02).</li>
+<li>Подготовьте «скрипт сложного разговора» для underperformer'а: открытие, формулировка проблем, PIP-план, follow-up.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> 3 Performance Review документа + 1 PIP-кейс с скриптом.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-3" class="section-title"><span class="section-number">3.</span> 🟣 Практика к Модулю S-03: Управление командой и процессами</h2>
+
+<h3 class="subsection-title">Задание S3.1 — OKR на квартал для SEO-команды</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Выберите проект/компанию (реальный или гипотетический).</li>
+<li>Сформулируйте 3 Objectives (качественные, мотивирующие) на квартал.</li>
+<li>Под каждый Objective — 3–5 Key Results (измеримые, амбициозные, 70% confidence).</li>
+<li>Привяжите OKR команды к OKR компании (пример: «Q3 GMV +20%» → «SEO органический revenue +35%»).</li>
+<li>Распределите ownership KR-ов по членам команды.</li>
+
+</ol>
+<p><strong>Артефакт в портфолио:</strong> OKR Document (Notion / Google Doc, 2–3 страницы):</p>
+
+<div class="table-container"><table><thead><tr><th>Objective</th><th>Key Result</th><th>Метрика</th><th>Baseline</th><th>Target</th><th>Owner</th><th>Confidence</th></tr></thead><tbody><tr><td>…</td><td>…</td><td>…</td><td>…</td><td>…</td><td>…</td><td>…</td></tr></tbody></table></div>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание S3.2 — SOP (Standard Operating Procedure)</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Выберите 1 повторяющийся процесс в SEO-команде: технический аудит / публикация контента / link prospecting / on-page оптимизация / monthly reporting.</li>
+<li>Документируйте процесс по структуре:</li>
+</ol>
+<ul class="content-list">
+<li>Цель и контекст (когда запускается, кто триггерит).</li>
+<li>Roles & RACI.</li>
+<li>Шаги (numbered, каждый с input / action / output).</li>
+<li>Чек-листы качества.</li>
+<li>Инструменты и шаблоны.</li>
+<li>Критерии готовности (Definition of Done).</li>
+<li>Метрики процесса (cycle time, quality rate).</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Протестируйте: дайте SOP человеку, не знакомому с процессом — он должен выполнить без вопросов.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> SOP-документ (5–10 страниц) + видео walkthrough на 5 минут (опционально).</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание S3.3 — Cross-functional collaboration framework</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Опишите 3 кросс-функциональных интерфейса SEO-команды: с Dev / с Content / с Product/Design.</li>
+<li>Для каждого зафиксируйте:</li>
+</ol>
+<ul class="content-list">
+<li>Текущие points of friction (что ломается чаще всего).</li>
+<li>SLA: время ответа, время реализации.</li>
+<li>Каналы коммуникации (Slack / Jira / weekly sync).</li>
+<li>Эскалационный путь.</li>
+<li>Метрики здоровья отношений.</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Опишите 1 конкретный конфликтный кейс и playbook его разрешения.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Cross-Team Collaboration Framework (3–5 страниц).</p>
+
+<hr class="section-divider">
+
+<h2 id="section-4" class="section-title"><span class="section-number">4.</span> 🟣 Практика к Модулю S-04: Коммуникация и влияние</h2>
+
+<h3 class="subsection-title">Задание S4.1 — Executive Presentation для CEO</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Подготовьте 15-слайдовую презентацию SEO-стратегии для CEO/CMO на год.</li>
+<li>Структура:</li>
+</ol>
+<ul class="content-list">
+<li>Slide 1: Executive Summary (1 слайд, 3 bullet point).</li>
+<li>Slides 2–3: Where We Are (текущее состояние, бенчмарки).</li>
+<li>Slides 4–5: Market Opportunity (TAM, конкуренты, gaps).</li>
+<li>Slides 6–9: Strategy (3 ключевые ставки + обоснование).</li>
+<li>Slides 10–11: Roadmap (4 квартала).</li>
+<li>Slide 12: Investment Required (бюджет, headcount).</li>
+<li>Slide 13: Expected ROI (сценарии: conservative / target / stretch).</li>
+<li>Slide 14: Risks & Mitigations.</li>
+<li>Slide 15: Ask (что нужно от руководства).</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Правило: каждый слайд = 1 message. Никаких screenshot'ов с 50 цифрами.</li>
+
+</ol>
+<p><strong>Артефакт в портфолио:</strong> Презентация (PDF + Google Slides) + скрипт нарратива (1 страница).</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание S4.2 — Защита бюджета перед CFO</h3>
+
+<p><strong>Контекст:</strong> Вам нужно защитить $500K SEO-бюджет на год. CFO склонен резать.</p>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Составьте Budget Justification Document:</li>
+</ol>
+<ul class="content-list">
+<li>ROI текущих SEO-инвестиций (last 12 months actuals).</li>
+<li>Cost per acquired customer vs Paid Search / Social.</li>
+<li>Прогноз ROI следующего года (с допущениями и сценариями).</li>
+<li>Что произойдёт, если бюджет урежут на 30% / 50% / 100% (downside).</li>
+<li>Бенчмарки индустрии (% выручки на маркетинг → % на SEO).</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Подготовьте 5 ответов на «трудные вопросы» CFO (например, «Почему SEO дороже год к году?», «Что если Google завтра нас deindex'нет?»).</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Budget Justification Deck (10 слайдов) + FAQ-документ.</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание S4.3 — Кризисная коммуникация</h3>
+
+<p><strong>Контекст:</strong> Трафик упал на 60% за неделю после Core Update. CEO в панике, требует объяснений к 9:00 утра.</p>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Напишите Crisis Communication Memo за 4 часа (как если бы это произошло сегодня):</li>
+</ol>
+<ul class="content-list">
+<li>What happened (1 параграф, факты).</li>
+<li>Why it happened (рабочие гипотезы + что вы делаете для подтверждения).</li>
+<li>Impact (revenue, traffic, по сегментам).</li>
+<li>Immediate actions (next 7 days).</li>
+<li>Recovery plan (next 30/60/90 days).</li>
+<li>What we need from leadership.</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Подготовьте 2 версии: для CEO (1 страница) и для всей компании (Slack-сообщение в #general, 5 предложений).</li>
+<li>Включите «что НЕ говорить» — список фраз, которые провоцируют панику или ложные ожидания.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Crisis Communication Playbook (3 документа).</p>
+
+<hr class="section-divider">
+
+<h2 id="section-5" class="section-title"><span class="section-number">5.</span> 🟣 Практика к Модулю S-05: Enterprise SEO для крупных сайтов</h2>
+
+<h3 class="subsection-title">Задание S5.1 — Аудит enterprise-сайта (100K+ страниц)</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Выберите крупный сайт (маркетплейс / media / SaaS с большим листингом).</li>
+<li>Проведите enterprise-уровневый аудит:</li>
+</ol>
+<ul class="content-list">
+<li><strong>Crawl Budget анализ</strong>: log file sample (если есть доступ), GSC Crawl Stats.</li>
+<li><strong>Index Bloat</strong>: соотношение страниц в сайтмапе vs в индексе vs реально валуэвых.</li>
+<li><strong>Internal Linking at Scale</strong>: PageRank distribution, orphan pages, click depth.</li>
+<li><strong>Шаблонные проблемы</strong>: 1 баг в шаблоне = миллион страниц с ошибкой.</li>
+<li><strong>Faceted Navigation</strong>: индексационная стратегия параметров фильтрации.</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Приоритизация: 3 проблемы с самым высоким impact × самой низкой effort.</li>
+
+</ol>
+<p><strong>Артефакт в портфолио:</strong> Enterprise SEO Audit Report (15–25 страниц):</p>
+<ul class="content-list">
+<li>Executive Summary (1 страница).</li>
+<li>Methodology (data sources, sample size, limitations).</li>
+<li>Findings (детально по категориям).</li>
+<li>Prioritized Action Plan (RICE-scoring).</li>
+<li>Implementation Roadmap (3–6 месяцев).</li>
+
+</ul>
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание S5.2 — Программатическое SEO: план запуска</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Выберите нишу с потенциалом для programmatic SEO (например, «[услуга] в [городе]», «лучшие [тип товара] для [use case]»).</li>
+<li>Спланируйте запуск 10K–100K страниц:</li>
+</ol>
+<ul class="content-list">
+<li><strong>Source data</strong>: откуда возьмёте уникальный контент (база, парсинг, UGC, API).</li>
+<li><strong>Template design</strong>: как избежать thin/duplicate content.</li>
+<li><strong>URL structure</strong> и internal linking стратегия.</li>
+<li><strong>Phased rollout</strong>: как запустить пачками, чтобы Google indexed без проблем.</li>
+<li><strong>Quality gates</strong>: минимальный порог уникальности страницы для публикации.</li>
+<li><strong>Monitoring</strong>: что отслеживать (index coverage, traffic per URL, cannibalization).</li>
+
+</ul>
+<p><strong>Артефакт:</strong> Programmatic SEO Plan (10–15 страниц) + spreadsheet с пилотными 100 URL.</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание S5.3 — План миграции крупного сайта</h3>
+
+<p><strong>Контекст:</strong> Миграция e-commerce сайта с 500K страницами на новую платформу + редизайн URL-структуры.</p>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Составьте Migration Plan (документ для CEO + executable для команды):</li>
+</ol>
+<ul class="content-list">
+<li>Pre-migration аудит (что нужно сохранить).</li>
+<li>URL mapping старая → новая (стратегия для 500K).</li>
+<li>301-redirect стратегия + тестирование.</li>
+<li>SEO-acceptance criteria для launch (с какими метриками НЕ запускаемся).</li>
+<li>Day-of-launch чек-лист (кто что делает в первые 2 часа).</li>
+<li>Post-launch мониторинг (week 1 / month 1 / month 3).</li>
+<li>Rollback план.</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Risk register: 15+ рисков × вероятность × impact × митигация.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Migration Plan Document (20–30 страниц) + risk register spreadsheet.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-6" class="section-title"><span class="section-number">6.</span> 🟣 Практика к Модулю S-06: Продвинутая аналитика и data science</h2>
+
+<h3 class="subsection-title">Задание S6.1 — Прогнозирование SEO-трафика (ML)</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Возьмите GSC-данные минимум за 24 месяца (свои или открытые dataset'ы).</li>
+<li>Постройте forecast-модель в Python:</li>
+</ol>
+<ul class="content-list">
+<li><strong>Baseline</strong>: naive (last year same month) и moving average.</li>
+<li><strong>Statistical</strong>: Prophet или ARIMA.</li>
+<li><strong>ML</strong>: XGBoost с признаками сезонности, трендов, ranking changes, content velocity.</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Сравните модели по MAPE / RMSE на test set.</li>
+<li>Постройте сценарии: base / upside / downside.</li>
+<li>Визуализируйте в Looker Studio / Tableau.</li>
+
+</ol>
+<p><strong>Артефакт в портфолио:</strong></p>
+<ul class="content-list">
+<li>Jupyter Notebook с EDA, моделированием, валидацией.</li>
+<li>Forecasting Dashboard с возможностью переключения сценариев.</li>
+<li>1-страничный summary для бизнеса: «вот прогноз, вот доверительный интервал, вот допущения».</li>
+
+</ul>
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание S6.2 — Multi-Touch Attribution для SEO</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Постройте data pipeline: GA4 → BigQuery (export включён) → Python для расчёта.</li>
+<li>Реализуйте 3 модели атрибуции:</li>
+</ol>
+<ul class="content-list">
+<li>Last-click (baseline).</li>
+<li>Linear (равная доля).</li>
+<li>Position-based (40% first / 40% last / 20% middle).</li>
+<li>(Опционально) Data-Driven с использованием Markov chains.</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Сравните: как меняется attributed revenue SEO между моделями.</li>
+<li>Презентуйте insights маркетинг-команде.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Attribution Analysis Notebook + презентация (5 слайдов) с recommended attribution model.</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание S6.3 — Real-time SEO Alert System</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Спроектируйте систему алертов:</li>
+</ol>
+<ul class="content-list">
+<li><strong>Source data</strong>: GSC API (daily), Ahrefs/Semrush API (rank tracking, ежедневно), GA4 (real-time API).</li>
+<li><strong>Alert rules</strong>: traffic drop &gt;20% week-over-week, rank drop top-3 → топ-10, indexation drop &gt;5%, CWV degradation.</li>
+<li><strong>Severity levels</strong>: P0 (immediate), P1 (within 24h), P2 (next sprint).</li>
+<li><strong>Notification channels</strong>: Slack / PagerDuty / email.</li>
+<li><strong>Anti-fatigue</strong>: дедупликация, baseline для сезонности.</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Реализуйте MVP на Python + Airflow (или GitHub Actions + cron как простой вариант).</li>
+
+</ol>
+<p><strong>Артефакт:</strong> GitHub repo с alert system code + Runbook (как реагировать на каждый тип алерта).</p>
+
+<hr class="section-divider">
+
+<h2 id="section-7" class="section-title"><span class="section-number">7.</span> 🟣 Практика к Модулю S-07: SEO-стратегия уровня компании</h2>
+
+<h3 class="subsection-title">Задание S7.1 — 3-летняя SEO-стратегия</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Выберите компанию (real or hypothetical) с известными бизнес-целями.</li>
+<li>Разработайте стратегию по структуре:</li>
+</ol>
+<ul class="content-list">
+<li><strong>Business Context</strong> (бизнес-модель, целевая аудитория, конкуренты, рыночная позиция).</li>
+<li><strong>SEO Vision</strong> (3-летняя): где будет SEO-канал к концу периода.</li>
+<li><strong>Three Strategic Bets</strong> (главные ставки, на чём фокус).</li>
+<li><strong>Roadmap по годам</strong>: Year 1 (foundation), Year 2 (scale), Year 3 (dominance).</li>
+<li><strong>Resource Plan</strong>: команда + бюджет + инструменты по годам.</li>
+<li><strong>Success Metrics</strong>: leading & lagging indicators.</li>
+<li><strong>Strategic Risks</strong> (что может всё сломать).</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Привяжите всё к финансовым целям компании.</li>
+
+</ol>
+<p><strong>Артефакт в портфолио:</strong> 3-Year SEO Strategy Document (20–30 страниц) + 1-страничный strategy-on-a-page для C-level.</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание S7.2 — Business Case для крупной SEO-инвестиции</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Выберите крупную инициативу: миграция / programmatic SEO / international expansion / content engine.</li>
+<li>Постройте business case:</li>
+</ol>
+<ul class="content-list">
+<li>Problem statement.</li>
+<li>Proposed solution.</li>
+<li>Investment required (one-time + ongoing, headcount + tools + vendors).</li>
+<li>Financial projections (3-year P&L impact).</li>
+<li>NPV / IRR / payback period.</li>
+<li>Risk-adjusted scenarios.</li>
+<li>Alternative options considered (и почему отклонены).</li>
+<li>Decision required from leadership.</li>
+
+</ul>
+<p><strong>Артефакт:</strong> Business Case Document (10–15 страниц) + Excel-модель с финансовыми расчётами.</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание S7.3 — Приоритизация портфеля проектов</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Соберите список из 15–25 потенциальных SEO-инициатив (от quick wins до multi-year bets).</li>
+<li>Оцените каждую по фреймворку (RICE / ICE / Weighted Scoring):</li>
+</ol>
+<ul class="content-list">
+<li>Reach / Impact / Confidence / Effort.</li>
+<li>Strategic alignment.</li>
+<li>Time-to-value.</li>
+<li>Resource fit.</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Постройте portfolio matrix: Impact × Effort (2x2).</li>
+<li>Определите: что делаем Q1 / Q2 / Q3 / Q4 / next year / never.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Portfolio Prioritization Spreadsheet + 1-страничное обоснование top-5 приоритетов.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-8" class="section-title"><span class="section-number">8.</span> 🟣 Практика к Модулю S-08: Управление бюджетом и ROI</h2>
+
+<h3 class="subsection-title">Задание S8.1 — Годовой SEO-бюджет $500K</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Постройте детальный годовой бюджет:</li>
+</ol>
+<ul class="content-list">
+<li><strong>Headcount</strong> (60–70% обычно): salary + benefits + recruiting.</li>
+<li><strong>Tools</strong> (Ahrefs, Semrush, Screaming Frog, Looker, BigQuery, etc.).</li>
+<li><strong>Content production</strong> (writers, editors, designers, video).</li>
+<li><strong>Link building / Digital PR</strong> (агентства, freelancers).</li>
+<li><strong>Технические инвестиции</strong> (dev resources, infrastructure).</li>
+<li><strong>Training & conferences</strong>.</li>
+<li><strong>Contingency</strong> (10–15%).</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Покажите аллокацию по кварталам (с учётом seasonality найма, ramp-up).</li>
+<li>Привяжите каждую строку к expected outcome.</li>
+
+</ol>
+<p><strong>Артефакт в портфолио:</strong> Annual Budget Spreadsheet (Excel/Google Sheets) с 12 месяцами + 1-страничный budget narrative для CFO.</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание S8.2 — ROI Calculator для SEO-инициатив</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Постройте универсальный ROI Calculator (Excel/Google Sheets):</li>
+</ol>
+<ul class="content-list">
+<li>Inputs: keyword volume, expected ranking, CTR by position, conversion rate, AOV/LTV.</li>
+<li>Outputs: expected traffic, conversions, revenue, NPV.</li>
+<li>Time horizon: 6 / 12 / 24 / 36 месяцев.</li>
+<li>Sensitivity analysis: что если ranking хуже на 1 позицию / CTR ниже на 20% / CR ниже на 30%.</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Заполните для 5 разных типов инициатив: новый pillar content / технический фикс / link building campaign / новая категория / international expansion.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> ROI Calculator template + 5 заполненных кейсов.</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание S8.3 — Vendor Evaluation Matrix</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Выберите категорию: SEO-агентство / link building vendor / content agency / SEO tools suite.</li>
+<li>Создайте RFP-документ: что вам нужно, требования, evaluation criteria.</li>
+<li>Постройте Vendor Evaluation Matrix:</li>
+</ol>
+<ul class="content-list">
+<li>Критерии × Вес × Score каждого вендора × Weighted Score.</li>
+<li>Минимум 8 критериев (capability, price, references, scalability, tools, processes, culture fit, risk).</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Симулируйте оценку 3 вендоров и обоснуйте выбор.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> RFP Document + Vendor Evaluation Matrix + recommendation memo.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-9" class="section-title"><span class="section-number">9.</span> 🟣 Практика к Модулю S-09: Продвинутый технический SEO</h2>
+
+<h3 class="subsection-title">Задание S9.1 — Архитектура для сайта с 10M страниц</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Спроектируйте информационную архитектуру для крупного проекта (выберите реальный домен — маркетплейс, jobs board, real estate, travel).</li>
+<li>Опишите:</li>
+</ol>
+<ul class="content-list">
+<li><strong>URL hierarchy</strong> и patterns.</li>
+<li><strong>Категоризация контента</strong> (taxonomy).</li>
+<li><strong>Internal linking стратегия</strong>: hub pages, related items, breadcrumbs, contextual.</li>
+<li><strong>Faceted navigation policy</strong>: что индексируем, что блокируем.</li>
+<li><strong>Pagination strategy</strong>: pagination vs infinite scroll vs load more.</li>
+<li><strong>Crawl budget management</strong>: priority signals, X-Robots-Tag правила.</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Визуализируйте архитектуру (Mermaid / Lucidchart / Whimsical).</li>
+
+</ol>
+<p><strong>Артефакт в портфолио:</strong> Information Architecture Document (15–20 страниц) + диаграмма архитектуры.</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание S9.2 — Log File Analysis (large scale)</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Возьмите server logs (минимум 1M строк, можно использовать open dataset).</li>
+<li>Проанализируйте поведение поисковых ботов:</li>
+</ol>
+<ul class="content-list">
+<li>Distribution of Googlebot hits по разделам сайта.</li>
+<li>Crawl frequency по URL-типам.</li>
+<li>4xx/5xx codes для ботов.</li>
+<li>Crawl waste: страницы, которые сканируются часто, но не имеют value.</li>
+<li>Mobile vs Desktop Googlebot ratio.</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Используйте Python (pandas + Screaming Frog Log Analyzer) или BigQuery.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Log Analysis Report (10 страниц) + Jupyter Notebook + рекомендации по crawl budget optimization.</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание S9.3 — Edge SEO решение</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Выберите задачу, решаемую через Edge SEO: hreflang injection / meta tags customization / A/B testing without redirects / dynamic 301 management / robots.txt logic.</li>
+<li>Спроектируйте решение через Cloudflare Workers (или Lambda@Edge):</li>
+</ol>
+<ul class="content-list">
+<li>Use case и обоснование (почему Edge, а не дев-команда).</li>
+<li>Архитектура (input → processing → output).</li>
+<li>Implementation code (рабочий script).</li>
+<li>Testing strategy.</li>
+<li>Rollout plan (gradual rollout, monitoring).</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Запустите на тестовом домене (Cloudflare даёт free tier).</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Edge SEO Implementation (GitHub repo с code + documentation + screenshots работы).</p>
+
+<hr class="section-divider">
+
+<h2 id="section-10" class="section-title"><span class="section-number">10.</span> 🟣 Практика к Модулю S-10: AI и автоматизация уровня команды</h2>
+
+<h3 class="subsection-title">Задание S10.1 — Internal SEO Tool</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Выявите рутинную задачу команды, которая занимает 5+ часов в неделю.</li>
+<li>Постройте internal tool, который её автоматизирует:</li>
+</ol>
+<ul class="content-list">
+<li>Примеры: автоматический content brief generator / cannibalization detector / SERP feature tracker / internal link suggester / meta tag generator.</li>
+<li>Stack: Python + OpenAI/Anthropic API + Streamlit (для UI) + scheduled jobs.</li>
+<li>User: ваша команда (не end-customer).</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Документируйте: что делает, как использовать, ограничения.</li>
+
+</ol>
+<p><strong>Артефакт в портфолио:</strong> GitHub repo с tool + 5-минутное demo video + adoption metrics (если развернули реально: сколько часов сэкономлено в неделю).</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание S10.2 — AI-powered Content Process</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Спроектируйте полный AI-augmented content workflow:</li>
+</ol>
+<ul class="content-list">
+<li>Step 1: Topic discovery (AI clustering запросов из GSC).</li>
+<li>Step 2: SERP analysis (scrape + AI summary).</li>
+<li>Step 3: Brief generation (AI prompt с конкретной структурой).</li>
+<li>Step 4: Draft generation (с editorial guidelines).</li>
+<li>Step 5: Human editing (с чек-листами).</li>
+<li>Step 6: SEO optimization (technical pass).</li>
+<li>Step 7: Quality scoring (AI evaluator).</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Зафиксируйте policy: что AI делает sam, что требует human-in-the-loop, как помечается AI-generated content.</li>
+<li>Включите cost model: cost per published article при разных volumes.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Workflow Documentation (10–15 страниц) + prompt library (10–20 готовых промптов с обоснованием).</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание S10.3 — AI Strategy Document</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Напишите AI Strategy для SEO-команды (документ для CTO/Head of Marketing):</li>
+</ol>
+<ul class="content-list">
+<li>Current state: где уже используем AI.</li>
+<li>Vision: где будем через 12–24 месяца.</li>
+<li>Use cases prioritization (impact × feasibility × risk).</li>
+<li>Build vs Buy decisions.</li>
+<li>Risk framework (hallucinations, copyright, brand safety, dependency).</li>
+<li>Ethics & disclosure policy.</li>
+<li>Skill development roadmap для команды.</li>
+<li>Investment plan.</li>
+
+</ul>
+<p><strong>Артефакт:</strong> AI Strategy Document (15–20 страниц).</p>
+
+<hr class="section-divider">
+
+<h2 id="section-11" class="section-title"><span class="section-number">11.</span> 🟣 Практика к Модулю S-11: Кризис-менеджмент и восстановление</h2>
+
+<h3 class="subsection-title">Задание S11.1 — Diagnostic Post-mortem</h3>
+
+<p><strong>Контекст:</strong> Сайт потерял 50% органического трафика. Прошёл Core Update неделю назад. Совпадение или причина?</p>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Постройте diagnostic framework:</li>
+</ol>
+<ul class="content-list">
+<li><strong>Step 1</strong>: подтвердить факт (GA4 + GSC + Ahrefs, исключить tracking issues).</li>
+<li><strong>Step 2</strong>: timing analysis (сопоставить с algorithm updates: Semrush Sensor, MozCast, Cognitive SEO).</li>
+<li><strong>Step 3</strong>: segment analysis (где упало: pages / queries / countries / devices / branded vs non-branded).</li>
+<li><strong>Step 4</strong>: ranking analysis (упали ли rankings, или только traffic).</li>
+<li><strong>Step 5</strong>: competitor analysis (у всех в нише или только у вас).</li>
+<li><strong>Step 6</strong>: technical health (любые недавние deployments).</li>
+<li><strong>Step 7</strong>: content quality audit (выборка упавших страниц через QRG критерии).</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Сформулируйте топ-3 гипотезы и план их валидации.</li>
+
+</ol>
+<p><strong>Артефакт в портфолио:</strong> Diagnostic Report (10 страниц) с графиками, сегментацией, гипотезами и planом recovery.</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание S11.2 — Crisis Response Playbook</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Напишите Playbook на 4 типа кризисов:</li>
+</ol>
+<ul class="content-list">
+<li><strong>Core Update drop</strong> (-30%+ trafficа).</li>
+<li><strong>Manual action</strong> (unnatural links / spammy practices).</li>
+<li><strong>Migration disaster</strong> (сайт после миграции потерял 50%+).</li>
+<li><strong>Negative SEO attack</strong> (spam links / scraped content / fake reviews).</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Для каждого: triage protocol (первые 24 часа) + investigation + recovery plan + communication.</li>
+<li>Включите escalation matrix: когда привлекать legal / PR / agency.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Crisis Response Playbook (20–30 страниц, Notion-формат с runbooks).</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание S11.3 — Recovery Case Study</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Найдите реальный публичный кейс восстановления сайта после Google penalty/update (можно использовать кейсы из SEO-блогов: Search Engine Journal, Search Engine Land, blogs SEO-агентств).</li>
+<li>Reverse-engineer: что они делали, в каком порядке, какие метрики использовали.</li>
+<li>Напишите кейс «как если бы это был ваш проект» с recovery plan по фазам и timeline.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Recovery Case Study (5–10 страниц) с lessons learned.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-12" class="section-title"><span class="section-number">12.</span> 🟣 Практика к Модулю S-12: Конкурентная разведка</h2>
+
+<h3 class="subsection-title">Задание S12.1 — Глубокий анализ топ-3 конкурентов</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Выберите нишу + 3 топ-конкурентов.</li>
+<li>Анализ каждого по фреймворку:</li>
+</ol>
+<ul class="content-list">
+<li><strong>Content strategy</strong>: типы контента, темы, частота публикации, форматы.</li>
+<li><strong>Keyword footprint</strong>: рост per quarter, where they're winning vs you.</li>
+<li><strong>Link profile</strong>: типы доноров, anchor distribution, link velocity.</li>
+<li><strong>Technical SEO</strong>: stack, schema usage, CWV, JS approach.</li>
+<li><strong>Brand presence</strong>: социальные, PR, partnerships.</li>
+<li><strong>Team & investment indicators</strong>: hiring trends (LinkedIn), tooling (BuiltWith).</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>SWOT для каждого + Opportunity Matrix (где вы можете обойти).</li>
+
+</ol>
+<p><strong>Артефакт в портфолио:</strong> Competitive Intelligence Report (20–25 страниц с графиками, скриншотами, метриками).</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание S12.2 — Automated Competitor Monitoring</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Постройте систему автоматического мониторинга конкурентов:</li>
+</ol>
+<ul class="content-list">
+<li><strong>Что отслеживаем</strong>: новые опубликованные URL (sitemap watching), ranking changes, новые backlinks, изменения на ключевых страницах.</li>
+<li><strong>Инструменты</strong>: Ahrefs/Semrush API + custom Python для sitemap diff + ChangeDetection.io.</li>
+<li><strong>Frequency</strong>: daily aggregation + weekly digest.</li>
+<li><strong>Output</strong>: Slack-канал с алертами + еженедельный отчёт.</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Запустите систему минимум на 1 неделю.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> GitHub repo с monitoring scripts + sample weekly digest + Slack channel screenshot.</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание S12.3 — Industry Report</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Выберите вертикаль (e-commerce / SaaS / media / legal / healthcare / etc.).</li>
+<li>Соберите данные:</li>
+</ol>
+<ul class="content-list">
+<li>Top 20 игроков и их SEO-метрики (organic traffic estimates, DR, content velocity).</li>
+<li>Trending topics за последние 6 месяцев (Exploding Topics + Google Trends).</li>
+<li>Algorithm impact на нишу (cross-referencing с major updates).</li>
+<li>Emerging players (rapid growth + their strategies).</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Напишите Industry Report:</li>
+</ol>
+<ul class="content-list">
+<li>Executive Summary.</li>
+<li>State of Search в этой нише.</li>
+<li>Key Players Analysis.</li>
+<li>Trends & Predictions.</li>
+<li>Strategic Implications.</li>
+
+</ul>
+<p><strong>Артефакт:</strong> Industry Report (30+ страниц) — публикуйте на личном блоге или LinkedIn для thought leadership.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-13" class="section-title"><span class="section-number">13.</span> 🟣 Практика к Модулю S-13: Карьерное развитие и личный бренд</h2>
+
+<h3 class="subsection-title">Задание S13.1 — 5-летний карьерный план</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Определите конечную точку (5-year vision): Head of SEO / VP Growth / Founder / Consultant / Other.</li>
+<li>Backwards-plan:</li>
+</ol>
+<ul class="content-list">
+<li>Year 5: целевая роль, компания, компенсация, repуtation.</li>
+<li>Year 4: предыдущая ступень и требования к ней.</li>
+<li>Year 3: что должно быть в портфолио и сети.</li>
+<li>Year 2: какие проекты и навыки.</li>
+<li>Year 1: что сделать в ближайший год.</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Для каждого года: skill gaps + plan их закрытия (курсы, проекты, mentors, conferences).</li>
+<li>Risk register: что может сорвать план + mitigation.</li>
+
+</ol>
+<p><strong>Артефакт в портфолио:</strong> Personal Career Strategy Document (10 страниц) — пересматривайте каждые 6 месяцев.</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание S13.2 — Salary Negotiation Prep</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Соберите market data:</li>
+</ol>
+<ul class="content-list">
+<li>levels.fyi, GlassDoor, payscale, Russia: Хабр Карьера, HH.</li>
+<li>5–10 рекрутеров (informal chats) для актуальных диапазонов.</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Определите ваш target compensation: base + bonus + equity + benefits.</li>
+<li>Подготовьте Negotiation Prep Document:</li>
+</ol>
+<ul class="content-list">
+<li>Your BATNA (Best Alternative To Negotiated Agreement).</li>
+<li>Walk-away number.</li>
+<li>Anchoring strategy.</li>
+<li>Counter-offers script.</li>
+<li>Ответы на 10 трудных вопросов («what's your current salary?», «what's your expectation?»).</li>
+
+</ul>
+<p><strong>Артефакт:</strong> Negotiation Prep Document (5 страниц) + role-play recording (опционально).</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание S13.3 — Personal Brand Plan на 12 месяцев</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Определите brand positioning: о чём вы (3 темы), для кого, чем отличаетесь от других SEO-голосов.</li>
+<li>Спланируйте контент-стратегию:</li>
+</ol>
+<ul class="content-list">
+<li><strong>Платформы</strong>: LinkedIn (primary?) / X / Substack / личный блог / YouTube / подкасты.</li>
+<li><strong>Cadence</strong>: posts per week, deep-dive articles per month, talks per quarter.</li>
+<li><strong>Контент-каталог</strong>: 50+ тем на год (заранее).</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Speaking strategy:</li>
+</ol>
+<ul class="content-list">
+<li>Целевые конференции (Brighton SEO, SMX, MozCon, локальные митапы).</li>
+<li>Speaker proposals (минимум 3 готовых abstract'а).</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Networking strategy: 5 senior people в индустрии, с кем хотите connect; план как.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Personal Brand Plan (10 страниц) + первые 4 готовых поста + 3 conference proposals.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-14" class="section-title"><span class="section-number">14.</span> 🟣 Практика к Модулю S-14: Консалтинг и фриланс</h2>
+
+<h3 class="subsection-title">Задание S14.1 — Consulting Business Plan</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Разработайте бизнес-план собственной consulting practice:</li>
+</ol>
+<ul class="content-list">
+<li><strong>Positioning & ICP</strong>: для кого вы (industry / company size / pain points), почему именно вы.</li>
+<li><strong>Service offerings</strong>: 3–5 productized services с чёткими scope и pricing.</li>
+<li><strong>Pricing strategy</strong>: hourly / project / retainer / value-based — что и когда применяете.</li>
+<li><strong>Lead generation</strong>: 3 основных канала + конкретный план их прокачки.</li>
+<li><strong>Sales process</strong>: discovery call → proposal → close (с timing'ом).</li>
+<li><strong>Delivery model</strong>: solo / с subcontractors / boutique team.</li>
+<li><strong>Financial targets</strong>: Year 1 / Year 2 / Year 3 revenue + структура costs.</li>
+<li><strong>Risk register</strong>: концентрация клиентов, cash flow, burnout, скиллы.</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Build конкретные numbers: расчёт минимального количества клиентов, retainer-mix vs project mix.</li>
+
+</ol>
+<p><strong>Артефакт в портфолио:</strong> Consulting Business Plan (15 страниц).</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание S14.2 — Sales Materials Kit</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Создайте набор материалов для продаж:</li>
+</ol>
+<ul class="content-list">
+<li><strong>Discovery Call Script</strong> (45-минутный): structure + 20 диагностических вопросов.</li>
+<li><strong>Proposal Template</strong>: 5–7 страниц (problem / approach / deliverables / timeline / pricing / FAQ).</li>
+<li><strong>MSA Template</strong> (Master Services Agreement) — базовый шаблон (плюс рекомендация консультации с lawyer).</li>
+<li><strong>SOW Template</strong> (Statement of Work) для конкретного project type.</li>
+<li><strong>Case Study Template</strong>: формат, в котором вы будете оформлять успешные проекты.</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Заполните каждый шаблон конкретным гипотетическим (или реальным) кейсом.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Sales Materials Kit (Google Drive / Notion с 5–7 готовыми documents).</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание S14.3 — Productized Service Landing Page</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Выберите 1 productized service для своей практики (например, «90-Day SEO Audit + Roadmap for SaaS at $15K»).</li>
+<li>Создайте landing page:</li>
+</ol>
+<ul class="content-list">
+<li>Hero: проблема + offer + outcome.</li>
+<li>Process: что включено по неделям.</li>
+<li>Deliverables: точный список.</li>
+<li>Pricing & terms.</li>
+<li>Social proof (testimonials placeholder).</li>
+<li>FAQ.</li>
+<li>CTA: book a discovery call.</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Реализуйте на Carrd / Webflow / Framer / GitHub Pages.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Live landing page (URL) + screenshot + analytics setup.</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание S14.4 — 12-месячный план запуска consulting</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Backwards-plan от целевого Year 1 revenue.</li>
+<li>Распишите по месяцам:</li>
+</ol>
+<ul class="content-list">
+<li><strong>Month 1–3</strong>: brand foundation, sales materials, first 2–3 pilot clients (даже с дисконтом).</li>
+<li><strong>Month 4–6</strong>: case studies, content cadence, pipeline building.</li>
+<li><strong>Month 7–9</strong>: pricing increases, retainer focus, referral system.</li>
+<li><strong>Month 10–12</strong>: optimization, scaling decisions (solo vs hire).</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Зафиксируйте milestones и kill criteria (что должно быть достигнуто к месяцу X, иначе пересмотр).</li>
+
+</ol>
+<p><strong>Артефакт:</strong> 12-Month Launch Plan (Notion / Spreadsheet) с месячными целями.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-15" class="section-title"><span class="section-number">15.</span> 💼 Портфолио Senior: Чек-лист</h2>
+
+<p>Минимальный набор артефактов перед claim'ом Senior/Team Lead позиции:</p>
+
+<h3 class="subsection-title">Leadership & Team</h3>
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-29849" class="checklist-checkbox" > <span class="checklist-text"><strong>90-Day Plan</strong> — S1.1.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-46561" class="checklist-checkbox" > <span class="checklist-text"><strong>Hiring Kit</strong> (JD + Scorecard + Interview Guide) — S2.1.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-25007" class="checklist-checkbox" > <span class="checklist-text"><strong>Career Ladder</strong> — S2.2.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-44595" class="checklist-checkbox" > <span class="checklist-text"><strong>OKR Document</strong> — S3.1.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-44251" class="checklist-checkbox" > <span class="checklist-text"><strong>SOP</strong> для ключевого процесса — S3.2.</span></label></li>
+
+</ul>
+<h3 class="subsection-title">Strategy & Communication</h3>
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-74442" class="checklist-checkbox" > <span class="checklist-text"><strong>Executive Presentation</strong> (стратегия для CEO) — S4.1.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-3164" class="checklist-checkbox" > <span class="checklist-text"><strong>3-Year SEO Strategy</strong> — S7.1.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-46869" class="checklist-checkbox" > <span class="checklist-text"><strong>Business Case</strong> для крупной инвестиции — S7.2.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-75725" class="checklist-checkbox" > <span class="checklist-text"><strong>Crisis Communication Memo</strong> — S4.3.</span></label></li>
+
+</ul>
+<h3 class="subsection-title">Enterprise & Technical</h3>
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-22975" class="checklist-checkbox" > <span class="checklist-text"><strong>Enterprise SEO Audit</strong> (100K+ страниц) — S5.1.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-26537" class="checklist-checkbox" > <span class="checklist-text"><strong>Information Architecture</strong> для крупного сайта — S9.1.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-48373" class="checklist-checkbox" > <span class="checklist-text"><strong>Migration Plan</strong> — S5.3.</span></label></li>
+
+</ul>
+<h3 class="subsection-title">Analytics & Automation</h3>
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-99140" class="checklist-checkbox" > <span class="checklist-text"><strong>Forecasting Model</strong> + Notebook — S6.1.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-65907" class="checklist-checkbox" > <span class="checklist-text"><strong>Internal SEO Tool</strong> (GitHub repo) — S10.1.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-39959" class="checklist-checkbox" > <span class="checklist-text"><strong>Alert System</strong> — S6.3.</span></label></li>
+
+</ul>
+<h3 class="subsection-title">Business</h3>
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-86425" class="checklist-checkbox" > <span class="checklist-text"><strong>Annual Budget</strong> $500K — S8.1.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-42106" class="checklist-checkbox" > <span class="checklist-text"><strong>ROI Calculator</strong> + 5 кейсов — S8.2.</span></label></li>
+
+</ul>
+<h3 class="subsection-title">Crisis & Competition</h3>
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-54190" class="checklist-checkbox" > <span class="checklist-text"><strong>Crisis Response Playbook</strong> — S11.2.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-28852" class="checklist-checkbox" > <span class="checklist-text"><strong>Competitive Intelligence Report</strong> — S12.1.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-42645" class="checklist-checkbox" > <span class="checklist-text"><strong>Industry Report</strong> — S12.3.</span></label></li>
+
+</ul>
+<h3 class="subsection-title">Career & Brand</h3>
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-35771" class="checklist-checkbox" > <span class="checklist-text"><strong>Personal Career Strategy</strong> — S13.1.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-67898" class="checklist-checkbox" > <span class="checklist-text"><strong>Personal Brand Plan</strong> — S13.3.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-39313" class="checklist-checkbox" > <span class="checklist-text"><strong>(Опционально) Consulting Business Plan</strong> — S14.1.</span></label></li>
+
+</ul>
+<p><strong>Формат кейсов уровня Senior:</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">Контекст:    [Компания, индустрия, размер, состояние SEO]
+Вызов:       [Какую проблему/возможность вы адресовали]
+Стратегия:   [Подход и почему именно этот]
+Внедрение:   [Что делалось, кто делал, за какой срок]
+Результат:   [Метрики: трафик / revenue / efficiency / team]
+ROI:         [Денежный или strategic impact]
+Lessons:     [Что бы сделали иначе]
+Stakeholders: [Кто принимал решения, кому презентовали]</code></pre></div>
+
+<hr class="section-divider">
+
+<h2 id="section-16" class="section-title"><span class="section-number">16.</span> 🎯 Готовность к Senior / Team Lead: Критерии собеседования</h2>
+
+<h3 class="subsection-title">Leadership (можете аргументированно ответить):</h3>
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-43966" class="checklist-checkbox" > <span class="checklist-text">Как вы переходили от IC к управлению? Самая большая ошибка?</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-1438" class="checklist-checkbox" > <span class="checklist-text">Расскажите про найм Senior SEO: какие вопросы задаёте, как scorecard?</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-80751" class="checklist-checkbox" > <span class="checklist-text">Опишите случай конфликта в команде и как разрешили.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-94484" class="checklist-checkbox" > <span class="checklist-text">Как вы провели сложный performance review с underperformer'ом?</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-39530" class="checklist-checkbox" > <span class="checklist-text">Как структурируете 1-on-1?</span></label></li>
+
+</ul>
+<h3 class="subsection-title">Strategy & Business:</h3>
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-91178" class="checklist-checkbox" > <span class="checklist-text">Как презентовали бы SEO-стратегию CEO? (живая презентация на 5 минут).</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-20891" class="checklist-checkbox" > <span class="checklist-text">Опишите кейс защиты SEO-бюджета.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-19435" class="checklist-checkbox" > <span class="checklist-text">Как считаете ROI SEO-инициативы?</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-2534" class="checklist-checkbox" > <span class="checklist-text">Как приоритизируете между 10 хорошими идеями?</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-83521" class="checklist-checkbox" > <span class="checklist-text">Когда стоит сказать «нет» бизнесу по SEO-задаче?</span></label></li>
+
+</ul>
+<h3 class="subsection-title">Enterprise & Technical:</h3>
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-5124" class="checklist-checkbox" > <span class="checklist-text">Архитектура для сайта с миллионом+ страниц: ваш подход.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-23386" class="checklist-checkbox" > <span class="checklist-text">План миграции крупного сайта: ключевые этапы и риски.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-12967" class="checklist-checkbox" > <span class="checklist-text">Как вы используете log files на enterprise-уровне?</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-82649" class="checklist-checkbox" > <span class="checklist-text">Как организуете internal linking при 100K+ URL?</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-67711" class="checklist-checkbox" > <span class="checklist-text">Programmatic SEO: когда стоит, когда нет.</span></label></li>
+
+</ul>
+<h3 class="subsection-title">Crisis & Recovery:</h3>
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-22705" class="checklist-checkbox" > <span class="checklist-text">Трафик упал на 60%: ваши первые 24 часа.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-97400" class="checklist-checkbox" > <span class="checklist-text">Кейс восстановления после Google penalty.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-73141" class="checklist-checkbox" > <span class="checklist-text">Как вы коммуницируете кризис руководству?</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-85039" class="checklist-checkbox" > <span class="checklist-text">Negative SEO: как защищаетесь?</span></label></li>
+
+</ul>
+<h3 class="subsection-title">Кейсы с результатами:</h3>
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-98619" class="checklist-checkbox" > <span class="checklist-text"><strong>3+ кейса с ROI $500K+</strong> (organic revenue, cost savings, efficiency gains).</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-35012" class="checklist-checkbox" > <span class="checklist-text"><strong>1+ кейс с командным результатом</strong> (вы повысили produktивность, наняли, развили).</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-51459" class="checklist-checkbox" > <span class="checklist-text"><strong>1+ enterprise-кейс</strong> (100K+ страниц или $1M+ project).</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-65452" class="checklist-checkbox" > <span class="checklist-text"><strong>1+ кризис-кейс</strong> (recovery после падения).</span></label></li>
+
+</ul>
+<h3 class="subsection-title">Soft Skills:</h3>
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-71861" class="checklist-checkbox" > <span class="checklist-text">Расскажете о ситуации, где влияли без формальной власти.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-50556" class="checklist-checkbox" > <span class="checklist-text">Опишите момент стратегического разногласия с руководством — как разрешали.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-8341" class="checklist-checkbox" > <span class="checklist-text">Как развиваете junior'ов в команде?</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Sen-77545" class="checklist-checkbox" > <span class="checklist-text">Как boundary-set'ите между стратегией и тактикой?</span></label></li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="section-17" class="section-title"><span class="section-number">17.</span> 🏆 Финальный артефакт всего Senior-курса</h2>
+
+<p>После выполнения 20+ заданий курса создайте <strong>Senior SEO Portfolio Document</strong> — единое место, которое:</p>
+
+<ol class="content-list numbered-list">
+<li><strong>Демонстрирует</strong> ваш уровень компетенций (across all dimensions).</li>
+<li><strong>Доказывает</strong> результаты конкретными метриками.</li>
+<li><strong>Используется</strong> в карьерном поиске (link в LinkedIn, в proposal'ах).</li>
+<li><strong>Эволюционирует</strong> — обновляется каждые 6 месяцев следующие 5–10 лет.</li>
+
+</ol>
+<p><strong>Структура:</strong></p>
+<ul class="content-list">
+<li>About / Mission Statement.</li>
+<li>Career Highlights (timeline).</li>
+<li>Core Competencies (skills matrix).</li>
+<li>Featured Case Studies (5–7 best).</li>
+<li>Leadership Philosophy.</li>
+<li>Selected Writing & Talks.</li>
+<li>Recommendations / Testimonials.</li>
+<li>Contact / How I Work.</li>
+
+</ul>
+<p><strong>Формат:</strong> Notion site / личный сайт / Read.cv / личный блог.</p>
+
+<hr class="section-divider">
+
+<div class="callout callout-note"><div class="callout-header"><span class="callout-icon">💡</span> <span class="callout-title">Заметка</span></div><div class="callout-body"><strong>Принцип Senior-уровня:</strong> не «больше тактики», а <strong>умножение результатов через команду, систему и стратегию</strong>. Каждый артефакт здесь — это не учебное упражнение, а template для реальной работы.</div></div>
+
+                    </article>
+                    <footer class="content-footer">
+                        
+            <div class="next-module-card course-complete-card">
+                <span class="next-label">УРОВЕНЬ ПРОЙДЕН!</span>
+                <h3 class="next-title">Переходим к Tools</h3>
+                <a href="../Tools/Python_Scripts.html" class="btn-primary btn-next-module">Начать Tools &rarr;</a>
+            </div>
+            
+                    </footer>
+                </main>
+                <aside class="toc-pane">
+                    <div class="toc-container">
+                        <h4 class="toc-header">Содержание модуля</h4>
+                        <ul class="toc-list" id="toc-list"></ul>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </div>
+    <script src="../assets/app.js"></script>
+</body>
+</html>

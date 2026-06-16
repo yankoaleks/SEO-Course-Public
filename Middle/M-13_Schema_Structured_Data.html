@@ -1,0 +1,1539 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Модуль M-13: Schema.org deep dive — Middle SEO</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+    <div class="app-layout">
+        <aside class="app-sidebar">
+            <div class="sidebar-logo"><h3>SEO Курс</h3><span class="logo-sub">Junior • Middle • Senior</span></div><nav class="sidebar-nav"><a href="../index.html" class="sidebar-link "><span class="link-icon">📊</span> <span class="link-text">Дашборд курса</span></a><div class="nav-divider">JUNIOR МОДУЛИ</div>
+            <a href="../Junior/Pre-Junior_Основы_Интернета.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Junior</span>
+            </a>
+            <div class="nav-divider">MIDDLE МОДУЛИ</div>
+                <a href="../Middle/M-01_Технический_аудит.html" class="sidebar-link " data-module-id="M-01">
+                    <span class="link-icon-num">M-01</span>
+                    <div class="link-details">
+                        <span class="link-title">Технический аудит</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-10 ч</span>
+                            <span class="link-progress-badge" id="badge-M-01">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-02_Семантика_и_структура.html" class="sidebar-link " data-module-id="M-02">
+                    <span class="link-icon-num">M-02</span>
+                    <div class="link-details">
+                        <span class="link-title">Семантика и структура</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-02">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-03_Контент_стратегия.html" class="sidebar-link " data-module-id="M-03">
+                    <span class="link-icon-num">M-03</span>
+                    <div class="link-details">
+                        <span class="link-title">Контент-стратегия</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-03">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-04_Аналитика_и_отчётность.html" class="sidebar-link " data-module-id="M-04">
+                    <span class="link-icon-num">M-04</span>
+                    <div class="link-details">
+                        <span class="link-title">Аналитика и отчётность</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-7 ч</span>
+                            <span class="link-progress-badge" id="badge-M-04">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-05_Python_SQL.html" class="sidebar-link " data-module-id="M-05">
+                    <span class="link-icon-num">M-05</span>
+                    <div class="link-details">
+                        <span class="link-title">Python и SQL</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-10 ч</span>
+                            <span class="link-progress-badge" id="badge-M-05">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-06_Link_Building_Digital_PR.html" class="sidebar-link " data-module-id="M-06">
+                    <span class="link-icon-num">M-06</span>
+                    <div class="link-details">
+                        <span class="link-title">Link Building и Digital PR</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-06">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-07_International_Local_Ecommerce.html" class="sidebar-link " data-module-id="M-07">
+                    <span class="link-icon-num">M-07</span>
+                    <div class="link-details">
+                        <span class="link-title">International, Local, E-commerce</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-12 ч</span>
+                            <span class="link-progress-badge" id="badge-M-07">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-08_Стратегия_и_roadmap.html" class="sidebar-link " data-module-id="M-08">
+                    <span class="link-icon-num">M-08</span>
+                    <div class="link-details">
+                        <span class="link-title">Стратегия и roadmap</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-7 ч</span>
+                            <span class="link-progress-badge" id="badge-M-08">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-09_AI_и_автоматизация.html" class="sidebar-link " data-module-id="M-09">
+                    <span class="link-icon-num">M-09</span>
+                    <div class="link-details">
+                        <span class="link-title">AI и автоматизация</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 4-6 ч</span>
+                            <span class="link-progress-badge" id="badge-M-09">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-10_Ecommerce_SEO.html" class="sidebar-link " data-module-id="M-10">
+                    <span class="link-icon-num">M-10</span>
+                    <div class="link-details">
+                        <span class="link-title">Ecommerce SEO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-10">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-11_GEO_AEO_LLMO.html" class="sidebar-link " data-module-id="M-11">
+                    <span class="link-icon-num">M-11</span>
+                    <div class="link-details">
+                        <span class="link-title">GEO/AEO/LLMO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 10-12 ч</span>
+                            <span class="link-progress-badge" id="badge-M-11">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-12_SEO_миграции.html" class="sidebar-link " data-module-id="M-12">
+                    <span class="link-icon-num">M-12</span>
+                    <div class="link-details">
+                        <span class="link-title">SEO-миграции и редизайн</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 10-12 ч</span>
+                            <span class="link-progress-badge" id="badge-M-12">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-13_Schema_Structured_Data.html" class="sidebar-link active" data-module-id="M-13">
+                    <span class="link-icon-num">M-13</span>
+                    <div class="link-details">
+                        <span class="link-title">Schema.org deep dive</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 10-12 ч</span>
+                            <span class="link-progress-badge" id="badge-M-13">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-14_Log_File_Analysis.html" class="sidebar-link " data-module-id="M-14">
+                    <span class="link-icon-num">M-14</span>
+                    <div class="link-details">
+                        <span class="link-title">Log file analysis</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-10 ч</span>
+                            <span class="link-progress-badge" id="badge-M-14">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-15_Server_Hosting.html" class="sidebar-link " data-module-id="M-15">
+                    <span class="link-icon-num">M-15</span>
+                    <div class="link-details">
+                        <span class="link-title">Серверная часть и hosting</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-10 ч</span>
+                            <span class="link-progress-badge" id="badge-M-15">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-16_Bing_SEO.html" class="sidebar-link " data-module-id="M-16">
+                    <span class="link-icon-num">M-16</span>
+                    <div class="link-details">
+                        <span class="link-title">Bing SEO + Webmaster Tools</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-16">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-17_CMS_специфика.html" class="sidebar-link " data-module-id="M-17">
+                    <span class="link-icon-num">M-17</span>
+                    <div class="link-details">
+                        <span class="link-title">CMS-специфика</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 10-12 ч</span>
+                            <span class="link-progress-badge" id="badge-M-17">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-18_Forecasting_Business_Case.html" class="sidebar-link " data-module-id="M-18">
+                    <span class="link-icon-num">M-18</span>
+                    <div class="link-details">
+                        <span class="link-title">Forecasting и Business Case</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-18">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-19_GA4_GTM_BigQuery.html" class="sidebar-link " data-module-id="M-19">
+                    <span class="link-icon-num">M-19</span>
+                    <div class="link-details">
+                        <span class="link-title">GA4, GTM advanced и BigQuery</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-10 ч</span>
+                            <span class="link-progress-badge" id="badge-M-19">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-20_Programmatic_SEO.html" class="sidebar-link " data-module-id="M-20">
+                    <span class="link-icon-num">M-20</span>
+                    <div class="link-details">
+                        <span class="link-title">Programmatic SEO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-20">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-21_SEO_AB_Testing.html" class="sidebar-link " data-module-id="M-21">
+                    <span class="link-icon-num">M-21</span>
+                    <div class="link-details">
+                        <span class="link-title">SEO A/B Testing</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-21">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-22_Video_SEO_YouTube.html" class="sidebar-link " data-module-id="M-22">
+                    <span class="link-icon-num">M-22</span>
+                    <div class="link-details">
+                        <span class="link-title">Video SEO + YouTube</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 7-9 ч</span>
+                            <span class="link-progress-badge" id="badge-M-22">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-23_Image_SEO_Advanced.html" class="sidebar-link " data-module-id="M-23">
+                    <span class="link-icon-num">M-23</span>
+                    <div class="link-details">
+                        <span class="link-title">Image SEO Advanced</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-23">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-24_News_SEO_Discover.html" class="sidebar-link " data-module-id="M-24">
+                    <span class="link-icon-num">M-24</span>
+                    <div class="link-details">
+                        <span class="link-title">News SEO + Discover</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-24">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-25_Accessibility_SEO.html" class="sidebar-link " data-module-id="M-25">
+                    <span class="link-icon-num">M-25</span>
+                    <div class="link-details">
+                        <span class="link-title">Accessibility SEO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-25">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-26_SaaS_SEO_Playbook.html" class="sidebar-link " data-module-id="M-26">
+                    <span class="link-icon-num">M-26</span>
+                    <div class="link-details">
+                        <span class="link-title">SaaS SEO Playbook</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-10 ч</span>
+                            <span class="link-progress-badge" id="badge-M-26">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-27_App_SEO_ASO.html" class="sidebar-link " data-module-id="M-27">
+                    <span class="link-icon-num">M-27</span>
+                    <div class="link-details">
+                        <span class="link-title">App SEO (ASO)</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-6 ч</span>
+                            <span class="link-progress-badge" id="badge-M-27">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-28_Brand_SERP.html" class="sidebar-link " data-module-id="M-28">
+                    <span class="link-icon-num">M-28</span>
+                    <div class="link-details">
+                        <span class="link-title">Brand SERP</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 4-5 ч</span>
+                            <span class="link-progress-badge" id="badge-M-28">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-29_Legal_Compliance.html" class="sidebar-link " data-module-id="M-29">
+                    <span class="link-icon-num">M-29</span>
+                    <div class="link-details">
+                        <span class="link-title">Legal & Compliance</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-6 ч</span>
+                            <span class="link-progress-badge" id="badge-M-29">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-30_SEO_Workflow_PM.html" class="sidebar-link " data-module-id="M-30">
+                    <span class="link-icon-num">M-30</span>
+                    <div class="link-details">
+                        <span class="link-title">SEO Workflow & PM</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-6 ч</span>
+                            <span class="link-progress-badge" id="badge-M-30">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-Capstone_Middle_SEO.html" class="sidebar-link " data-module-id="M-Capstone">
+                    <span class="link-icon-num">M-Capstone</span>
+                    <div class="link-details">
+                        <span class="link-title">Capstone: Middle SEO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 20-30 ч</span>
+                            <span class="link-progress-badge" id="badge-M-Capstone">0%</span>
+                        </div>
+                    </div>
+                </a>
+                <div class="nav-divider">SENIOR МОДУЛИ</div>
+            <a href="../Senior/S-01_Переход_от_специалиста_к_лидеру.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Senior</span>
+            </a>
+            <div class="nav-divider">PRACTICE МОДУЛИ</div>
+            <a href="../Practice/Junior_Practice.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Practice</span>
+            </a>
+            <div class="nav-divider">TOOLS МОДУЛИ</div>
+            <a href="../Tools/Python_Scripts.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Tools</span>
+            </a>
+            </nav>
+    <div class="sidebar-footer">
+        <button id="theme-toggle-btn" class="theme-toggle-btn" onclick="toggleTheme()">
+            <span class="theme-icon-dark">🌙 Тёмная тема</span>
+            <span class="theme-icon-light">☀️ Светлая тема Apple</span>
+        </button>
+    </div>
+    
+        </aside>
+        <div class="main-wrapper">
+                        <header class="app-header">
+                <button class="mobile-nav-toggle" id="mobile-toggle" onclick="toggleMobileSidebar()">
+                    <span></span><span></span><span></span>
+                </button>
+                <div class="header-breadcrumbs">
+                    <a href="../index.html" class="crumb-link">Главная</a> <span class="crumb-separator">/</span>
+                    <span class="crumb">Middle</span> <span class="crumb-separator">/</span>
+                    <span class="crumb active">Schema.org deep dive</span>
+                </div>
+                
+                <div class="header-search-container">
+                    <input type="text" id="global-search" placeholder="Поиск по курсу..." autocomplete="off">
+                    <div id="search-results" class="search-results-dropdown hidden"></div>
+                </div>
+
+                <button class="theme-toggle" id="theme-toggle" onclick="toggleTheme()" aria-label="Сменить тему">
+                    <span class="theme-icon light-icon">🌙</span>
+                    <span class="theme-icon dark-icon">☀️</span>
+                </button>
+            </header>
+            <div class="content-layout">
+                <main class="reading-pane">
+                    <article class="module-content">
+                        <h1 class="main-title">Модуль M-13: Schema.org и структурированные данные</h1>
+
+<p><strong>Уровень:</strong> SEO Middle</p>
+<p><strong>Блок:</strong> Часть 2, Месяц 10</p>
+<p><strong>Время изучения:</strong> ~10–12 часов</p>
+
+<hr class="section-divider">
+
+<h2 id="goal" class="section-title goal-title"><span class="section-icon">🎯</span> Цель модуля</h2>
+
+<p>Освоить структурированные данные на профессиональном уровне: понимать модель Schema.org, уметь выбирать правильные типы для каждого типа страниц, валидировать markup, массово генерировать через шаблоны и CMS, мониторить ошибки и нарушения. Понимать роль Schema в эпоху AI Overviews и LLM-поиска.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-1" class="section-title"><span class="section-number">1.</span> Что такое Schema.org и зачем оно нужно</h2>
+
+<h3 class="subsection-title">Краткая история</h3>
+
+<ul class="content-list">
+<li><strong>2011</strong> — Google, Bing и Yahoo запустили совместный проект Schema.org</li>
+<li><strong>2015</strong> — JSON-LD стал предпочтительным форматом (вместо microdata/RDFa)</li>
+<li><strong>2019-2022</strong> — Rich Results стали критичным для CTR в коммерческих нишах</li>
+<li><strong>2024-2026</strong> — Schema стала основой для AI Overviews, ChatGPT Search, Perplexity citations</li>
+
+</ul>
+<h3 class="subsection-title">Что даёт Schema.org бизнесу</h3>
+
+<p><strong>1. Rich Results (расширенные сниппеты):</strong></p>
+<p>Звёзды отзывов, цена, наличие, изображение, FAQ-аккордеон, breadcrumbs, видео-preview, рецепты, события.</p>
+
+<p><strong>Эффект на CTR:</strong></p>
+<div class="table-container"><table><thead><tr><th>Тип Rich Result</th><th>Средний прирост CTR</th></tr></thead><tbody><tr><td>Звёзды + рейтинг</td><td>+25-35%</td></tr><tr><td>Цена + наличие (Product)</td><td>+20-30%</td></tr><tr><td>FAQ-аккордеон</td><td>+15-25%</td></tr><tr><td>Видео-preview</td><td>+30-50%</td></tr><tr><td>Recipe (с фото и временем)</td><td>+40-60%</td></tr><tr><td>Breadcrumbs</td><td>+5-10%</td></tr></tbody></table></div>
+
+<p><strong>2. Knowledge Graph entry:</strong></p>
+<p>Schema.org Organization, Person, Brand → шанс попасть в Knowledge Panel.</p>
+
+<p><strong>3. AI Overviews и LLM-citing:</strong></p>
+<p>LLM используют structured data как «факты, которым можно доверять». Цитируют чаще те страницы, где данные структурированы.</p>
+
+<p><strong>4. Voice Search:</strong></p>
+<p>Google Assistant, Siri, Alexa зачитывают ответы из структурированных данных.</p>
+
+<p><strong>5. AEO/GEO основа:</strong></p>
+<p>Без Schema нет AEO. Без правильного Schema ваш FAQ не появится в Featured Snippet.</p>
+
+<h3 class="subsection-title">Главный миф: Schema = ranking factor?</h3>
+
+<p><strong>Официальная позиция Google:</strong> Schema.org <strong>не является</strong> прямым ranking factor. Но:</p>
+<ul class="content-list">
+<li>Schema даёт Rich Results → выше CTR → больше кликов → косвенный эффект на ranking</li>
+<li>Schema даёт ясность для AI → больше citations → больше brand search → косвенный эффект</li>
+<li>Schema устраняет ambiguity → Google лучше понимает страницу</li>
+
+</ul>
+<p><strong>Вывод Middle:</strong> относитесь к Schema как к «обязательной гигиене» — не как к ranking factor, а как к инфраструктуре, без которой современный SEO не работает.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-2" class="section-title"><span class="section-number">2.</span> Форматы: JSON-LD vs Microdata vs RDFa</h2>
+
+<h3 class="subsection-title">Сравнение</h3>
+
+<div class="table-container"><table><thead><tr><th>Формат</th><th>Где живёт</th><th>Поддержка</th><th>Сложность</th><th>Рекомендация Google</th></tr></thead><tbody><tr><td><strong>JSON-LD</strong></td><td>`&lt;script&gt;` в `&lt;head&gt;` или `&lt;body&gt;`</td><td>Все поисковики</td><td>Низкая</td><td>✅ Предпочтительный</td></tr><tr><td><strong>Microdata</strong></td><td>Inline атрибуты в HTML</td><td>Все поисковики</td><td>Средняя</td><td>⚠️ Поддерживается, но устаревает</td></tr><tr><td><strong>RDFa</strong></td><td>Inline атрибуты в HTML</td><td>Все поисковики</td><td>Высокая</td><td>⚠️ Редко используется</td></tr></tbody></table></div>
+
+<h3 class="subsection-title">Пример: один Product тремя способами</h3>
+
+<p><strong>JSON-LD (рекомендуется):</strong></p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">HTML</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-html">&lt;script type="application/ld+json"&gt;
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Кроссовки Nike Air Max",
+  "image": "https://example.com/img/nike-air-max.jpg",
+  "description": "Беговые кроссовки с амортизацией Air Max",
+  "sku": "NM-001",
+  "brand": {
+    "@type": "Brand",
+    "name": "Nike"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "8990",
+    "priceCurrency": "RUB",
+    "availability": "https://schema.org/InStock",
+    "url": "https://example.com/nike-air-max/"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.6",
+    "reviewCount": "234"
+  }
+}
+&lt;/script&gt;</code></pre></div>
+
+<p><strong>Microdata (устаревает):</strong></p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">HTML</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-html">&lt;div itemscope itemtype="https://schema.org/Product"&gt;
+  &lt;span itemprop="name"&gt;Кроссовки Nike Air Max&lt;/span&gt;
+  &lt;img itemprop="image" src="https://example.com/img/nike-air-max.jpg"&gt;
+  &lt;span itemprop="brand" itemscope itemtype="https://schema.org/Brand"&gt;
+    &lt;span itemprop="name"&gt;Nike&lt;/span&gt;
+  &lt;/span&gt;
+  &lt;div itemprop="offers" itemscope itemtype="https://schema.org/Offer"&gt;
+    &lt;span itemprop="price"&gt;8990&lt;/span&gt;
+    &lt;meta itemprop="priceCurrency" content="RUB"&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre></div>
+
+<p><strong>Правило Middle:</strong> В 99% случаев используем JSON-LD. Исключение: legacy CMS без возможности кастомизации head.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-3" class="section-title"><span class="section-number">3.</span> Карта типов Schema по типам страниц</h2>
+
+<h3 class="subsection-title">Полная декомпозиция: какой тип Schema на какой странице</h3>
+
+<div class="table-container"><table><thead><tr><th>Тип страницы</th><th>Primary Schema</th><th>Secondary Schema</th><th>Optional</th></tr></thead><tbody><tr><td><strong>Главная</strong></td><td>Organization / LocalBusiness</td><td>WebSite (with SearchAction)</td><td>BreadcrumbList</td></tr><tr><td><strong>Категория e-com</strong></td><td>CollectionPage</td><td>ItemList + Product (each)</td><td>BreadcrumbList</td></tr><tr><td><strong>Карточка товара</strong></td><td>Product</td><td>Offer, AggregateRating, Review</td><td>BreadcrumbList, Video</td></tr><tr><td><strong>Статья блога</strong></td><td>Article / BlogPosting / NewsArticle</td><td>Person (author), Organization (publisher)</td><td>FAQPage, HowTo, Video</td></tr><tr><td><strong>Гайд / How-To</strong></td><td>HowTo</td><td>Step (каждый шаг)</td><td>Video, BreadcrumbList</td></tr><tr><td><strong>FAQ-страница</strong></td><td>FAQPage</td><td>—</td><td>BreadcrumbList</td></tr><tr><td><strong>Авторы / About</strong></td><td>Person</td><td>Organization</td><td>—</td></tr><tr><td><strong>Контакты</strong></td><td>ContactPage / LocalBusiness</td><td>PostalAddress, GeoCoordinates</td><td>OpeningHoursSpecification</td></tr><tr><td><strong>Услуги</strong></td><td>Service</td><td>LocalBusiness, Offer</td><td>—</td></tr><tr><td><strong>События</strong></td><td>Event</td><td>Place, Offer, Performer</td><td>—</td></tr><tr><td><strong>Курсы</strong></td><td>Course</td><td>Person (instructor), CourseInstance</td><td>—</td></tr><tr><td><strong>Рецепты</strong></td><td>Recipe</td><td>NutritionInformation, Video</td><td>—</td></tr><tr><td><strong>Видео</strong></td><td>VideoObject</td><td>—</td><td>Clip, BroadcastEvent</td></tr><tr><td><strong>Job posting</strong></td><td>JobPosting</td><td>Organization (hiringOrganization)</td><td>—</td></tr><tr><td><strong>Software</strong></td><td>SoftwareApplication</td><td>AggregateRating, Offer</td><td>—</td></tr><tr><td><strong>Книга</strong></td><td>Book</td><td>Person (author), Offer</td><td>Review</td></tr><tr><td><strong>Подкаст-эпизод</strong></td><td>PodcastEpisode</td><td>PodcastSeries, AudioObject</td><td>—</td></tr><tr><td><strong>Отзыв</strong></td><td>Review</td><td>Thing (itemReviewed), Rating</td><td>—</td></tr><tr><td><strong>Local Business</strong></td><td>LocalBusiness (или подтип)</td><td>PostalAddress, GeoCoordinates, OpeningHoursSpecification</td><td>Service, Review</td></tr><tr><td><strong>Q&A форум</strong></td><td>QAPage</td><td>Question, Answer</td><td>—</td></tr></tbody></table></div>
+
+<h3 class="subsection-title">Подтипы LocalBusiness (важно для Local SEO)</h3>
+
+<p>LocalBusiness имеет много подтипов:</p>
+<ul class="content-list">
+<li>Restaurant, BarOrPub, CafeOrCoffeeShop</li>
+<li>Store (Supermarket, FurnitureStore, ElectronicsStore, ClothingStore...)</li>
+<li>ProfessionalService (LegalService, FinancialService, AccountingService...)</li>
+<li>MedicalBusiness (Dentist, Pharmacy, Physician, MedicalClinic...)</li>
+<li>Hotel, LodgingBusiness</li>
+<li>AutomotiveBusiness (AutoRepair, GasStation, AutoDealer...)</li>
+
+</ul>
+<p>Используйте максимально специфичный подтип — это улучшает Knowledge Graph entry.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-4" class="section-title"><span class="section-number">4.</span> Глубокий разбор ключевых типов</h2>
+
+<h3 class="subsection-title">Article / BlogPosting / NewsArticle</h3>
+
+<p><strong>Когда использовать какой:</strong></p>
+<ul class="content-list">
+<li><strong>Article</strong> — общий тип для контентных страниц</li>
+<li><strong>BlogPosting</strong> — для блог-постов</li>
+<li><strong>NewsArticle</strong> — для новостных материалов (требуется для Google News)</li>
+
+</ul>
+<p><strong>Полный пример:</strong></p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">JSON</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "10 техник SEO для B2B SaaS в 2026 году",
+  "alternativeHeadline": "Полное руководство по B2B SEO",
+  "image": [
+    "https://example.com/img/article-1x1.jpg",
+    "https://example.com/img/article-4x3.jpg",
+    "https://example.com/img/article-16x9.jpg"
+  ],
+  "datePublished": "2026-03-15T08:00:00+03:00",
+  "dateModified": "2026-03-20T14:30:00+03:00",
+  "author": {
+    "@type": "Person",
+    "name": "Иван Петров",
+    "url": "https://example.com/authors/ivan-petrov",
+    "sameAs": [
+      "https://www.linkedin.com/in/ivan-petrov-seo",
+      "https://twitter.com/ivanseo"
+    ],
+    "jobTitle": "Head of SEO",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Acme SaaS"
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Acme SaaS",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://example.com/logo.png",
+      "width": 600,
+      "height": 60
+    }
+  },
+  "description": "Полное руководство по SEO для B2B SaaS-компаний.",
+  "wordCount": 4280,
+  "keywords": "SEO, B2B, SaaS, 2026",
+  "articleBody": "...",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://example.com/blog/b2b-seo-2026/"
+  }
+}</code></pre></div>
+
+<p><strong>Критичные поля для Google:</strong></p>
+<ul class="content-list">
+<li>`headline` ≤ 110 символов</li>
+<li>`image` — минимум 1200px ширины</li>
+<li>`datePublished` обязателен</li>
+<li>`author` с типом Person (не строкой!)</li>
+<li>`publisher` с logo (60px высота минимум)</li>
+
+</ul>
+<h3 class="subsection-title">Product (для E-commerce)</h3>
+
+<p><strong>Обязательные поля для Rich Results:</strong></p>
+<ul class="content-list">
+<li>`name`</li>
+<li>`image`</li>
+<li>`offers` (with price + priceCurrency + availability)</li>
+<li>`aggregateRating` ИЛИ `review` (для звёзд)</li>
+
+</ul>
+<p><strong>Расширенный пример:</strong></p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">JSON</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-json">{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "iPhone 16 Pro 256GB",
+  "image": [
+    "https://example.com/img/iphone-1.jpg",
+    "https://example.com/img/iphone-2.jpg"
+  ],
+  "description": "Apple iPhone 16 Pro, 256GB, Natural Titanium",
+  "sku": "IPH16PRO256NT",
+  "mpn": "APPLE-IPHONE-16-PRO-256",
+  "gtin13": "0194253931256",
+  "brand": {
+    "@type": "Brand",
+    "name": "Apple"
+  },
+  "manufacturer": {
+    "@type": "Organization",
+    "name": "Apple Inc."
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://example.com/iphone-16-pro/",
+    "price": "129990",
+    "priceCurrency": "RUB",
+    "priceValidUntil": "2026-12-31",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "seller": {
+      "@type": "Organization",
+      "name": "Acme Store"
+    },
+    "shippingDetails": {
+      "@type": "OfferShippingDetails",
+      "shippingRate": {
+        "@type": "MonetaryAmount",
+        "value": 0,
+        "currency": "RUB"
+      },
+      "deliveryTime": {
+        "@type": "ShippingDeliveryTime",
+        "businessDays": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "https://schema.org/Monday-Friday"
+        },
+        "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 1,
+          "maxValue": 3,
+          "unitCode": "DAY"
+        }
+      }
+    },
+    "hasMerchantReturnPolicy": {
+      "@type": "MerchantReturnPolicy",
+      "applicableCountry": "RU",
+      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+      "merchantReturnDays": 14,
+      "returnMethod": "https://schema.org/ReturnByMail",
+      "returnFees": "https://schema.org/FreeReturn"
+    }
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.7",
+    "reviewCount": "1248",
+    "bestRating": "5",
+    "worstRating": "1"
+  },
+  "review": [
+    {
+      "@type": "Review",
+      "author": {"@type": "Person", "name": "Анна К."},
+      "datePublished": "2026-03-10",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5"
+      },
+      "reviewBody": "Отличный телефон!"
+    }
+  ]
+}</code></pre></div>
+
+<p><strong>Важное обновление 2024:</strong> для Product Rich Results теперь требуется `shippingDetails` И `hasMerchantReturnPolicy` (либо настроить на уровне Merchant Center).</p>
+
+<h3 class="subsection-title">FAQPage</h3>
+
+<p><strong>Когда использовать:</strong> только на страницах с реальной FAQ-секцией. Запрещено использовать на: продуктовых страницах с псевдо-FAQ, главной странице с маркетинговыми вопросами.</p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">JSON</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-json">{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Сколько стоит подписка?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Базовая подписка стоит $29/мес. Pro — $99/мес. Enterprise — индивидуально."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Есть ли бесплатная версия?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Да, есть бесплатный тариф с ограничениями на 1000 операций в месяц."
+      }
+    }
+  ]
+}</code></pre></div>
+
+<p><strong>Внимание 2024+:</strong> Google ограничил отображение FAQ Rich Results только для authoritative governmental и health-сайтов. Для коммерческих сайтов FAQ Schema по-прежнему помогает AI Overviews и Featured Snippets, но не даёт визуальных FAQ-аккордеонов в SERP.</p>
+
+<h3 class="subsection-title">HowTo</h3>
+
+<p><strong>Когда использовать:</strong> пошаговые инструкции (рецепты, ремонт, настройка).</p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">JSON</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-json">{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "Как настроить Google Search Console",
+  "description": "Пошаговая инструкция по подключению сайта к GSC",
+  "image": "https://example.com/img/gsc-setup.jpg",
+  "totalTime": "PT15M",
+  "estimatedCost": {
+    "@type": "MonetaryAmount",
+    "currency": "USD",
+    "value": "0"
+  },
+  "supply": [
+    {"@type": "HowToSupply", "name": "Google аккаунт"}
+  ],
+  "tool": [
+    {"@type": "HowToTool", "name": "Браузер"}
+  ],
+  "step": [
+    {
+      "@type": "HowToStep",
+      "name": "Открыть GSC",
+      "text": "Перейдите на search.google.com/search-console",
+      "image": "https://example.com/img/step-1.jpg",
+      "url": "https://example.com/guide#step-1"
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Добавить сайт",
+      "text": "Нажмите 'Добавить ресурс' и введите URL",
+      "image": "https://example.com/img/step-2.jpg"
+    }
+  ]
+}</code></pre></div>
+
+<p><strong>Внимание 2023+:</strong> Google ограничил HowTo Rich Results только мобильной выдачей. Но markup всё равно полезен для AI Overviews.</p>
+
+<h3 class="subsection-title">Organization / LocalBusiness</h3>
+
+<p><strong>Размещение:</strong> обязательно на главной странице.</p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">JSON</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-json">{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Acme SaaS",
+  "alternateName": "Acme",
+  "url": "https://acme.com",
+  "logo": "https://acme.com/logo.png",
+  "description": "Платформа email-маркетинга для B2B компаний",
+  "foundingDate": "2018",
+  "founders": [
+    {"@type": "Person", "name": "John Smith"}
+  ],
+  "numberOfEmployees": {
+    "@type": "QuantitativeValue",
+    "minValue": 50,
+    "maxValue": 100
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "123 Main St",
+    "addressLocality": "San Francisco",
+    "addressRegion": "CA",
+    "postalCode": "94105",
+    "addressCountry": "US"
+  },
+  "contactPoint": [
+    {
+      "@type": "ContactPoint",
+      "telephone": "+1-415-555-0100",
+      "contactType": "customer service",
+      "areaServed": "Worldwide",
+      "availableLanguage": ["English", "Russian"]
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/acme",
+    "https://twitter.com/acme",
+    "https://www.linkedin.com/company/acme",
+    "https://github.com/acme",
+    "https://www.youtube.com/@acme",
+    "https://en.wikipedia.org/wiki/Acme_SaaS"
+  ]
+}</code></pre></div>
+
+<p><strong>`sameAs` — критично для Knowledge Graph.</strong> Указывайте ВСЕ официальные профили компании.</p>
+
+<h3 class="subsection-title">BreadcrumbList</h3>
+
+<p><strong>Размещение:</strong> на всех внутренних страницах (категории, товары, статьи).</p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">JSON</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-json">{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Главная",
+      "item": "https://example.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Каталог",
+      "item": "https://example.com/catalog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Кроссовки",
+      "item": "https://example.com/catalog/shoes/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Nike Air Max"
+    }
+  ]
+}</code></pre></div>
+
+<p><strong>Внимание:</strong> последний элемент НЕ должен иметь `item` (это текущая страница).</p>
+
+<h3 class="subsection-title">VideoObject</h3>
+
+<p><strong>Размещение:</strong> на страницах с видео-контентом.</p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">JSON</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-json">{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "Обзор iPhone 16 Pro",
+  "description": "Полный обзор нового флагмана Apple",
+  "thumbnailUrl": [
+    "https://example.com/thumb-1x1.jpg",
+    "https://example.com/thumb-4x3.jpg",
+    "https://example.com/thumb-16x9.jpg"
+  ],
+  "uploadDate": "2026-03-15T08:00:00+03:00",
+  "duration": "PT12M34S",
+  "contentUrl": "https://example.com/video.mp4",
+  "embedUrl": "https://www.youtube.com/embed/abc123",
+  "interactionStatistic": {
+    "@type": "InteractionCounter",
+    "interactionType": {"@type": "WatchAction"},
+    "userInteractionCount": 124350
+  }
+}</code></pre></div>
+
+<h3 class="subsection-title">Person (для авторов)</h3>
+
+<p><strong>Критично для E-E-A-T и AEO.</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">JSON</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-json">{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Иван Петров",
+  "givenName": "Иван",
+  "familyName": "Петров",
+  "alternateName": "Ivan Petrov",
+  "image": "https://example.com/authors/ivan-petrov.jpg",
+  "url": "https://example.com/authors/ivan-petrov",
+  "jobTitle": "Head of SEO",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Acme SaaS"
+  },
+  "alumniOf": [
+    {
+      "@type": "EducationalOrganization",
+      "name": "МГУ им. Ломоносова"
+    }
+  ],
+  "knowsAbout": ["SEO", "Marketing Analytics", "Content Strategy"],
+  "sameAs": [
+    "https://www.linkedin.com/in/ivan-petrov-seo",
+    "https://twitter.com/ivanseo",
+    "https://github.com/ivanseo"
+  ]
+}</code></pre></div>
+
+<hr class="section-divider">
+
+<h2 id="section-5" class="section-title"><span class="section-number">5.</span> Валидация Schema</h2>
+
+<h3 class="subsection-title">Инструменты валидации</h3>
+
+<div class="table-container"><table><thead><tr><th>Инструмент</th><th>URL</th><th>Назначение</th></tr></thead><tbody><tr><td><strong>Google Rich Results Test</strong></td><td>search.google.com/test/rich-results</td><td>Проверка под выдачу Google</td></tr><tr><td><strong>Schema.org Validator</strong></td><td>validator.schema.org</td><td>Проверка корректности syntax</td></tr><tr><td><strong>GSC → Enhancements</strong></td><td>search.google.com/search-console</td><td>Мониторинг проиндексированных Rich Results</td></tr><tr><td><strong>Schema App Validator</strong></td><td>schemaapp.com/validator</td><td>Расширенная валидация</td></tr><tr><td><strong>JSON-LD Playground</strong></td><td>json-ld.org/playground</td><td>Песочница для experimentation</td></tr><tr><td><strong>Bing Markup Validator</strong></td><td>В Bing Webmaster Tools → Diagnostics</td><td>Для Bing rich results</td></tr></tbody></table></div>
+
+<h3 class="subsection-title">Workflow валидации</h3>
+
+<p><strong>1. На этапе разработки:</strong></p>
+<ul class="content-list">
+<li>Schema.org Validator → проверка syntax</li>
+<li>Rich Results Test → проверка eligibility для Rich Results</li>
+
+</ul>
+<p><strong>2. На staging:</strong></p>
+<ul class="content-list">
+<li>Screaming Frog → Custom Extraction → Schema на каждой странице</li>
+<li>Bulk run через Rich Results Test API</li>
+
+</ul>
+<p><strong>3. В production:</strong></p>
+<ul class="content-list">
+<li>GSC → Enhancements → ежедневный мониторинг</li>
+<li>Custom Python скрипт + Schema.org Validator API</li>
+
+</ul>
+<h3 class="subsection-title">Типичные ошибки в Schema</h3>
+
+<div class="table-container"><table><thead><tr><th>Ошибка</th><th>Пример</th><th>Исправление</th></tr></thead><tbody><tr><td>Missing required field</td><td>Product без `name`</td><td>Добавить поле</td></tr><tr><td>Wrong type for field</td><td>`datePublished: "March 15"`</td><td>ISO 8601: `"2026-03-15T08:00:00Z"`</td></tr><tr><td>Spammy reviews</td><td>1000 reviews 5⭐ без UGC</td><td>Использовать настоящие reviews</td></tr><tr><td>Self-serving reviews</td><td>Review where author=organization</td><td>Убрать или использовать другой тип</td></tr><tr><td>FAQ на нерелевантной странице</td><td>FAQ Schema на главной</td><td>Использовать только на реальной FAQ-странице</td></tr><tr><td>HowTo с одним шагом</td><td>HowTo с `step: [step1]`</td><td>HowTo требует минимум 2 шага</td></tr><tr><td>Image меньше требуемого</td><td>`image: tiny.jpg (200x200)`</td><td>Использовать минимум 1200px</td></tr><tr><td>Currency mismatch</td><td>Price в USD, currency RUB</td><td>Согласовать</td></tr><tr><td>Дубликаты Schema</td><td>Article + Product на одной странице</td><td>Выбрать основной тип</td></tr><tr><td>Missing `@context`</td><td>JSON-LD без `"@context": "https://schema.org"`</td><td>Добавить обязательное поле</td></tr></tbody></table></div>
+
+<hr class="section-divider">
+
+<h2 id="section-6" class="section-title"><span class="section-number">6.</span> Массовая генерация Schema</h2>
+
+<h3 class="subsection-title">Когда нужна автоматизация</h3>
+
+<ul class="content-list">
+<li>E-commerce с 1000+ товарами</li>
+<li>Блоги с 100+ статьями</li>
+<li>Каталоги услуг с 50+ страницами</li>
+<li>Многоязычные сайты</li>
+
+</ul>
+<h3 class="subsection-title">Python-скрипт: массовая генерация Product Schema</h3>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">PYTHON</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-python">import pandas as pd
+import json
+
+def generate_product_schema(row):
+    """Генерирует Schema.org Product для одного товара."""
+    schema = {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": row['name'],
+        "image": row['image_url'],
+        "description": row['description'][:500],
+        "sku": row['sku'],
+        "brand": {
+            "@type": "Brand",
+            "name": row['brand']
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": row['url'],
+            "price": str(row['price']),
+            "priceCurrency": row['currency'],
+            "availability": (
+                "https://schema.org/InStock"
+                if row['stock'] &gt; 0
+                else "https://schema.org/OutOfStock"
+            ),
+            "priceValidUntil": "2026-12-31"
+        }
+    }
+
+    if pd.notna(row.get('rating_value')) and pd.notna(row.get('review_count')):
+        if row['review_count'] &gt; 0:
+            schema['aggregateRating'] = {
+                "@type": "AggregateRating",
+                "ratingValue": str(row['rating_value']),
+                "reviewCount": str(int(row['review_count']))
+            }
+
+    if pd.notna(row.get('gtin13')):
+        schema['gtin13'] = str(row['gtin13'])
+
+    return schema
+
+# Загружаем каталог
+df = pd.read_csv('products_catalog.csv')
+
+# Генерируем Schema для каждого товара
+df['schema_json'] = df.apply(generate_product_schema, axis=1)
+
+# Сохраняем как отдельные файлы для импорта в CMS
+output = []
+for _, row in df.iterrows():
+    schema_str = json.dumps(row['schema_json'], ensure_ascii=False, indent=2)
+    output.append({
+        'sku': row['sku'],
+        'url': row['url'],
+        'schema_script': f'&lt;script type="application/ld+json"&gt;\n{schema_str}\n&lt;/script&gt;'
+    })
+
+result_df = pd.DataFrame(output)
+result_df.to_csv('schema_to_import.csv', index=False)
+
+print(f"Сгенерировано {len(output)} Product Schema")</code></pre></div>
+
+<h3 class="subsection-title">Шаблон для CMS (Shopify Liquid)</h3>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">LIQUID</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-liquid">&lt;script type="application/ld+json"&gt;
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": {{ product.title | json }},
+  "image": [
+    {% for image in product.images %}
+      {{ image | img_url: '1200x' | prepend: 'https:' | json }}{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ],
+  "description": {{ product.description | strip_html | json }},
+  "sku": {{ product.selected_or_first_available_variant.sku | json }},
+  "brand": {
+    "@type": "Brand",
+    "name": {{ product.vendor | json }}
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": {{ shop.url | append: product.url | json }},
+    "price": {{ product.price | money_without_currency | strip_html | json }},
+    "priceCurrency": {{ shop.currency | json }},
+    "availability": "{% if product.available %}https://schema.org/InStock{% else %}https://schema.org/OutOfStock{% endif %}"
+  }
+}
+&lt;/script&gt;</code></pre></div>
+
+<h3 class="subsection-title">Шаблон для WordPress (через Yoast / Rank Math)</h3>
+
+<p>Yoast SEO 14+ и Rank Math генерируют Schema автоматически:</p>
+<ul class="content-list">
+<li>Article для постов</li>
+<li>WebPage для страниц</li>
+<li>Organization для сайта (через настройки)</li>
+<li>BreadcrumbList на каждой странице</li>
+
+</ul>
+<p><strong>Дополнительная конфигурация через PHP в functions.php:</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">PHP</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-php">add_filter( 'wpseo_schema_article', 'extend_article_schema' );
+function extend_article_schema( $data ) {
+    $data['wordCount'] = str_word_count( strip_tags( get_the_content() ) );
+    $data['keywords'] = implode( ', ', wp_get_post_tags( get_the_ID(), array( 'fields' =&gt; 'names' ) ) );
+    return $data;
+}</code></pre></div>
+
+<hr class="section-divider">
+
+<h2 id="section-7" class="section-title"><span class="section-number">7.</span> Schema для AEO/AI Overviews</h2>
+
+<h3 class="subsection-title">Как AI-движки используют Schema</h3>
+
+<p>LLM при поиске «доверяют» структурированным данным больше, чем сырому тексту:</p>
+
+<ol class="content-list numbered-list">
+<li><strong>ChatGPT Search / SearchGPT:</strong> Sources page показывает «structured data confidence» индикатор</li>
+<li><strong>Perplexity:</strong> Активно цитирует Article + FAQPage + Person Schema</li>
+<li><strong>Google AI Overview:</strong> Использует FAQPage, HowTo, Product для формирования ответов</li>
+<li><strong>Bing Copilot:</strong> Тесно интегрирован со Schema из Bing Webmaster</li>
+<li><strong>Claude:</strong> Брeve Search → Schema влияет на ranking источников</li>
+
+</ol>
+<h3 class="subsection-title">Какие Schema критичны для AEO</h3>
+
+<p><strong>1. Article + Person (author)</strong></p>
+<p>LLM при цитировании укажет автора → это влияет на user trust.</p>
+
+<p><strong>2. FAQPage</strong></p>
+<p>LLM использует FAQ как готовые Q&A для ответов на похожие запросы.</p>
+
+<p><strong>3. HowTo</strong></p>
+<p>LLM использует пошаговые инструкции как ready-to-cite content.</p>
+
+<p><strong>4. Dataset / Statistic (новое)</strong></p>
+<p>Schema.org Dataset для оригинальных исследований — LLM цитируют как источник статистики.</p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">JSON</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-json">{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "B2B Email Marketing Benchmarks 2026",
+  "description": "Исследование 2,500 B2B компаний по email-маркетингу",
+  "url": "https://example.com/reports/email-2026",
+  "creator": {
+    "@type": "Organization",
+    "name": "Acme Research"
+  },
+  "datePublished": "2026-03-01",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "keywords": ["email marketing", "B2B", "benchmarks"]
+}</code></pre></div>
+
+<p><strong>5. ClaimReview (для фактчекинга)</strong></p>
+<p>Использование для статей-разоблачений мифов — повышает trust score LLM.</p>
+
+<h3 class="subsection-title">Новые типы Schema для AI-эпохи (2024-2026)</h3>
+
+<ul class="content-list">
+<li><strong>Quotation</strong> — для цитирования экспертов</li>
+<li><strong>Statement</strong> — для утверждений с источником</li>
+<li><strong>DefinedTerm</strong> — для глоссариев и определений</li>
+<li><strong>Comparison</strong> — для сравнительных таблиц (X vs Y)</li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="section-8" class="section-title"><span class="section-number">8.</span> Практический кейс: внедрение Schema на e-commerce</h2>
+
+<h3 class="subsection-title">Контекст</h3>
+
+<p><strong>Сайт:</strong> Интернет-магазин электроники</p>
+<p><strong>Размер:</strong> 8,500 товаров, 320 категорий, 1,200 страниц контента</p>
+<p><strong>Проблема:</strong> Schema внедрена частично, нет звёзд в сниппетах, низкий CTR</p>
+
+<h3 class="subsection-title">Аудит (Неделя 1)</h3>
+
+<p>Запустили Screaming Frog с Custom Extraction для Schema:</p>
+
+<div class="table-container"><table><thead><tr><th>Тип страниц</th><th>Текущий Schema</th><th>Quality</th></tr></thead><tbody><tr><td>Главная</td><td>Только базовый Organization</td><td>⚠️ Нет sameAs, нет logo</td></tr><tr><td>Категории</td><td>Нет Schema</td><td>❌</td></tr><tr><td>Товары</td><td>Product (52% страниц)</td><td>⚠️ Без aggregateRating, без shippingDetails</td></tr><tr><td>Блог</td><td>Article (78% страниц)</td><td>⚠️ author = "Admin" (string, не Person)</td></tr><tr><td>FAQ-страницы</td><td>Нет FAQPage</td><td>❌</td></tr><tr><td>Контакты</td><td>Нет LocalBusiness</td><td>❌</td></tr></tbody></table></div>
+
+<h3 class="subsection-title">План внедрения (Недели 2-6)</h3>
+
+<p><strong>Неделя 2: Organization + Главная</strong></p>
+<ul class="content-list">
+<li>Расширили Organization Schema на главной</li>
+<li>Добавили sameAs (LinkedIn, FB, IG, YouTube, VK)</li>
+<li>Добавили contactPoint с телефоном и языками</li>
+<li>Добавили WebSite Schema с SearchAction</li>
+
+</ul>
+<p><strong>Неделя 3: Product Schema (полная)</strong></p>
+<ul class="content-list">
+<li>Python-скрипт для массовой генерации</li>
+<li>Переписали Liquid-шаблон для Shopify</li>
+<li>Добавили: shippingDetails, hasMerchantReturnPolicy, aggregateRating</li>
+<li>Импорт всех данных reviews из app в JSON-LD</li>
+
+</ul>
+<p><strong>Неделя 4: Category Pages</strong></p>
+<ul class="content-list">
+<li>Добавили CollectionPage Schema</li>
+<li>Добавили BreadcrumbList на все категории и товары</li>
+<li>Добавили ItemList с топ-10 товаров категории</li>
+
+</ul>
+<p><strong>Неделя 5: Blog</strong></p>
+<ul class="content-list">
+<li>Заменили author "Admin" на Person с полным bio</li>
+<li>Добавили sameAs для авторов (LinkedIn)</li>
+<li>Добавили FAQPage Schema на 47 статей с FAQ-блоками</li>
+
+</ul>
+<p><strong>Неделя 6: LocalBusiness + контакты</strong></p>
+<ul class="content-list">
+<li>Добавили LocalBusiness Schema (подтип ElectronicsStore)</li>
+<li>Добавили openingHoursSpecification</li>
+<li>Добавили GeoCoordinates</li>
+<li>Связали с Google Business Profile</li>
+
+</ul>
+<h3 class="subsection-title">Валидация (Неделя 7)</h3>
+
+<ul class="content-list">
+<li>Прогнали все 10,020 страниц через Rich Results Test (batch)</li>
+<li>Найдено 312 ошибок — исправлено</li>
+<li>Submit обновлённого sitemap в GSC</li>
+
+</ul>
+<h3 class="subsection-title">Результаты через 60 дней</h3>
+
+<div class="table-container"><table><thead><tr><th>Метрика</th><th>До</th><th>После</th><th>Δ</th></tr></thead><tbody><tr><td>Страниц со звёздами в SERP</td><td>18%</td><td>84%</td><td><strong>+367%</strong></td></tr><tr><td>CTR категорий</td><td>3.2%</td><td>4.8%</td><td><strong>+50%</strong></td></tr><tr><td>CTR товаров</td><td>2.8%</td><td>4.6%</td><td><strong>+64%</strong></td></tr><tr><td>CTR блога (FAQ-аккордеоны)</td><td>4.1%</td><td>5.7%</td><td><strong>+39%</strong></td></tr><tr><td>Organic clicks (GSC)</td><td>145K/мес</td><td>218K/мес</td><td><strong>+50%</strong></td></tr><tr><td>Revenue from organic</td><td>$310K</td><td>$462K</td><td><strong>+49%</strong></td></tr><tr><td>Mentions в ChatGPT Search</td><td>baseline</td><td>+234%</td><td>—</td></tr><tr><td>Citations в Perplexity</td><td>baseline</td><td>+189%</td><td>—</td></tr></tbody></table></div>
+
+<p><strong>ROI Schema-внедрения:</strong></p>
+<ul class="content-list">
+<li>Затраты: 240 часов работы Middle SEO + dev support = $24,000</li>
+<li>Прирост revenue в первые 60 дней: $152K</li>
+<li>Payback: 9 дней</li>
+<li>ROI за год: $1.8M+ дополнительной выручки</li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="section-9" class="section-title"><span class="section-number">9.</span> Schema-мониторинг и поддержка</h2>
+
+<h3 class="subsection-title">GSC Enhancements</h3>
+
+<p>GSC → Enhancements показывает:</p>
+<ul class="content-list">
+<li><strong>Valid items</strong> — успешные Rich Results</li>
+<li><strong>Items with warnings</strong> — работает, но не оптимально</li>
+<li><strong>Errors</strong> — Rich Results не показывается</li>
+
+</ul>
+<p><strong>Setup алертов:</strong></p>
+<ol class="content-list numbered-list">
+<li>GSC → Enhancements → Каждый тип Schema</li>
+<li>Подписаться на email-уведомления</li>
+<li>Custom отчёт в Looker Studio с фильтрами</li>
+
+</ol>
+<h3 class="subsection-title">Custom Python мониторинг</h3>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">PYTHON</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-python">import requests
+import json
+import time
+
+def validate_schema_via_api(url):
+    """Проверяет Schema на странице через Schema.org Validator API."""
+    api_url = "https://validator.schema.org/validate"
+    response = requests.post(
+        api_url,
+        json={"url": url},
+        headers={"Content-Type": "application/json"}
+    )
+    return response.json()
+
+# Топ-100 страниц для daily check
+top_urls = [
+    'https://example.com/',
+    'https://example.com/shop/iphone-16-pro/',
+    # ... 98 more
+]
+
+errors = []
+for url in top_urls:
+    result = validate_schema_via_api(url)
+    if result.get('errors'):
+        errors.append({
+            'url': url,
+            'errors': result['errors'],
+            'timestamp': time.time()
+        })
+    time.sleep(1)  # rate limiting
+
+if errors:
+    # Email alert
+    send_alert_email(errors)
+
+print(f"Найдено {len(errors)} страниц с ошибками Schema")</code></pre></div>
+
+<h3 class="subsection-title">Cadence мониторинга</h3>
+
+<div class="table-container"><table><thead><tr><th>Cadence</th><th>Что проверяется</th></tr></thead><tbody><tr><td><strong>Ежедневно</strong></td><td>Топ-100 страниц через Rich Results Test</td></tr><tr><td><strong>Еженедельно</strong></td><td>Все Product/Article через GSC Enhancements</td></tr><tr><td><strong>Ежемесячно</strong></td><td>Полный Screaming Frog crawl с Custom Extraction</td></tr><tr><td><strong>Ежеквартально</strong></td><td>Google updates на Schema requirements → проверка соответствия</td></tr></tbody></table></div>
+
+<hr class="section-divider">
+
+<h2 id="section-10" class="section-title"><span class="section-number">10.</span> Антипаттерны Schema</h2>
+
+<h3 class="subsection-title">❌ 1. Spammy Reviews</h3>
+
+<p><strong>Что плохо:</strong> генерация поддельных 5-звёздных отзывов</p>
+<p><strong>Последствие:</strong> ручное действие от Google → потеря Rich Results на всём сайте</p>
+<p><strong>Как делать:</strong> только реальные UGC reviews</p>
+
+<h3 class="subsection-title">❌ 2. FAQ Schema на каждой странице</h3>
+
+<p><strong>Что плохо:</strong> FAQPage на главной, категориях, товарах, везде</p>
+<p><strong>Последствие:</strong> Google игнорирует, может пометить как spam</p>
+<p><strong>Как делать:</strong> только на реальных FAQ-страницах с настоящими Q&A</p>
+
+<h3 class="subsection-title">❌ 3. Schema, не соответствующая видимому контенту</h3>
+
+<p><strong>Что плохо:</strong> Product Schema с aggregateRating 4.9, но на странице нет отзывов</p>
+<p><strong>Последствие:</strong> ручное действие от Google</p>
+<p><strong>Как делать:</strong> Schema должна 1:1 отражать видимый контент</p>
+
+<h3 class="subsection-title">❌ 4. HowTo на маркетинговой странице</h3>
+
+<p><strong>Что плохо:</strong> HowTo Schema на «как купить наш продукт за 3 шага»</p>
+<p><strong>Последствие:</strong> игнорирование Google</p>
+<p><strong>Как делать:</strong> HowTo только на реальных пошаговых гайдах</p>
+
+<h3 class="subsection-title">❌ 5. Misleading event/job dates</h3>
+
+<p><strong>Что плохо:</strong> Event с датой через год → автоматический Rich Result, но событие vapor</p>
+<p><strong>Последствие:</strong> ручное действие</p>
+<p><strong>Как делать:</strong> только реальные события</p>
+
+<h3 class="subsection-title">❌ 6. Огромные Article без author Person</h3>
+
+<p><strong>Что плохо:</strong> Article Schema с `author: "Admin"`</p>
+<p><strong>Последствие:</strong> ниже trust score, хуже AEO</p>
+<p><strong>Как делать:</strong> author всегда типа Person с полными данными</p>
+
+<h3 class="subsection-title">❌ 7. Конфликтующие Schema на одной странице</h3>
+
+<p><strong>Что плохо:</strong> Article + Product + Recipe на одной странице (если контент смешанный)</p>
+<p><strong>Последствие:</strong> Google выбирает основной, остальные игнорируются</p>
+<p><strong>Как делать:</strong> один primary Schema + supporting (BreadcrumbList всегда ок)</p>
+
+<hr class="section-divider">
+
+<h2 id="section-11" class="section-title"><span class="section-number">11.</span> Roadmap внедрения Schema на сайте</h2>
+
+<h3 class="subsection-title">Месяц 1: Foundation</h3>
+
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-13-11822" class="checklist-checkbox" > <span class="checklist-text">Аудит существующих Schema через Screaming Frog</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-13-78404" class="checklist-checkbox" > <span class="checklist-text">Inventory: какой Schema нужен на каждом типе страниц</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-13-85119" class="checklist-checkbox" > <span class="checklist-text">Внедрить Organization + WebSite на главной</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-13-1752" class="checklist-checkbox" > <span class="checklist-text">Добавить BreadcrumbList везде</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-13-43118" class="checklist-checkbox" > <span class="checklist-text">Валидация: 100% страниц проходят Rich Results Test</span></label></li>
+
+</ul>
+<h3 class="subsection-title">Месяц 2: Primary Content Types</h3>
+
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-13-64798" class="checklist-checkbox" > <span class="checklist-text">Article на всех постах блога с Person (author)</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-13-46478" class="checklist-checkbox" > <span class="checklist-text">Product на всех товарах (с offers, aggregateRating, shipping)</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-13-66520" class="checklist-checkbox" > <span class="checklist-text">CollectionPage на категориях</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-13-96275" class="checklist-checkbox" > <span class="checklist-text">LocalBusiness если применимо</span></label></li>
+
+</ul>
+<h3 class="subsection-title">Месяц 3: Enhanced & AI-ready</h3>
+
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-13-94217" class="checklist-checkbox" > <span class="checklist-text">FAQPage на реальных FAQ-страницах</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-13-97100" class="checklist-checkbox" > <span class="checklist-text">HowTo на пошаговых гайдах</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-13-65828" class="checklist-checkbox" > <span class="checklist-text">VideoObject на видео-контенте</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-13-60132" class="checklist-checkbox" > <span class="checklist-text">Dataset на оригинальных исследованиях</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-13-82171" class="checklist-checkbox" > <span class="checklist-text">Quotation для экспертных цитат</span></label></li>
+
+</ul>
+<h3 class="subsection-title">Месяц 4: Monitoring & Iteration</h3>
+
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-13-53572" class="checklist-checkbox" > <span class="checklist-text">Setup GSC Enhancements alerts</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-13-72151" class="checklist-checkbox" > <span class="checklist-text">Custom dashboard в Looker Studio</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-13-44161" class="checklist-checkbox" > <span class="checklist-text">Python скрипт ежедневной валидации топ-100</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-13-54703" class="checklist-checkbox" > <span class="checklist-text">Месячный аудит Schema requirements (Google updates)</span></label></li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="glossary" class="section-title glossary-title"><span class="section-icon">📚</span> Ключевые понятия (Глоссарий)</h2>
+
+<ul class="content-list">
+<li><strong>Schema.org</strong> — стандарт структурированных данных, поддерживаемый Google, Bing и Yahoo.</li>
+<li><strong>JSON-LD</strong> — рекомендуемый формат для встраивания Schema, через `&lt;script type="application/ld+json"&gt;`.</li>
+<li><strong>Rich Results</strong> — расширенные сниппеты в SERP с дополнительной информацией.</li>
+<li><strong>Knowledge Graph</strong> — граф сущностей Google, в который попадают компании, люди, события.</li>
+<li><strong>Knowledge Panel</strong> — блок справа в SERP с информацией о сущности.</li>
+<li><strong>Microdata</strong> — устаревший формат Schema через HTML-атрибуты.</li>
+<li><strong>RDFa</strong> — альтернативный формат Schema, редко используется.</li>
+<li><strong>Organization Schema</strong> — описание компании, обязательно на главной странице.</li>
+<li><strong>LocalBusiness Schema</strong> — для бизнесов с физическим адресом.</li>
+<li><strong>Article / BlogPosting / NewsArticle</strong> — типы Schema для контентных страниц.</li>
+<li><strong>Product Schema</strong> — для товаров e-commerce.</li>
+<li><strong>Offer</strong> — вложенный тип Schema для цены, наличия, валюты.</li>
+<li><strong>AggregateRating</strong> — агрегированный рейтинг (звёзды + кол-во отзывов).</li>
+<li><strong>Review</strong> — индивидуальный отзыв с автором и рейтингом.</li>
+<li><strong>BreadcrumbList</strong> — хлебные крошки, для всех внутренних страниц.</li>
+<li><strong>FAQPage</strong> — для страниц с FAQ-секциями.</li>
+<li><strong>HowTo</strong> — для пошаговых инструкций (минимум 2 шага).</li>
+<li><strong>VideoObject</strong> — для видео с обязательными thumbnail, uploadDate, duration.</li>
+<li><strong>Person</strong> — для авторов, экспертов (критично для E-E-A-T).</li>
+<li><strong>sameAs</strong> — массив URL на профили сущности в других сетях (LinkedIn, Wikipedia, и т.д.).</li>
+<li><strong>Dataset Schema</strong> — для оригинальных исследований и отчётов.</li>
+<li><strong>Quotation Schema</strong> — для цитат экспертов.</li>
+<li><strong>DefinedTerm</strong> — для словарей и определений.</li>
+<li><strong>Rich Results Test</strong> — инструмент Google для проверки Schema.</li>
+<li><strong>Schema.org Validator</strong> — official validator от schema.org.</li>
+<li><strong>GSC Enhancements</strong> — отчёт в Google Search Console по проиндексированным Rich Results.</li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="checklist" class="section-title checklist-title"><span class="section-icon">✓</span> Чек-лист знаний модуля</h2>
+
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-13-34407" class="checklist-checkbox" > <span class="checklist-text">Я понимаю модель Schema.org и могу выбрать правильный тип для любой страницы.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-13-80609" class="checklist-checkbox" > <span class="checklist-text">Я могу написать JSON-LD для 10 основных типов Schema без обращения к документации.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-13-54353" class="checklist-checkbox" > <span class="checklist-text">Я знаю, какие поля обязательны для каждого типа Rich Results.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-13-8274" class="checklist-checkbox" > <span class="checklist-text">Я могу валидировать Schema через 3 разных инструмента.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-13-69083" class="checklist-checkbox" > <span class="checklist-text">Я знаю типичные ошибки в Schema и могу их избежать.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-13-84408" class="checklist-checkbox" > <span class="checklist-text">Я могу написать Python-скрипт массовой генерации Product Schema.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-13-2794" class="checklist-checkbox" > <span class="checklist-text">Я могу настроить мониторинг Schema через GSC Enhancements.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-13-46877" class="checklist-checkbox" > <span class="checklist-text">Я знаю требования Google к каждому типу Rich Result.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-13-31279" class="checklist-checkbox" > <span class="checklist-text">Я понимаю роль Schema в AEO/GEO и могу настроить под AI-поиск.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-13-98592" class="checklist-checkbox" > <span class="checklist-text">Я знаю 7 антипаттернов Schema и их последствия.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-13-35127" class="checklist-checkbox" > <span class="checklist-text">Я могу составить 4-месячный roadmap внедрения Schema на сайте.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-13-24684" class="checklist-checkbox" > <span class="checklist-text">Я могу настроить Schema в WordPress (Yoast/Rank Math) и Shopify (Liquid).</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-13-42852" class="checklist-checkbox" > <span class="checklist-text">Я понимаю обновления Google 2023-2026: ограничения FAQ, HowTo, требования Product.</span></label></li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="questions" class="section-title questions-title"><span class="section-icon">❓</span> Контрольные вопросы</h2>
+
+<ol class="content-list numbered-list">
+<li>Чем JSON-LD предпочтительнее Microdata? Почему Google рекомендует именно его?</li>
+<li>Какие 5 обязательных полей нужны Product для появления Rich Results со звёздами?</li>
+<li>Что произойдёт, если разместить FAQPage Schema на главной странице с маркетинговыми вопросами?</li>
+<li>Что такое Knowledge Graph и какие 3-4 типа Schema помогают в него попасть?</li>
+<li>Когда использовать Article, BlogPosting и NewsArticle?</li>
+<li>Почему `sameAs` критично для Organization Schema?</li>
+<li>Какие 6 типов Schema критичны для AEO/GEO?</li>
+<li>Как валидировать Schema через 3 разных инструмента? Какие плюсы/минусы каждого?</li>
+<li>Что изменилось в Product Rich Results с 2024 года (shippingDetails, returns)?</li>
+<li>Почему BreadcrumbList должен быть на всех внутренних страницах?</li>
+<li>Какие 7 антипаттернов Schema приводят к ручному действию Google?</li>
+<li>Опишите Python-подход к массовой генерации Schema для 10,000 товаров.</li>
+<li>Что такое Dataset Schema и зачем оно нужно в эпоху LLM?</li>
+<li>Какая разница между Quotation и Statement Schema? Зачем они появились?</li>
+<li>Какие данные брать в `Person` Schema для автора статьи?</li>
+<li>Как Yoast/Rank Math автоматизируют Schema в WordPress?</li>
+<li>Какие требования Google к изображениям в Schema (размеры, форматы)?</li>
+<li>Что мониторить в GSC Enhancements ежедневно/еженедельно/ежемесячно?</li>
+<li>Почему HowTo Schema потеряла Rich Results, но всё ещё полезна?</li>
+<li>Как Schema влияет на CTR в SERP (с конкретными цифрами по типам)?</li>
+
+</ol>
+<hr class="section-divider">
+
+<h2 id="section-12" class="section-title"><span class="section-number">12.</span> Практические задания</h2>
+
+<h3 class="subsection-title">Задание M13.1 — Schema Audit реального сайта</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Выберите реальный сайт (минимум 50 страниц).</li>
+<li>Используя Screaming Frog Custom Extraction, выгрузите Schema со всех страниц.</li>
+<li>Категоризируйте: что есть / что отсутствует / что некорректно.</li>
+<li>Составьте Schema Implementation Roadmap.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Schema Audit Report + Roadmap.</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание M13.2 — Внедрение 5 типов Schema</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>На реальном или тестовом сайте внедрите минимум 5 типов Schema:</li>
+</ol>
+<ul class="content-list">
+<li>Organization</li>
+<li>Article + Person</li>
+<li>BreadcrumbList</li>
+<li>FAQPage</li>
+<li>Один на выбор: Product / Service / Event / Course</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Валидируйте все через Rich Results Test.</li>
+<li>Submit в GSC, дождитесь индексации.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> скриншоты Rich Results Test + ссылки на страницы.</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание M13.3 — Python-скрипт массовой генерации</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Возьмите CSV с каталогом товаров (100+).</li>
+<li>Напишите Python-скрипт, генерирующий JSON-LD Product Schema для каждого.</li>
+<li>Включите валидацию: проверка обязательных полей, форматов.</li>
+<li>Экспортируйте в формат, пригодный для импорта в CMS.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Python-скрипт + сэмпл сгенерированных Schema.</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание M13.4 — Schema Monitoring Dashboard</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Настройте GSC Enhancements alerts.</li>
+<li>Создайте Looker Studio дашборд с метриками:</li>
+</ol>
+<ul class="content-list">
+<li>Valid Items / Warnings / Errors по типам</li>
+<li>Динамика за 30/60/90 дней</li>
+<li>Топ-страницы с ошибками</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Настройте еженедельные email-отчёты.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> ссылка на дашборд + скриншоты.</p>
+
+<hr class="section-divider">
+
+<h2 id="result" class="section-title result-title"><span class="section-icon">🏆</span> Результат модуля</h2>
+
+<p>Вы свободно владеете Schema.org на уровне Middle SEO: знаете все ключевые типы, можете писать JSON-LD без документации, понимаете требования Google к Rich Results, умеете валидировать и автоматизировать массовую генерацию, мониторить и реагировать на ошибки. Вы понимаете роль Schema в AEO/GEO-эпохе и можете использовать структурированные данные для повышения цитируемости в AI-поиске. Этого достаточно, чтобы вести Schema-проект на сайте любого масштаба и оптимизировать CTR через Rich Results.</p>
+
+                    </article>
+                    <footer class="content-footer">
+                        
+        <div class="next-module-card">
+            <span class="next-label">СЛЕДУЮЩИЙ МОДУЛЬ</span>
+            <h3 class="next-title">M-14: Log file analysis</h3>
+            <a href="M-14_Log_File_Analysis.html" class="btn-primary btn-next-module">Начать модуль &rarr;</a>
+        </div>
+        
+                    </footer>
+                </main>
+                <aside class="toc-pane">
+                    <div class="toc-container">
+                        <h4 class="toc-header">Содержание модуля</h4>
+                        <ul class="toc-list" id="toc-list"></ul>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </div>
+    <script src="../assets/app.js"></script>
+</body>
+</html>

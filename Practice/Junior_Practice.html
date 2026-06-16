@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Модуль P-Jun: Junior Практика — Practice SEO</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+    <div class="app-layout">
+        <aside class="app-sidebar">
+            <div class="sidebar-logo"><h3>SEO Курс</h3><span class="logo-sub">Junior • Middle • Senior</span></div><nav class="sidebar-nav"><a href="../index.html" class="sidebar-link "><span class="link-icon">📊</span> <span class="link-text">Дашборд курса</span></a><div class="nav-divider">JUNIOR МОДУЛИ</div>
+            <a href="../Junior/Pre-Junior_Основы_Интернета.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Junior</span>
+            </a>
+            <div class="nav-divider">MIDDLE МОДУЛИ</div>
+            <a href="../Middle/M-01_Технический_аудит.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Middle</span>
+            </a>
+            <div class="nav-divider">SENIOR МОДУЛИ</div>
+            <a href="../Senior/S-01_Переход_от_специалиста_к_лидеру.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Senior</span>
+            </a>
+            <div class="nav-divider">PRACTICE МОДУЛИ</div>
+                <a href="../Practice/Junior_Practice.html" class="sidebar-link active" data-module-id="P-Jun">
+                    <span class="link-icon-num">P-Jun</span>
+                    <div class="link-details">
+                        <span class="link-title">Junior Практика</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 15-20 ч</span>
+                            <span class="link-progress-badge" id="badge-P-Jun">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Practice/Middle_Practice.html" class="sidebar-link " data-module-id="P-Mid">
+                    <span class="link-icon-num">P-Mid</span>
+                    <div class="link-details">
+                        <span class="link-title">Middle Практика</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 20-30 ч</span>
+                            <span class="link-progress-badge" id="badge-P-Mid">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Practice/Senior_Practice.html" class="sidebar-link " data-module-id="P-Sen">
+                    <span class="link-icon-num">P-Sen</span>
+                    <div class="link-details">
+                        <span class="link-title">Senior Практика</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 30-40 ч</span>
+                            <span class="link-progress-badge" id="badge-P-Sen">0%</span>
+                        </div>
+                    </div>
+                </a>
+                <div class="nav-divider">TOOLS МОДУЛИ</div>
+            <a href="../Tools/Python_Scripts.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Tools</span>
+            </a>
+            </nav>
+    <div class="sidebar-footer">
+        <button id="theme-toggle-btn" class="theme-toggle-btn" onclick="toggleTheme()">
+            <span class="theme-icon-dark">🌙 Тёмная тема</span>
+            <span class="theme-icon-light">☀️ Светлая тема Apple</span>
+        </button>
+    </div>
+    
+        </aside>
+        <div class="main-wrapper">
+                        <header class="app-header">
+                <button class="mobile-nav-toggle" id="mobile-toggle" onclick="toggleMobileSidebar()">
+                    <span></span><span></span><span></span>
+                </button>
+                <div class="header-breadcrumbs">
+                    <a href="../index.html" class="crumb-link">Главная</a> <span class="crumb-separator">/</span>
+                    <span class="crumb">Practice</span> <span class="crumb-separator">/</span>
+                    <span class="crumb active">Junior Практика</span>
+                </div>
+                
+                <div class="header-search-container">
+                    <input type="text" id="global-search" placeholder="Поиск по курсу..." autocomplete="off">
+                    <div id="search-results" class="search-results-dropdown hidden"></div>
+                </div>
+
+                <button class="theme-toggle" id="theme-toggle" onclick="toggleTheme()" aria-label="Сменить тему">
+                    <span class="theme-icon light-icon">🌙</span>
+                    <span class="theme-icon dark-icon">☀️</span>
+                </button>
+            </header>
+            <div class="content-layout">
+                <main class="reading-pane">
+                    <article class="module-content">
+                        <h1 class="main-title">Практика: SEO Junior — Задания и артефакты</h1>
+
+<div class="callout callout-note"><div class="callout-header"><span class="callout-icon">💡</span> <span class="callout-title">Заметка</span></div><div class="callout-body">Каждое задание завершается созданием артефакта для портфолио.<br>SEO нельзя выучить только теорией — нужны реальные кейсы.</div></div>
+
+<hr class="section-divider">
+
+<h2 id="section-1" class="section-title"><span class="section-number">1.</span> 🟢 Практика к Модулю J-01: Как работает поиск</h2>
+
+<h3 class="subsection-title">Задание 1.1 — Анализ индексации</h3>
+
+<p><strong>Цель:</strong> Проверить, как Google видит конкретный сайт.</p>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Выберите любой сайт (можно свой или публичный).</li>
+<li>Проверьте `robots.txt` по адресу `site.com/robots.txt`.</li>
+<li>Найдите `sitemap.xml` по адресу `site.com/sitemap.xml`.</li>
+<li>Через Google Search Console (или `site:site.com`) оцените количество страниц в индексе.</li>
+<li>Проверьте 3–5 страниц через URL-инспектор GSC.</li>
+
+</ol>
+<p><strong>Артефакт в портфолио:</strong></p>
+<p>Таблица в Google Sheets с 5 колонками:</p>
+
+<div class="table-container"><table><thead><tr><th>URL</th><th>HTTP-статус</th><th>В индексе?</th><th>Причина неиндексации (если есть)</th><th>Рекомендация</th></tr></thead><tbody><tr><td>...</td><td>...</td><td>...</td><td>...</td><td>...</td></tr></tbody></table></div>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание 1.2 — Карта бота vs пользователя</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Откройте 1 страницу сайта через `view-source:URL`.</li>
+<li>Откройте ту же страницу в браузере.</li>
+<li>Найдите 3 элемента, которые видит пользователь, но <strong>не видно</strong> в source-коде.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Скриншот с пометками + текстовое описание.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-2" class="section-title"><span class="section-number">2.</span> 🟢 Практика к Модулю J-02: Терминология</h2>
+
+<h3 class="subsection-title">Задание 2.1 — Аудит базовых тегов</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Возьмите любой сайт (5–10 страниц).</li>
+<li>Проверьте через Screaming Frog (бесплатно до 500 URL):</li>
+</ol>
+<ul class="content-list">
+<li>Missing title.</li>
+<li>Missing description.</li>
+<li>Missing H1.</li>
+<li>Duplicate titles.</li>
+<li>Длину title (более 60 символов).</li>
+
+</ul>
+<p><strong>Артефакт в портфолио:</strong></p>
+<p>Excel-отчёт с результатами. Вкладки:</p>
+<ul class="content-list">
+<li>Сводка (количество ошибок каждого типа).</li>
+<li>Детали (список URL с ошибками).</li>
+<li>Рекомендации (как исправить).</li>
+
+</ul>
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание 2.2 — Обнаружение дублей</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Найдите 3 сайта с дублями (проверьте `www` и без `www`, `http` и `https`).</li>
+<li>Для каждого опишите: причина дубля, есть ли canonical, как решить.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Таблица с 3 примерами дублей + рекомендациями.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-3" class="section-title"><span class="section-number">3.</span> 🟢 Практика к Модулю J-03: Search Intent</h2>
+
+<h3 class="subsection-title">Задание 3.1 — Классификатор запросов</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Возьмите 30 ключевых запросов из вашей ниши (или любой ниши).</li>
+<li>Для каждого запроса:</li>
+</ol>
+<ul class="content-list">
+<li>Определите тип интента (Info / Commercial / Transactional / Navigational).</li>
+<li>Откройте выдачу и проверьте свою гипотезу.</li>
+<li>Определите лучший тип страницы для этого запроса.</li>
+
+</ul>
+<p><strong>Артефакт в портфолио:</strong></p>
+
+<div class="table-container"><table><thead><tr><th>Запрос</th><th>Объём</th><th>Ваш интент</th><th>SERP-интент</th><th>Тип страницы</th><th>Совпало?</th></tr></thead><tbody><tr><td>...</td><td>...</td><td>...</td><td>...</td><td>...</td><td>✅/❌</td></tr></tbody></table></div>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание 3.2 — Keyword Map (мини)</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Выберите 1 нишу (ваша или любая).</li>
+<li>Соберите 20–30 запросов.</li>
+<li>Распределите по страницам (создайте карту запросов на 5–7 страниц).</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Keyword Map в Google Sheets.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-4" class="section-title"><span class="section-number">4.</span> 🟢 Практика к Модулю J-04: E-E-A-T</h2>
+
+<h3 class="subsection-title">Задание 4.1 — Commodity Test (2026)</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Возьмите любую информационную статью конкурента из ТОП-10.</li>
+<li>Прочитайте её и задайте вопрос: "Может ли ChatGPT сгенерировать такой же текст за 10 секунд?".</li>
+<li>Если ответ "Да" — контент провалил тест. Придумайте 3 элемента "Information Gain" (инфографика, личный опыт, опрос), которые вы бы добавили в свою статью, чтобы победить.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Текстовый анализ конкурента + 3 идеи для Information Gain.</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание 4.2 — E-E-A-T аудит сайта</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Выберите сайт по YMYL-тематике (здоровье, финансы, право).</li>
+<li>Проверьте по чек-листу из модуля J-04.</li>
+<li>Оцените уровень E-E-A-T по шкале: Highest / High / Medium / Low.</li>
+<li>Дайте 5 рекомендаций по улучшению.</li>
+
+</ol>
+<p><strong>Артефакт:</strong></p>
+<p>E-E-A-T отчёт (1–2 страницы) по шаблону:</p>
+<ul class="content-list">
+<li>Сайт + тематика.</li>
+<li>Оценка по каждому E-E-A-T критерию.</li>
+<li>Итоговый уровень.</li>
+<li>ТОП-5 рекомендаций.</li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="section-5" class="section-title"><span class="section-number">5.</span> 🟢 Практика к Модулю J-05: On-Page SEO</h2>
+
+<h3 class="subsection-title">Задание 5.1 — On-Page аудит страницы</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Выберите 1 страницу (желательно из реального проекта).</li>
+<li>Проведите полный on-page аудит по чек-листу из J-05.</li>
+<li>Зафиксируйте текущее состояние.</li>
+<li>Напишите рекомендации.</li>
+<li>(Бонус) Исправьте и сравните результаты через 2–4 недели.</li>
+
+</ol>
+<p><strong>Артефакт:</strong></p>
+<p>On-Page отчёт. Таблица:</p>
+
+<div class="table-container"><table><thead><tr><th>Элемент</th><th>Текущий вариант</th><th>Проблема</th><th>Рекомендованный вариант</th></tr></thead><tbody><tr><td>Title</td><td>«Главная страница»</td><td>Не информативен</td><td>«SEO-аудит сайта за 24 часа — [Бренд]»</td></tr><tr><td>H1</td><td>Отсутствует</td><td>Нет H1</td><td>«SEO-аудит сайта: полная проверка»</td></tr><tr><td>...</td><td>...</td><td>...</td><td>...</td></tr></tbody></table></div>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание 5.2 — Переписать 10 Title и Description</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Возьмите любой сайт с 10 страницами.</li>
+<li>Перепишите Title и Description для каждой по формулам из J-05.</li>
+<li>Объясните, почему новый вариант лучше.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Документ с 10 переписанными тегами + объяснения.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-6" class="section-title"><span class="section-number">6.</span> 🟢 Практика к Модулю J-06: HTML/CSS для SEO</h2>
+
+<h3 class="subsection-title">Задание 6.1 — Поиск SEO-элементов в коде</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Откройте исходный код 5 разных сайтов.</li>
+<li>Для каждого найдите и выпишите:</li>
+</ol>
+<ul class="content-list">
+<li>Title.</li>
+<li>Meta Description.</li>
+<li>canonical.</li>
+<li>Наличие Schema-разметки (JSON-LD).</li>
+<li>Наличие robots meta.</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Оцените: всё ли правильно?</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Сравнительная таблица 5 сайтов.</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание 6.2 — Проверка JS-рендеринга</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Выберите 3 сайта на JavaScript-фреймворках (React, Vue).</li>
+<li>Сравните `view-source:` с отрисованной страницей в браузере.</li>
+<li>Определите: используется ли SSR или CSR?</li>
+<li>Найдите потенциальные SEO-риски.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Сравнение с выводами по каждому сайту.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-7" class="section-title"><span class="section-number">7.</span> 🟢 Практика к Модулю J-07: Аналитика SEO</h2>
+
+<h3 class="subsection-title">Задание 7.1 — GSC-отчёт</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Подключите любой сайт к GSC (ваш или тестовый).</li>
+<li>Подготовьте отчёт за последние 3 месяца:</li>
+</ol>
+<ul class="content-list">
+<li>Топ-10 запросов по кликам.</li>
+<li>Запросы с позицией 4–10 (Quick Wins).</li>
+<li>Страницы с высокими показами и низким CTR.</li>
+<li>Количество проиндексированных страниц.</li>
+
+</ul>
+<p><strong>Артефакт:</strong> GSC-отчёт в формате PDF или Google Slides (1–2 страницы).</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание 7.2 — PageSpeed Audit</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Проверьте 3 страницы в PageSpeed Insights.</li>
+<li>Для каждой зафиксируйте LCP, INP, CLS.</li>
+<li>Найдите главную причину низкого балла.</li>
+<li>Напишите 3 рекомендации по улучшению.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Таблица с метриками + рекомендации.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-8" class="section-title"><span class="section-number">8.</span> 🟢 Практика к Модулю J-08: Link Building</h2>
+
+<h3 class="subsection-title">Задание 8.1 — Анализ ссылочного профиля</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Через Ahrefs Free / Moz / Semrush проверьте ссылочный профиль своего сайта или конкурента.</li>
+<li>Определите:</li>
+</ol>
+<ul class="content-list">
+<li>Domain Rating / Domain Authority.</li>
+<li>Количество referring domains.</li>
+<li>Распределение анкоров (screenshot).</li>
+<li>Топ-5 страниц-доноров.</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Дайте оценку: насколько естественен профиль?</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Ссылочный отчёт (1 страница).</p>
+
+<hr class="section-divider">
+
+<h2 id="section-9" class="section-title"><span class="section-number">9.</span> 📋 Портфолио Junior: Чек-лист</h2>
+
+<p>Перед собеседованием убедитесь, что у вас есть:</p>
+
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Jun-88844" class="checklist-checkbox" > <span class="checklist-text"><strong>Индексационный отчёт</strong> — J-01.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Jun-55688" class="checklist-checkbox" > <span class="checklist-text"><strong>Технический аудит</strong> — J-02 (Screaming Frog экспорт).</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Jun-76386" class="checklist-checkbox" > <span class="checklist-text"><strong>Keyword Map</strong> — J-03 (минимум 20 запросов / 5 страниц).</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Jun-31105" class="checklist-checkbox" > <span class="checklist-text"><strong>E-E-A-T отчёт и Commodity Test</strong> — J-04.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Jun-93852" class="checklist-checkbox" > <span class="checklist-text"><strong>On-Page отчёт</strong> — J-05 (с рекомендациями).</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Jun-95689" class="checklist-checkbox" > <span class="checklist-text"><strong>GSC-отчёт</strong> — J-07.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Jun-29388" class="checklist-checkbox" > <span class="checklist-text"><strong>PageSpeed Audit</strong> — J-07.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Jun-82416" class="checklist-checkbox" > <span class="checklist-text"><strong>Анализ ссылочного профиля</strong> — J-08.</span></label></li>
+
+</ul>
+<p><strong>Формат портфолио:</strong></p>
+<p>Google Drive / Notion / личный сайт с разделом «Работы».</p>
+
+<hr class="section-divider">
+
+<h2 id="section-10" class="section-title"><span class="section-number">10.</span> 💼 Готовность к Junior: Критерии собеседования</h2>
+
+<p><strong>Теория (можете объяснить без шпаргалки):</strong></p>
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Jun-31321" class="checklist-checkbox" > <span class="checklist-text">Краулинг → Индексация → Ранжирование.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Jun-98616" class="checklist-checkbox" > <span class="checklist-text">Разница noindex vs Disallow.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Jun-59507" class="checklist-checkbox" > <span class="checklist-text">4 типа Search Intent с примерами.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Jun-84028" class="checklist-checkbox" > <span class="checklist-text">E-E-A-T: расшифровка и примеры.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Jun-17821" class="checklist-checkbox" > <span class="checklist-text">Что такое canonical и когда использовать.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Jun-38537" class="checklist-checkbox" > <span class="checklist-text">Dofollow vs Nofollow.</span></label></li>
+
+</ul>
+<p><strong>Практика (можете показать в реальном времени):</strong></p>
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Jun-2520" class="checklist-checkbox" > <span class="checklist-text">Найти SEO-ошибки в Screaming Frog.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Jun-51856" class="checklist-checkbox" > <span class="checklist-text">Прочитать данные в GSC.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Jun-757" class="checklist-checkbox" > <span class="checklist-text">Написать Title и Description по формуле.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Jun-74042" class="checklist-checkbox" > <span class="checklist-text">Найти canonical и robots meta в HTML.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Jun-86956" class="checklist-checkbox" > <span class="checklist-text">Проверить страницу в PageSpeed Insights.</span></label></li>
+
+</ul>
+                    </article>
+                    <footer class="content-footer">
+                        
+        <div class="next-module-card">
+            <span class="next-label">СЛЕДУЮЩИЙ МОДУЛЬ</span>
+            <h3 class="next-title">P-Mid: Middle Практика</h3>
+            <a href="Middle_Practice.html" class="btn-primary btn-next-module">Начать модуль &rarr;</a>
+        </div>
+        
+                    </footer>
+                </main>
+                <aside class="toc-pane">
+                    <div class="toc-container">
+                        <h4 class="toc-header">Содержание модуля</h4>
+                        <ul class="toc-list" id="toc-list"></ul>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </div>
+    <script src="../assets/app.js"></script>
+</body>
+</html>

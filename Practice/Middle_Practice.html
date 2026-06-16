@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Модуль P-Mid: Middle Практика — Practice SEO</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+    <div class="app-layout">
+        <aside class="app-sidebar">
+            <div class="sidebar-logo"><h3>SEO Курс</h3><span class="logo-sub">Junior • Middle • Senior</span></div><nav class="sidebar-nav"><a href="../index.html" class="sidebar-link "><span class="link-icon">📊</span> <span class="link-text">Дашборд курса</span></a><div class="nav-divider">JUNIOR МОДУЛИ</div>
+            <a href="../Junior/Pre-Junior_Основы_Интернета.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Junior</span>
+            </a>
+            <div class="nav-divider">MIDDLE МОДУЛИ</div>
+            <a href="../Middle/M-01_Технический_аудит.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Middle</span>
+            </a>
+            <div class="nav-divider">SENIOR МОДУЛИ</div>
+            <a href="../Senior/S-01_Переход_от_специалиста_к_лидеру.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Senior</span>
+            </a>
+            <div class="nav-divider">PRACTICE МОДУЛИ</div>
+                <a href="../Practice/Junior_Practice.html" class="sidebar-link " data-module-id="P-Jun">
+                    <span class="link-icon-num">P-Jun</span>
+                    <div class="link-details">
+                        <span class="link-title">Junior Практика</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 15-20 ч</span>
+                            <span class="link-progress-badge" id="badge-P-Jun">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Practice/Middle_Practice.html" class="sidebar-link active" data-module-id="P-Mid">
+                    <span class="link-icon-num">P-Mid</span>
+                    <div class="link-details">
+                        <span class="link-title">Middle Практика</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 20-30 ч</span>
+                            <span class="link-progress-badge" id="badge-P-Mid">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Practice/Senior_Practice.html" class="sidebar-link " data-module-id="P-Sen">
+                    <span class="link-icon-num">P-Sen</span>
+                    <div class="link-details">
+                        <span class="link-title">Senior Практика</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 30-40 ч</span>
+                            <span class="link-progress-badge" id="badge-P-Sen">0%</span>
+                        </div>
+                    </div>
+                </a>
+                <div class="nav-divider">TOOLS МОДУЛИ</div>
+            <a href="../Tools/Python_Scripts.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Tools</span>
+            </a>
+            </nav>
+    <div class="sidebar-footer">
+        <button id="theme-toggle-btn" class="theme-toggle-btn" onclick="toggleTheme()">
+            <span class="theme-icon-dark">🌙 Тёмная тема</span>
+            <span class="theme-icon-light">☀️ Светлая тема Apple</span>
+        </button>
+    </div>
+    
+        </aside>
+        <div class="main-wrapper">
+                        <header class="app-header">
+                <button class="mobile-nav-toggle" id="mobile-toggle" onclick="toggleMobileSidebar()">
+                    <span></span><span></span><span></span>
+                </button>
+                <div class="header-breadcrumbs">
+                    <a href="../index.html" class="crumb-link">Главная</a> <span class="crumb-separator">/</span>
+                    <span class="crumb">Practice</span> <span class="crumb-separator">/</span>
+                    <span class="crumb active">Middle Практика</span>
+                </div>
+                
+                <div class="header-search-container">
+                    <input type="text" id="global-search" placeholder="Поиск по курсу..." autocomplete="off">
+                    <div id="search-results" class="search-results-dropdown hidden"></div>
+                </div>
+
+                <button class="theme-toggle" id="theme-toggle" onclick="toggleTheme()" aria-label="Сменить тему">
+                    <span class="theme-icon light-icon">🌙</span>
+                    <span class="theme-icon dark-icon">☀️</span>
+                </button>
+            </header>
+            <div class="content-layout">
+                <main class="reading-pane">
+                    <article class="module-content">
+                        <h1 class="main-title">Практика: SEO Middle — Задания и артефакты</h1>
+
+<div class="callout callout-success"><div class="callout-header"><span class="callout-icon">🏆</span> <span class="callout-title">Результат</span></div><div class="callout-body">Задания Middle-уровня требуют реальных проектов и измеримых результатов.<br>Каждый кейс в портфолио должен содержать: Задача → Действия → Результат → Цифры.</div></div>
+
+<hr class="section-divider">
+
+<h2 id="section-1" class="section-title"><span class="section-number">1.</span> 🔵 Практика к Модулю M-01: Технический аудит</h2>
+
+<h3 class="subsection-title">Задание M1.1 — Полный технический аудит</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Выберите сайт с 200+ страниц.</li>
+<li>Просканируйте через Screaming Frog (или аналог).</li>
+<li>Проанализируйте минимум 10 категорий ошибок.</li>
+<li>Оформите отчёт для заказчика.</li>
+
+</ol>
+<p><strong>Что проверить:</strong></p>
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Mid-15983" class="checklist-checkbox" > <span class="checklist-text">4xx / 5xx ошибки.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Mid-30427" class="checklist-checkbox" > <span class="checklist-text">Redirect chains.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Mid-66389" class="checklist-checkbox" > <span class="checklist-text">Duplicate titles / descriptions.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Mid-18564" class="checklist-checkbox" > <span class="checklist-text">Missing H1 / Multiple H1.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Mid-72893" class="checklist-checkbox" > <span class="checklist-text">Canonical: правильность, self-canonical.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Mid-16294" class="checklist-checkbox" > <span class="checklist-text">Pages with noindex.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Mid-1957" class="checklist-checkbox" > <span class="checklist-text">Orphan pages.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Mid-1144" class="checklist-checkbox" > <span class="checklist-text">Click Depth &gt; 3.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Mid-68134" class="checklist-checkbox" > <span class="checklist-text">Core Web Vitals (GSC или PageSpeed).</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Mid-19853" class="checklist-checkbox" > <span class="checklist-text">robots.txt / sitemap корректность.</span></label></li>
+
+</ul>
+<p><strong>Артефакт в портфолио:</strong></p>
+<p>Структурированный технический отчёт:</p>
+<ol class="content-list numbered-list">
+<li>Executive Summary (1 страница: что нашли, топ-3 критичных).</li>
+<li>Таблица ошибок (Проблема / URL-примеры / Масштаб / Приоритет / ТЗ).</li>
+<li>ТЗ для разработчика (минимум 3 задачи).</li>
+
+</ol>
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание M1.2 — Анализ Core Web Vitals</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Проверьте 10+ страниц сайта в PageSpeed Insights.</li>
+<li>Выявите паттерны: что чаще всего вызывает плохой LCP/INP/CLS?</li>
+<li>Дайте конкретные рекомендации разработчику.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> CWV-отчёт с примерами и рекомендациями.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-2" class="section-title"><span class="section-number">2.</span> 🔵 Практика к Модулю M-02: Семантика и структура</h2>
+
+<h3 class="subsection-title">Задание M2.1 — Семантическое ядро проекта</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Выберите нишу или реальный проект.</li>
+<li>Соберите семантическое ядро: минимум 200 запросов.</li>
+<li>Кластеризуйте по интенту и SERP.</li>
+<li>Постройте Keyword Map.</li>
+
+</ol>
+<p><strong>Источники для сбора:</strong></p>
+<ul class="content-list">
+<li>GSC (если есть доступ).</li>
+<li>Google Keyword Planner / Ahrefs / Semrush.</li>
+<li>Конкуренты через Ahrefs/Semrush.</li>
+<li>People Also Ask.</li>
+
+</ul>
+<p><strong>Артефакт в портфолио:</strong></p>
+<p>Google Sheets с вкладками:</p>
+<ul class="content-list">
+<li>Полное ядро (запрос / объём / сложность / интент).</li>
+<li>Кластеры (по темам).</li>
+<li>Keyword Map (URL → кластер → запросы).</li>
+
+</ul>
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание M2.2 — Анализ каннибализации</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Для реального сайта найдите 3–5 случаев каннибализации.</li>
+<li>Для каждого: докажите проблему через данные GSC.</li>
+<li>Предложите решение.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Отчёт по каннибализации.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-3" class="section-title"><span class="section-number">3.</span> 🔵 Практика к Модулю M-03: Контент-стратегия</h2>
+
+<h3 class="subsection-title">Задание M3.1 — Content Gap Analysis</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Выберите сайт + 3 конкурента.</li>
+<li>Проведите Content Gap через Ahrefs / Semrush.</li>
+<li>Составьте список из 30+ «упущенных» запросов.</li>
+<li>Приоритизируйте по Impact × KD × объём.</li>
+<li>Создайте контент-план на 3 месяца.</li>
+
+</ol>
+<p><strong>Артефакт в портфолио:</strong></p>
+<p>Контент-план в Google Sheets:</p>
+
+<div class="table-container"><table><thead><tr><th>Тема</th><th>Запрос</th><th>Объём</th><th>KD</th><th>Интент</th><th>Формат</th><th>URL</th><th>Дедлайн</th><th>Приоритет</th></tr></thead><tbody></tbody></table></div>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание M3.2 — Content Decay Analysis</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Возьмите сайт с историей в GSC (12+ месяцев).</li>
+<li>Найдите 5 страниц с заметным падением трафика YoY.</li>
+<li>Для каждой: определите причину деградации.</li>
+<li>Предложите стратегию восстановления.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Content Decay отчёт.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-4" class="section-title"><span class="section-number">4.</span> 🔵 Практика к Модулю M-04: Аналитика и отчётность</h2>
+
+<h3 class="subsection-title">Задание M4.1 — Дашборд в Looker Studio</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Подключите GSC + GA4 к Looker Studio.</li>
+<li>Создайте дашборд с 4 страницами (по шаблону из M-04).</li>
+<li>Настройте автоматическое обновление.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Ссылка на дашборд (с общим доступом) или скриншоты.</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание M4.2 — Анализ алгоритмического обновления</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Найдите в истории GSC момент падения трафика.</li>
+<li>Сопоставьте с датами Google Core Updates (используйте Semrush Sensor).</li>
+<li>Определите тип обновления.</li>
+<li>Сформулируйте план действий.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Анализ (2–3 страницы) с графиками из GSC.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-5" class="section-title"><span class="section-number">5.</span> 🔵 Практика к Модулю M-05: Python и SQL</h2>
+
+<h3 class="subsection-title">Задание M5.1 — Скрипт проверки URL</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Возьмите список 100+ URL.</li>
+<li>Напишите Python-скрипт для проверки статусов.</li>
+<li>Экспортируйте результаты в CSV.</li>
+<li>Добавьте парсинг Title и H1.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Python-скрипт + CSV с результатами.</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание M5.2 — GSC API выгрузка</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Настройте GSC API.</li>
+<li>Выгрузите данные за последние 6 месяцев (все запросы + страницы).</li>
+<li>Проведите анализ: Quick Wins, потенциал роста.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Jupyter Notebook с анализом.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-6" class="section-title"><span class="section-number">6.</span> 🔵 Практика к Модулю M-06: Link Building</h2>
+
+<h3 class="subsection-title">Задание M6.1 — Link Gap Analysis</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Проведите Link Gap анализ через Ahrefs / Semrush.</li>
+<li>Найдите 20+ площадок, ссылающихся на конкурентов.</li>
+<li>Оцените каждую по: DR / трафик / тематика / тип ссылки.</li>
+<li>Составьте outreach-список приоритетных площадок.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Outreach-таблица с приоритизацией.</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание M6.2 — Аудит анкорного профиля</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Выгрузите все ссылки сайта через Ahrefs.</li>
+<li>Категоризируйте анкоры (Branded / Naked / Generic / Exact / Partial).</li>
+<li>Сравните с «естественным» распределением.</li>
+<li>Выявите риски и дайте рекомендации.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Анкорный отчёт + визуализация распределения.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-7" class="section-title"><span class="section-number">7.</span> 🔵 Практика к Модулю M-07: Специализации</h2>
+
+<h3 class="subsection-title">Задание M7.1 — hreflang-аудит</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Найдите международный сайт.</li>
+<li>Проверьте реализацию hreflang.</li>
+<li>Используйте: hreflang-checker.com или Screaming Frog.</li>
+<li>Найдите ошибки, предложите исправления.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> hreflang-отчёт.</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание M7.2 — E-commerce Product Page Audit</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Выберите интернет-магазин.</li>
+<li>Проверьте 5 страниц товаров по чек-листу из M-07.</li>
+<li>Проверьте наличие Product Schema через Rich Results Test.</li>
+<li>Напишите рекомендации.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> E-commerce on-page отчёт.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-8" class="section-title"><span class="section-number">8.</span> 🔵 Практика к Модулю M-08: Стратегия</h2>
+
+<h3 class="subsection-title">Задание M8.1 — SEO Roadmap</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Выберите реальный или гипотетический проект.</li>
+<li>Проведите конкурентный анализ.</li>
+<li>Проведите SWOT-анализ.</li>
+<li>Сформулируйте 2–3 OKR на год.</li>
+<li>Составьте SEO Roadmap на 4 квартала.</li>
+
+</ol>
+<p><strong>Артефакт в портфолио:</strong></p>
+<p>SEO Strategy Document:</p>
+<ul class="content-list">
+<li>Конкурентный анализ (таблица).</li>
+<li>SWOT-матрица.</li>
+<li>OKR на год.</li>
+<li>Roadmap на 4 квартала (таблица).</li>
+<li>Ключевые риски.</li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="section-9" class="section-title"><span class="section-number">9.</span> 🔵 Практика к Модулю M-11: GEO / AEO / LLMO</h2>
+
+<h3 class="subsection-title">Задание M-AEO — Оптимизация под Google AI Overviews + ChatGPT Search</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Выберите 20 ключевых запросов своего сайта (или клиента).</li>
+<li>Для каждого проверьте текущее состояние в 4 каналах:</li>
+</ol>
+<ul class="content-list">
+<li>Google SERP → есть ли AI Overview по этому запросу?</li>
+<li>Цитируется ли ваш домен в AI Overview?</li>
+<li>ChatGPT Search → запросите вопрос → видны ли ваши страницы среди источников?</li>
+<li>Perplexity → то же самое.</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Зафиксируйте baseline в Google Sheets: query × Google AIO citation × ChatGPT citation × Perplexity citation × position.</li>
+<li>Для 5 страниц с худшим результатом — внедрите AEO-улучшения:</li>
+</ol>
+<ul class="content-list">
+<li>Прямой ответ в первых 2-3 предложениях.</li>
+<li>FAQPage Schema.</li>
+<li>Структура с H2/H3 + scannable списки.</li>
+<li>Author Schema (E-E-A-T сигналы).</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Через 4-6 недель проверьте те же 20 запросов снова.</li>
+
+</ol>
+<p><strong>Артефакт в портфолио:</strong></p>
+<p>AEO Audit + Optimization Report (10-12 страниц):</p>
+<ul class="content-list">
+<li>Baseline таблица (20 queries × 4 каналы).</li>
+<li>Before/After screenshots SERP с AI Overview.</li>
+<li>5 оптимизированных страниц с до/после контентом.</li>
+<li>Финальная таблица (за 6 недель).</li>
+<li>Lessons learned.</li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="section-10" class="section-title"><span class="section-number">10.</span> 🔵 Практика к Модулю M-12: SEO-миграции</h2>
+
+<h3 class="subsection-title">Задание M-Migration — Симуляция SEO-миграции</h3>
+
+<p><strong>Что делать:</strong></p>
+
+<p>Этот кейс можно сделать на собственном test-сайте (поднимите staging на Cloudflare Pages / Vercel) или на гипотетическом примере.</p>
+
+<ol class="content-list numbered-list">
+<li>Описать <strong>исходное состояние</strong> сайта:</li>
+</ol>
+<ul class="content-list">
+<li>URL-структура: 100+ URL.</li>
+<li>Текущий ranking по 20+ ключам.</li>
+<li>Внешние ссылки на 10+ страниц.</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Описать <strong>цель миграции</strong>:</li>
+</ol>
+<ul class="content-list">
+<li>Смена домена (`old.com` → `new.com`) ИЛИ</li>
+<li>Изменение URL-структуры (`/blog/&lt;id&gt;` → `/blog/&lt;slug&gt;`) ИЛИ</li>
+<li>Полный редизайн.</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Подготовить <strong>полный план миграции:</strong></li>
+</ol>
+<ul class="content-list">
+<li>URL mapping (старые → новые URL в Google Sheets).</li>
+<li>301 redirect map.</li>
+<li>Plan для тестинга на staging.</li>
+<li>Pre-launch checklist (T-7 дней).</li>
+<li>Launch day playbook (T-0).</li>
+<li>Post-launch monitoring (T+1, T+7, T+30).</li>
+</ul>
+<ol class="content-list numbered-list">
+<li><strong>Симулируйте миграцию:</strong></li>
+</ol>
+<ul class="content-list">
+<li>Если есть staging — реально мигрируйте.</li>
+<li>Если нет — сделайте dry-run на бумаге.</li>
+</ul>
+<ol class="content-list numbered-list">
+<li><strong>Подготовьте rollback plan.</strong></li>
+
+</ol>
+<p><strong>Артефакт в портфолио:</strong></p>
+<p>SEO Migration Playbook (15-20 страниц):</p>
+<ul class="content-list">
+<li>URL mapping (CSV + Google Sheets).</li>
+<li>301 redirect map.</li>
+<li>Pre-launch / Launch / Post-launch checklists.</li>
+<li>Risk register.</li>
+<li>Communication plan (что сказать stakeholders).</li>
+<li>Rollback plan (что делать, если упадёт трафик).</li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="section-11" class="section-title"><span class="section-number">11.</span> 🔵 Практика к Модулю M-13: Schema.org Deep Dive</h2>
+
+<h3 class="subsection-title">Задание M-Schema — Внедрение 5 типов Schema + Rich Results validation</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Выберите реальный сайт или test-проект.</li>
+<li>Внедрите <strong>5 типов Schema</strong> на разных страницах:</li>
+</ol>
+<ul class="content-list">
+<li><strong>Article</strong> — на blog-постах.</li>
+<li><strong>Product</strong> + AggregateRating + Offer — на e-com (если applicable) или <strong>SoftwareApplication</strong> для SaaS.</li>
+<li><strong>FAQPage</strong> — на FAQ или strategic info-страницах.</li>
+<li><strong>HowTo</strong> — на пошаговых tutorials.</li>
+<li><strong>BreadcrumbList</strong> — на всех страницах с иерархией.</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Дополнительно (если применимо):</li>
+</ol>
+<ul class="content-list">
+<li><strong>LocalBusiness</strong> для local-бизнесов.</li>
+<li><strong>VideoObject</strong> для embed-видео.</li>
+<li><strong>Organization</strong> для главной.</li>
+</ul>
+<ol class="content-list numbered-list">
+<li><strong>Валидируйте</strong> каждую через:</li>
+</ol>
+<ul class="content-list">
+<li>Google Rich Results Test.</li>
+<li>Schema.org Validator.</li>
+</ul>
+<ol class="content-list numbered-list">
+<li><strong>Отслеживайте появление Rich Results</strong> в GSC → Enhancements в течение 2-4 недель.</li>
+
+</ol>
+<p><strong>Артефакт в портфолио:</strong></p>
+<p>Schema Implementation Report:</p>
+<ul class="content-list">
+<li>5 готовых JSON-LD блоков (по одному на каждый тип).</li>
+<li>Скриншоты валидации.</li>
+<li>GSC Enhancement screenshots (до/после).</li>
+<li>Документация: какой Schema на каких типах страниц.</li>
+<li>Estimated impact (Rich Results = +X% CTR для подобной ниши).</li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="section-12" class="section-title"><span class="section-number">12.</span> 🔵 Практика к Модулю M-14: Log File Analysis</h2>
+
+<h3 class="subsection-title">Задание M-LogAnalysis — Анализ серверных логов</h3>
+
+<p><strong>Что делать:</strong></p>
+
+<p>Если нет доступа к реальным логам, используйте sample-логи (например, sample от Screaming Frog или генерация через Python для test-сайта).</p>
+
+<ol class="content-list numbered-list">
+<li>Получите серверные логи за <strong>минимум 7 дней</strong> (Apache / nginx access log).</li>
+<li>Парсите через один из инструментов:</li>
+</ol>
+<ul class="content-list">
+<li>Screaming Frog Log Analyser.</li>
+<li>Python (regex + pandas).</li>
+<li>GoAccess (CLI).</li>
+<li>BigQuery (для больших логов).</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Соберите ответы на ключевые вопросы:</li>
+</ol>
+<ul class="content-list">
+<li>Какой % crawl budget уходит на полезные страницы vs мусор?</li>
+<li>Какие URL Googlebot Smartphone посещает чаще всего?</li>
+<li>Какие URL он <strong>не посещает</strong>, хотя они в sitemap?</li>
+<li>Какой response code чаще всего возвращается боту?</li>
+<li>Crawl pattern по дням/часам.</li>
+<li>Orphan pages (URLs без internal links, которые получают crawl).</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Подготовьте <strong>3-5 конкретных action items</strong> на основе данных:</li>
+</ol>
+<ul class="content-list">
+<li>URL для добавления в Disallow.</li>
+<li>URL для добавления в sitemap.</li>
+<li>Pages с 4xx/5xx для разработчика.</li>
+
+</ul>
+<p><strong>Артефакт в портфолио:</strong></p>
+<p>Log Analysis Report:</p>
+<ul class="content-list">
+<li>Описание методологии анализа.</li>
+<li>Топ-10 URLs по частоте crawl + интерпретация.</li>
+<li>График crawl активности по дням.</li>
+<li>Список 5-10 проблем с приоритетами.</li>
+<li>Action plan с estimated impact.</li>
+<li>Python-скрипт для повторения анализа (опционально, +sterm к артефакту).</li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="section-13" class="section-title"><span class="section-number">13.</span> 🔵 Практика к Модулю M-18: Forecasting и Business Case</h2>
+
+<h3 class="subsection-title">Задание M-Forecast — Построение прогноза на 12 месяцев + Business Case</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Выберите реальный или гипотетический проект (можно UkrTech mock из M-Capstone).</li>
+<li>Соберите baseline:</li>
+</ol>
+<ul class="content-list">
+<li>Текущий органический трафик (12 месяцев истории).</li>
+<li>Conversion rate.</li>
+<li>Revenue per visitor.</li>
+<li>Customer LTV.</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Постройте <strong>3-scenario forecast</strong> на 12 месяцев:</li>
+</ol>
+<ul class="content-list">
+<li><strong>Best case</strong> — всё работает + удачное стечение обстоятельств.</li>
+<li><strong>Base case</strong> — реалистично.</li>
+<li><strong>Worst case</strong> — Google update, конкуренты, etc.</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Используйте <strong>2 методики:</strong></li>
+</ol>
+<ul class="content-list">
+<li>Time-series projection (Prophet или Excel TREND).</li>
+<li>Bottom-up: keyword volume × CTR × CR × LTV.</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Подготовьте <strong>Business Case</strong> для C-level:</li>
+</ol>
+<ul class="content-list">
+<li>Investment required (часы команды + budget на tools + budget на content/links).</li>
+<li>Expected ROI с timelines.</li>
+<li>Risk factors с mitigations.</li>
+<li>Alternative scenarios (что если бюджет / 0.5 или / 2).</li>
+</ul>
+<ol class="content-list numbered-list">
+<li><strong>Sensitivity analysis</strong> — что меняется при изменении ключевых assumptions.</li>
+
+</ol>
+<p><strong>Артефакт в портфолио:</strong></p>
+<p>Business Case Document (12-15 страниц):</p>
+<ul class="content-list">
+<li>Executive Summary (1 страница).</li>
+<li>Текущее состояние + baseline.</li>
+<li>3-scenario forecast (графики).</li>
+<li>Methodology детально.</li>
+<li>Investment ask + ROI projection.</li>
+<li>Risk register с mitigations.</li>
+<li>Sensitivity analysis (что если...).</li>
+<li>Recommendations + next steps.</li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="section-14" class="section-title"><span class="section-number">14.</span> 🔵 Практика к Модулю M-22: Video SEO + YouTube</h2>
+
+<h3 class="subsection-title">Задание M-Video — YouTube Channel Audit</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Выберите YouTube канал (свой или конкурента).</li>
+<li>Проанализируйте топ-5 видео по трафику: Title, Description, Thumbnails, Tags.</li>
+<li>Проверьте наличие Timestamps (Chapters).</li>
+<li>Оцените перелинковку (End Screens, Cards, ссылки в описании).</li>
+<li>Напишите рекомендации по оптимизации.</li>
+
+</ol>
+<p><strong>Артефакт в портфолио:</strong></p>
+<p>Video SEO Audit Report (2-3 страницы) с рекомендациями.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-15" class="section-title"><span class="section-number">15.</span> 🔵 Практика к Модулю M-30: SEO Workflow & PM</h2>
+
+<h3 class="subsection-title">Задание M-PM — Создание идеального SEO-тикета</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Выберите техническую проблему из задания M1.1 (например, настройка редиректов или исправление CLS).</li>
+<li>Напишите идеальный тикет для разработчика в Jira/Notion.</li>
+<li>Включите: Title, User Story, Acceptance Criteria (Given/When/Then), Testing Instructions.</li>
+
+</ol>
+<p><strong>Артефакт в портфолио:</strong></p>
+<p>SEO Ticket Template (PDF/Notion link).</p>
+
+<h2 id="section-16" class="section-title"><span class="section-number">16.</span> 💼 Портфолио Middle: Чек-лист</h2>
+
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Mid-18909" class="checklist-checkbox" > <span class="checklist-text"><strong>Технический аудит</strong> — M1.1 (реальный сайт, оформленный отчёт).</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Mid-42099" class="checklist-checkbox" > <span class="checklist-text"><strong>Семантическое ядро</strong> — M2.1 (200+ запросов + кластеры).</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Mid-22055" class="checklist-checkbox" > <span class="checklist-text"><strong>Контент-план</strong> — M3.1 (3 месяца, приоритизированный).</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Mid-21308" class="checklist-checkbox" > <span class="checklist-text"><strong>Looker Studio дашборд</strong> — M4.1.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Mid-63527" class="checklist-checkbox" > <span class="checklist-text"><strong>Python-скрипт</strong> — M5.1 (рабочий, с комментариями).</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Mid-87059" class="checklist-checkbox" > <span class="checklist-text"><strong>Link Gap отчёт</strong> — M6.1.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Mid-93440" class="checklist-checkbox" > <span class="checklist-text"><strong>SEO Roadmap</strong> — M8.1.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Mid-70512" class="checklist-checkbox" > <span class="checklist-text"><strong>AEO Audit</strong> — M-AEO.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Mid-25074" class="checklist-checkbox" > <span class="checklist-text"><strong>SEO Ticket</strong> — M-PM.</span></label></li>
+
+</ul>
+<p><strong>Формат кейсов:</strong></p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">Задача: [Что нужно было сделать]
+Действия: [Что я сделал, какие инструменты использовал]
+Результат: [Что изменилось]
+Цифры: [Трафик +X%, позиции улучшились с Y до Z]</code></pre></div>
+
+<hr class="section-divider">
+
+<h2 id="section-17" class="section-title"><span class="section-number">17.</span> 🎯 Готовность к Middle: Критерии</h2>
+
+<p><strong>Теория:</strong></p>
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Mid-17584" class="checklist-checkbox" > <span class="checklist-text">Расскажу, как работает JS SEO (SSR vs CSR vs SSG).</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Mid-79862" class="checklist-checkbox" > <span class="checklist-text">Объясню Helpful Content System и E-E-A-T.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Mid-60240" class="checklist-checkbox" > <span class="checklist-text">Расскажу о Pillar/Cluster и Topical Authority.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Mid-93863" class="checklist-checkbox" > <span class="checklist-text">Объясню hreflang (взаимность, x-default).</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Mid-66146" class="checklist-checkbox" > <span class="checklist-text">Расскажу про Attribution в GA4.</span></label></li>
+
+</ul>
+<p><strong>Практика:</strong></p>
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Mid-17888" class="checklist-checkbox" > <span class="checklist-text">Провёл полный техаудит 1000+ URL.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Mid-40922" class="checklist-checkbox" > <span class="checklist-text">Собрал и кластеризовал ядро 500+ запросов.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Mid-93835" class="checklist-checkbox" > <span class="checklist-text">Построил дашборд в Looker Studio.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Mid-11691" class="checklist-checkbox" > <span class="checklist-text">Написал скрипт на Python для SEO-задачи.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Mid-87875" class="checklist-checkbox" > <span class="checklist-text">Провёл Link Gap Analysis.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Mid-46687" class="checklist-checkbox" > <span class="checklist-text">Разработал SEO Roadmap.</span></label></li>
+
+</ul>
+<p><strong>Кейсы с результатами:</strong></p>
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Mid-14576" class="checklist-checkbox" > <span class="checklist-text">Минимум 3 кейса с измеримыми результатами.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Mid-73190" class="checklist-checkbox" > <span class="checklist-text">Хотя бы 1 кейс на рост трафика &gt;30%.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-P-Mid-59020" class="checklist-checkbox" > <span class="checklist-text">Хотя бы 1 технический кейс (аудит → исправление → результат).</span></label></li>
+
+</ul>
+                    </article>
+                    <footer class="content-footer">
+                        
+        <div class="next-module-card">
+            <span class="next-label">СЛЕДУЮЩИЙ МОДУЛЬ</span>
+            <h3 class="next-title">P-Sen: Senior Практика</h3>
+            <a href="Senior_Practice.html" class="btn-primary btn-next-module">Начать модуль &rarr;</a>
+        </div>
+        
+                    </footer>
+                </main>
+                <aside class="toc-pane">
+                    <div class="toc-container">
+                        <h4 class="toc-header">Содержание модуля</h4>
+                        <ul class="toc-list" id="toc-list"></ul>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </div>
+    <script src="../assets/app.js"></script>
+</body>
+</html>

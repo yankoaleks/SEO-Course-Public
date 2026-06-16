@@ -1,0 +1,1536 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Модуль M-02: Семантика и структура — Middle SEO</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+    <div class="app-layout">
+        <aside class="app-sidebar">
+            <div class="sidebar-logo"><h3>SEO Курс</h3><span class="logo-sub">Junior • Middle • Senior</span></div><nav class="sidebar-nav"><a href="../index.html" class="sidebar-link "><span class="link-icon">📊</span> <span class="link-text">Дашборд курса</span></a><div class="nav-divider">JUNIOR МОДУЛИ</div>
+            <a href="../Junior/Pre-Junior_Основы_Интернета.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Junior</span>
+            </a>
+            <div class="nav-divider">MIDDLE МОДУЛИ</div>
+                <a href="../Middle/M-01_Технический_аудит.html" class="sidebar-link " data-module-id="M-01">
+                    <span class="link-icon-num">M-01</span>
+                    <div class="link-details">
+                        <span class="link-title">Технический аудит</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-10 ч</span>
+                            <span class="link-progress-badge" id="badge-M-01">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-02_Семантика_и_структура.html" class="sidebar-link active" data-module-id="M-02">
+                    <span class="link-icon-num">M-02</span>
+                    <div class="link-details">
+                        <span class="link-title">Семантика и структура</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-02">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-03_Контент_стратегия.html" class="sidebar-link " data-module-id="M-03">
+                    <span class="link-icon-num">M-03</span>
+                    <div class="link-details">
+                        <span class="link-title">Контент-стратегия</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-03">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-04_Аналитика_и_отчётность.html" class="sidebar-link " data-module-id="M-04">
+                    <span class="link-icon-num">M-04</span>
+                    <div class="link-details">
+                        <span class="link-title">Аналитика и отчётность</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-7 ч</span>
+                            <span class="link-progress-badge" id="badge-M-04">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-05_Python_SQL.html" class="sidebar-link " data-module-id="M-05">
+                    <span class="link-icon-num">M-05</span>
+                    <div class="link-details">
+                        <span class="link-title">Python и SQL</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-10 ч</span>
+                            <span class="link-progress-badge" id="badge-M-05">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-06_Link_Building_Digital_PR.html" class="sidebar-link " data-module-id="M-06">
+                    <span class="link-icon-num">M-06</span>
+                    <div class="link-details">
+                        <span class="link-title">Link Building и Digital PR</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-06">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-07_International_Local_Ecommerce.html" class="sidebar-link " data-module-id="M-07">
+                    <span class="link-icon-num">M-07</span>
+                    <div class="link-details">
+                        <span class="link-title">International, Local, E-commerce</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-12 ч</span>
+                            <span class="link-progress-badge" id="badge-M-07">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-08_Стратегия_и_roadmap.html" class="sidebar-link " data-module-id="M-08">
+                    <span class="link-icon-num">M-08</span>
+                    <div class="link-details">
+                        <span class="link-title">Стратегия и roadmap</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-7 ч</span>
+                            <span class="link-progress-badge" id="badge-M-08">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-09_AI_и_автоматизация.html" class="sidebar-link " data-module-id="M-09">
+                    <span class="link-icon-num">M-09</span>
+                    <div class="link-details">
+                        <span class="link-title">AI и автоматизация</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 4-6 ч</span>
+                            <span class="link-progress-badge" id="badge-M-09">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-10_Ecommerce_SEO.html" class="sidebar-link " data-module-id="M-10">
+                    <span class="link-icon-num">M-10</span>
+                    <div class="link-details">
+                        <span class="link-title">Ecommerce SEO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-10">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-11_GEO_AEO_LLMO.html" class="sidebar-link " data-module-id="M-11">
+                    <span class="link-icon-num">M-11</span>
+                    <div class="link-details">
+                        <span class="link-title">GEO/AEO/LLMO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 10-12 ч</span>
+                            <span class="link-progress-badge" id="badge-M-11">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-12_SEO_миграции.html" class="sidebar-link " data-module-id="M-12">
+                    <span class="link-icon-num">M-12</span>
+                    <div class="link-details">
+                        <span class="link-title">SEO-миграции и редизайн</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 10-12 ч</span>
+                            <span class="link-progress-badge" id="badge-M-12">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-13_Schema_Structured_Data.html" class="sidebar-link " data-module-id="M-13">
+                    <span class="link-icon-num">M-13</span>
+                    <div class="link-details">
+                        <span class="link-title">Schema.org deep dive</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 10-12 ч</span>
+                            <span class="link-progress-badge" id="badge-M-13">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-14_Log_File_Analysis.html" class="sidebar-link " data-module-id="M-14">
+                    <span class="link-icon-num">M-14</span>
+                    <div class="link-details">
+                        <span class="link-title">Log file analysis</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-10 ч</span>
+                            <span class="link-progress-badge" id="badge-M-14">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-15_Server_Hosting.html" class="sidebar-link " data-module-id="M-15">
+                    <span class="link-icon-num">M-15</span>
+                    <div class="link-details">
+                        <span class="link-title">Серверная часть и hosting</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-10 ч</span>
+                            <span class="link-progress-badge" id="badge-M-15">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-16_Bing_SEO.html" class="sidebar-link " data-module-id="M-16">
+                    <span class="link-icon-num">M-16</span>
+                    <div class="link-details">
+                        <span class="link-title">Bing SEO + Webmaster Tools</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-16">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-17_CMS_специфика.html" class="sidebar-link " data-module-id="M-17">
+                    <span class="link-icon-num">M-17</span>
+                    <div class="link-details">
+                        <span class="link-title">CMS-специфика</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 10-12 ч</span>
+                            <span class="link-progress-badge" id="badge-M-17">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-18_Forecasting_Business_Case.html" class="sidebar-link " data-module-id="M-18">
+                    <span class="link-icon-num">M-18</span>
+                    <div class="link-details">
+                        <span class="link-title">Forecasting и Business Case</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-18">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-19_GA4_GTM_BigQuery.html" class="sidebar-link " data-module-id="M-19">
+                    <span class="link-icon-num">M-19</span>
+                    <div class="link-details">
+                        <span class="link-title">GA4, GTM advanced и BigQuery</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-10 ч</span>
+                            <span class="link-progress-badge" id="badge-M-19">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-20_Programmatic_SEO.html" class="sidebar-link " data-module-id="M-20">
+                    <span class="link-icon-num">M-20</span>
+                    <div class="link-details">
+                        <span class="link-title">Programmatic SEO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-20">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-21_SEO_AB_Testing.html" class="sidebar-link " data-module-id="M-21">
+                    <span class="link-icon-num">M-21</span>
+                    <div class="link-details">
+                        <span class="link-title">SEO A/B Testing</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-21">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-22_Video_SEO_YouTube.html" class="sidebar-link " data-module-id="M-22">
+                    <span class="link-icon-num">M-22</span>
+                    <div class="link-details">
+                        <span class="link-title">Video SEO + YouTube</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 7-9 ч</span>
+                            <span class="link-progress-badge" id="badge-M-22">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-23_Image_SEO_Advanced.html" class="sidebar-link " data-module-id="M-23">
+                    <span class="link-icon-num">M-23</span>
+                    <div class="link-details">
+                        <span class="link-title">Image SEO Advanced</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-23">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-24_News_SEO_Discover.html" class="sidebar-link " data-module-id="M-24">
+                    <span class="link-icon-num">M-24</span>
+                    <div class="link-details">
+                        <span class="link-title">News SEO + Discover</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-24">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-25_Accessibility_SEO.html" class="sidebar-link " data-module-id="M-25">
+                    <span class="link-icon-num">M-25</span>
+                    <div class="link-details">
+                        <span class="link-title">Accessibility SEO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-25">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-26_SaaS_SEO_Playbook.html" class="sidebar-link " data-module-id="M-26">
+                    <span class="link-icon-num">M-26</span>
+                    <div class="link-details">
+                        <span class="link-title">SaaS SEO Playbook</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-10 ч</span>
+                            <span class="link-progress-badge" id="badge-M-26">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-27_App_SEO_ASO.html" class="sidebar-link " data-module-id="M-27">
+                    <span class="link-icon-num">M-27</span>
+                    <div class="link-details">
+                        <span class="link-title">App SEO (ASO)</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-6 ч</span>
+                            <span class="link-progress-badge" id="badge-M-27">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-28_Brand_SERP.html" class="sidebar-link " data-module-id="M-28">
+                    <span class="link-icon-num">M-28</span>
+                    <div class="link-details">
+                        <span class="link-title">Brand SERP</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 4-5 ч</span>
+                            <span class="link-progress-badge" id="badge-M-28">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-29_Legal_Compliance.html" class="sidebar-link " data-module-id="M-29">
+                    <span class="link-icon-num">M-29</span>
+                    <div class="link-details">
+                        <span class="link-title">Legal & Compliance</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-6 ч</span>
+                            <span class="link-progress-badge" id="badge-M-29">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-30_SEO_Workflow_PM.html" class="sidebar-link " data-module-id="M-30">
+                    <span class="link-icon-num">M-30</span>
+                    <div class="link-details">
+                        <span class="link-title">SEO Workflow & PM</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-6 ч</span>
+                            <span class="link-progress-badge" id="badge-M-30">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-Capstone_Middle_SEO.html" class="sidebar-link " data-module-id="M-Capstone">
+                    <span class="link-icon-num">M-Capstone</span>
+                    <div class="link-details">
+                        <span class="link-title">Capstone: Middle SEO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 20-30 ч</span>
+                            <span class="link-progress-badge" id="badge-M-Capstone">0%</span>
+                        </div>
+                    </div>
+                </a>
+                <div class="nav-divider">SENIOR МОДУЛИ</div>
+            <a href="../Senior/S-01_Переход_от_специалиста_к_лидеру.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Senior</span>
+            </a>
+            <div class="nav-divider">PRACTICE МОДУЛИ</div>
+            <a href="../Practice/Junior_Practice.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Practice</span>
+            </a>
+            <div class="nav-divider">TOOLS МОДУЛИ</div>
+            <a href="../Tools/Python_Scripts.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Tools</span>
+            </a>
+            </nav>
+    <div class="sidebar-footer">
+        <button id="theme-toggle-btn" class="theme-toggle-btn" onclick="toggleTheme()">
+            <span class="theme-icon-dark">🌙 Тёмная тема</span>
+            <span class="theme-icon-light">☀️ Светлая тема Apple</span>
+        </button>
+    </div>
+    
+        </aside>
+        <div class="main-wrapper">
+                        <header class="app-header">
+                <button class="mobile-nav-toggle" id="mobile-toggle" onclick="toggleMobileSidebar()">
+                    <span></span><span></span><span></span>
+                </button>
+                <div class="header-breadcrumbs">
+                    <a href="../index.html" class="crumb-link">Главная</a> <span class="crumb-separator">/</span>
+                    <span class="crumb">Middle</span> <span class="crumb-separator">/</span>
+                    <span class="crumb active">Семантика и структура</span>
+                </div>
+                
+                <div class="header-search-container">
+                    <input type="text" id="global-search" placeholder="Поиск по курсу..." autocomplete="off">
+                    <div id="search-results" class="search-results-dropdown hidden"></div>
+                </div>
+
+                <button class="theme-toggle" id="theme-toggle" onclick="toggleTheme()" aria-label="Сменить тему">
+                    <span class="theme-icon light-icon">🌙</span>
+                    <span class="theme-icon dark-icon">☀️</span>
+                </button>
+            </header>
+            <div class="content-layout">
+                <main class="reading-pane">
+                    <article class="module-content">
+                        <h1 class="main-title">Модуль M-02: Семантика и структура сайта</h1>
+
+<p><strong>Уровень:</strong> SEO Middle</p>
+<p><strong>Блок:</strong> Часть 2, Месяц 6</p>
+<p><strong>Время изучения:</strong> ~8–10 часов</p>
+
+<hr class="section-divider">
+
+<h2 id="goal" class="section-title goal-title"><span class="section-icon">🎯</span> Цель модуля</h2>
+
+<p>Научиться строить семантическое ядро для крупных проектов: кластеризация запросов, топиковая структура, анализ семантических разрывов, построение Keyword Map.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-1" class="section-title"><span class="section-number">1.</span> Семантическое ядро</h2>
+
+<p><strong>Семантическое ядро</strong> — это упорядоченный список ключевых запросов, на которые должен отвечать сайт, сгруппированный по темам и страницам.</p>
+
+<h3 class="subsection-title">Уровни семантики</h3>
+
+<div class="table-container"><table><thead><tr><th>Уровень</th><th>Что собирает</th><th>Инструмент</th></tr></thead><tbody><tr><td><strong>Маркеры</strong></td><td>Главные категориальные слова</td><td>Мозговой штурм, конкуренты</td></tr><tr><td><strong>Расширение</strong></td><td>Вариации и синонимы</td><td>Google Keyword Planner, GSC, Ahrefs</td></tr><tr><td><strong>LSI-семантика</strong></td><td>Семантически связанные термины</td><td>Google Related Searches, Clearscope</td></tr><tr><td><strong>Хвосты</strong></td><td>Длинные конкретные запросы</td><td>People Also Ask, форумы</td></tr></tbody></table></div>
+
+<h3 class="subsection-title">Источники запросов</h3>
+
+<ol class="content-list numbered-list">
+<li><strong>Google Search Console</strong> → Результаты поиска → Запросы.</li>
+<li><strong>Google Keyword Planner</strong> → объёмы и идеи через Google Ads-аккаунт.</li>
+<li><strong>Ahrefs / Semrush</strong> → Site Explorer конкурентов.</li>
+<li><strong>People Also Ask</strong> → разворачивайте вопросы в Google.</li>
+<li><strong>Google Autocomplete</strong> → дополнения при вводе.</li>
+<li><strong>Комментарии и форумы</strong> → Reddit, Quora, тематические форумы.</li>
+
+</ol>
+<hr class="section-divider">
+
+<h2 id="section-2" class="section-title"><span class="section-number">2.</span> Кластеризация запросов</h2>
+
+<p><strong>Кластеризация</strong> — группировка ключевых запросов в кластеры, которые будут отвечать одной странице.</p>
+
+<h3 class="subsection-title">Принципы кластеризации</h3>
+
+<p><strong>1. По Search Intent</strong></p>
+<p>Запросы с одним намерением → одна страница.</p>
+
+<div class="table-container"><table><thead><tr><th>Запрос</th><th>Интент</th><th>Страница</th></tr></thead><tbody><tr><td>«SEO-аудит»</td><td>Коммерческий</td><td>/services/seo-audit/</td></tr><tr><td>«что такое SEO-аудит»</td><td>Информационный</td><td>/blog/chto-takoe-seo-audit/</td></tr><tr><td>«сделать SEO-аудит самостоятельно»</td><td>Информационный</td><td>/blog/seo-audit-guide/</td></tr></tbody></table></div>
+
+<p><strong>2. По SERP-анализу</strong></p>
+<p>Запросы, которые Google ранжирует на одних и тех же страницах → один кластер.</p>
+
+<p><strong>3. По топику</strong></p>
+<p>Все запросы об одном конкретном предмете/теме → один кластер.</p>
+
+<h3 class="subsection-title">Методы кластеризации</h3>
+
+<p><strong>Ручной</strong> — для небольших ядер до 500 запросов.</p>
+<ul class="content-list">
+<li>Создайте таблицу в Google Sheets.</li>
+<li>Колонки: запрос, объём, сложность, интент, страница.</li>
+<li>Группируйте по смыслу и интенту.</li>
+
+</ul>
+<p><strong>Инструментный</strong> — для больших ядер.</p>
+<ul class="content-list">
+<li>Semrush Keyword Magic Tool.</li>
+<li>Ahrefs → Clusters.</li>
+<li>KeyClusters, Serpstat.</li>
+
+</ul>
+<p><strong>ИИ-помощь</strong> — экспортируйте ядро в ChatGPT/Claude для быстрой предварительной кластеризации. Всегда проверяйте вручную.</p>
+
+<h3 class="subsection-title">Практический кейс: кластеризация 2,000 запросов для SaaS</h3>
+
+<p><strong>Проект:</strong> CRM-система для малого бизнеса</p>
+
+<p><strong>Исходные данные:</strong></p>
+<ul class="content-list">
+<li>2,000 запросов из Ahrefs + GSC</li>
+<li>Смешанные интенты</li>
+<li>Нет структуры</li>
+
+</ul>
+<p><strong>Шаг 1: Сбор семантики</strong></p>
+
+<p><strong>Источники:</strong></p>
+<ol class="content-list numbered-list">
+<li>GSC: 450 запросов (реальный трафик)</li>
+<li>Ahrefs (конкуренты): 1,200 запросов</li>
+<li>Keyword Planner: 350 запросов</li>
+
+</ol>
+<p><strong>Шаг 2: Предварительная фильтрация</strong></p>
+
+<p>Удалили:</p>
+<ul class="content-list">
+<li>Branded запросы конкурентов (150)</li>
+<li>Нулевой объём (200)</li>
+<li>Нерелевантные (50)</li>
+
+</ul>
+<p><strong>Осталось:</strong> 1,600 запросов</p>
+
+<p><strong>Шаг 3: Автоматическая кластеризация через Ahrefs</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">Ahrefs → Keywords Explorer → Введите все запросы → Clusters
+Настройки:
+- Clustering mode: Soft (более гибкая группировка)
+- Min. cluster size: 3 запроса</code></pre></div>
+
+<p><strong>Результат:</strong> 87 кластеров</p>
+
+<p><strong>Шаг 4: Ручная проверка и корректировка</strong></p>
+
+<p><strong>Пример кластера #1: "CRM для малого бизнеса"</strong></p>
+
+<div class="table-container"><table><thead><tr><th>Запрос</th><th>Объём</th><th>KD</th><th>Интент</th></tr></thead><tbody><tr><td>crm для малого бизнеса</td><td>2400</td><td>35</td><td>Commercial</td></tr><tr><td>crm система для малого бизнеса</td><td>880</td><td>32</td><td>Commercial</td></tr><tr><td>лучшая crm для малого бизнеса</td><td>720</td><td>38</td><td>Commercial</td></tr><tr><td>crm для небольшой компании</td><td>320</td><td>30</td><td>Commercial</td></tr><tr><td>простая crm для малого бизнеса</td><td>260</td><td>28</td><td>Commercial</td></tr></tbody></table></div>
+
+<p><strong>Решение:</strong> Одна страница `/crm-for-small-business/`</p>
+
+<p><strong>Пример кластера #2: "Что такое CRM" (разделили на 2)</strong></p>
+
+<p>Исходный кластер Ahrefs:</p>
+<ul class="content-list">
+<li>что такое crm система (3600)</li>
+<li>что такое crm (2900)</li>
+<li>crm это (1200)</li>
+<li>как работает crm (480)</li>
+<li>как внедрить crm (390)</li>
+
+</ul>
+<p><strong>Проблема:</strong> Смешанные интенты!</p>
+
+<p><strong>Решение:</strong> Разделили на 2 кластера:</p>
+
+<p><strong>Кластер 2A: Определение (Informational)</strong></p>
+<ul class="content-list">
+<li>что такое crm система</li>
+<li>что такое crm</li>
+<li>crm это</li>
+</ul>
+<p>→ Страница: `/blog/what-is-crm/`</p>
+
+<p><strong>Кластер 2B: Внедрение (Informational + Commercial)</strong></p>
+<ul class="content-list">
+<li>как работает crm</li>
+<li>как внедрить crm</li>
+<li>внедрение crm пошагово</li>
+</ul>
+<p>→ Страница: `/blog/how-to-implement-crm/`</p>
+
+<p><strong>Шаг 5: Создание Keyword Map</strong></p>
+
+<div class="table-container"><table><thead><tr><th>Кластер</th><th>Основной запрос</th><th>Объём</th><th>Доп. запросы</th><th>URL</th><th>Приоритет</th></tr></thead><tbody><tr><td>#1</td><td>crm для малого бизнеса</td><td>2400</td><td>+4 запроса</td><td>/crm-for-small-business/</td><td>🔴 High</td></tr><tr><td>#2A</td><td>что такое crm система</td><td>3600</td><td>+2 запроса</td><td>/blog/what-is-crm/</td><td>🔴 High</td></tr><tr><td>#2B</td><td>как внедрить crm</td><td>390</td><td>+2 запроса</td><td>/blog/how-to-implement-crm/</td><td>🟡 Medium</td></tr><tr><td>...</td><td>...</td><td>...</td><td>...</td><td>...</td><td>...</td></tr></tbody></table></div>
+
+<p><strong>Итого:</strong> 87 кластеров → 92 страницы (5 кластеров разделили)</p>
+
+<p><strong>Результаты через 6 месяцев:</strong></p>
+
+<div class="table-container"><table><thead><tr><th>Метрика</th><th>До</th><th>После</th><th>Изменение</th></tr></thead><tbody><tr><td>Страниц в индексе</td><td>23</td><td>89</td><td>+287%</td></tr><tr><td>Органический трафик</td><td>1,200/мес</td><td>8,400/мес</td><td>+600%</td></tr><tr><td>Ключевых слов в топ-10</td><td>45</td><td>340</td><td>+656%</td></tr><tr><td>Лиды с органики</td><td>12/мес</td><td>89/мес</td><td>+642%</td></tr></tbody></table></div>
+
+<h3 class="subsection-title">Промпт для AI-кластеризации (ChatGPT/Claude)</h3>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">У меня есть список из 500 ключевых запросов для сайта [тематика].
+
+Задача: сгруппируй запросы в кластеры по следующим правилам:
+
+1. Запросы с одинаковым search intent → один кластер
+2. Информационные и транзакционные запросы → разные кластеры
+3. Минимум 3 запроса в кластере
+4. Для каждого кластера предложи:
+   - Название кластера
+   - Основной запрос (самый высокочастотный)
+   - Тип страницы (статья/категория/услуга)
+   - Рекомендуемый URL
+
+Список запросов:
+[вставить список]
+
+Формат ответа: таблица с колонками:
+Кластер | Основной запрос | Доп. запросы | Тип страницы | URL</code></pre></div>
+
+<p><strong>Важно:</strong> AI может ошибаться! Всегда проверяйте:</p>
+<ul class="content-list">
+<li>Совпадает ли интент внутри кластера?</li>
+<li>Не смешаны ли информационные и коммерческие запросы?</li>
+<li>Проверьте SERP для основного запроса</li>
+
+</ul>
+<h3 class="subsection-title">Чек-лист кластеризации</h3>
+
+<p><strong>Перед кластеризацией:</strong></p>
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-02-63385" class="checklist-checkbox" > <span class="checklist-text">Собрана семантика из 3+ источников</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-02-86729" class="checklist-checkbox" > <span class="checklist-text">Удалены branded запросы конкурентов</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-02-57292" class="checklist-checkbox" > <span class="checklist-text">Удалены запросы с нулевым объёмом</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-02-62631" class="checklist-checkbox" > <span class="checklist-text">Определён интент для каждого запроса</span></label></li>
+
+</ul>
+<p><strong>Во время кластеризации:</strong></p>
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-02-44863" class="checklist-checkbox" > <span class="checklist-text">Запросы с одним интентом в одном кластере</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-02-88201" class="checklist-checkbox" > <span class="checklist-text">Проверен SERP для спорных случаев</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-02-34645" class="checklist-checkbox" > <span class="checklist-text">Минимум 2-3 запроса в кластере</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-02-23856" class="checklist-checkbox" > <span class="checklist-text">Каждому кластеру назначен URL</span></label></li>
+
+</ul>
+<p><strong>После кластеризации:</strong></p>
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-02-13058" class="checklist-checkbox" > <span class="checklist-text">Создана Keyword Map</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-02-80810" class="checklist-checkbox" > <span class="checklist-text">Проверена каннибализация</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-02-72633" class="checklist-checkbox" > <span class="checklist-text">Расставлены приоритеты</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-02-13860" class="checklist-checkbox" > <span class="checklist-text">Согласован контент-план</span></label></li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="section-3" class="section-title"><span class="section-number">3.</span> Топиковая структура и Pillar/Cluster</h2>
+
+<h3 class="subsection-title">Topical Authority</h3>
+
+<p><strong>Topical Authority</strong> — авторитетность сайта в конкретной теме. Google предпочитает сайты, которые системно и глубоко покрывают свою тему.</p>
+
+<p><strong>Принцип:</strong> 8 глубоких взаимосвязанных статей &gt; 20 поверхностных несвязанных.</p>
+
+<h3 class="subsection-title">Pillar & Cluster (Хаб и лучи)</h3>
+
+<p><strong>Pillar Page (Хаб):</strong></p>
+<ul class="content-list">
+<li>Широкая тема: «Всё о SEO».</li>
+<li>Даёт обзор, ссылается на все кластеры.</li>
+<li>Обычно длинная (3000+ слов), но не исчерпывающая.</li>
+
+</ul>
+<p><strong>Cluster Content (Лучи):</strong></p>
+<ul class="content-list">
+<li>Узкие подтемы: «Как выбрать ключевые слова», «Технический аудит», «Link Building».</li>
+<li>Каждый кластер подробно раскрывает одну тему.</li>
+<li>Все кластеры ссылаются обратно на Pillar.</li>
+
+</ul>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">MERMAID</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-mermaid">graph TD
+    A[Pillar Page: Всё о SEO]
+    A --&gt; B[Cluster: Технический SEO]
+    A --&gt; C[Cluster: On-Page SEO]
+    A --&gt; D[Cluster: Link Building]
+    A --&gt; E[Cluster: Контент-маркетинг]
+    B -.-&gt;|Внутренние ссылки| C
+    C -.-&gt; D
+    B --&gt;|Canonical / Ссылка| A
+    C --&gt;|Canonical / Ссылка| A
+    D --&gt;|Canonical / Ссылка| A
+    E --&gt;|Canonical / Ссылка| A</code></pre></div>
+
+<h3 class="subsection-title">Практический кейс: построение Pillar/Cluster для финтех-блога</h3>
+
+<p><strong>Цель:</strong> Стать авторитетом в теме "Инвестиции для начинающих"</p>
+
+<p><strong>Шаг 1: Выбор Pillar темы</strong></p>
+
+<p><strong>Критерии выбора:</strong></p>
+<ul class="content-list">
+<li>Высокий поисковый спрос (10,000+ запросов/мес)</li>
+<li>Широкая тема с подтемами</li>
+<li>Соответствует экспертизе</li>
+<li>Коммерческий потенциал</li>
+
+</ul>
+<p><strong>Выбрали:</strong> "Инвестиции для начинающих"</p>
+
+<p><strong>Семантика Pillar:</strong></p>
+<ul class="content-list">
+<li>инвестиции для начинающих (8,100/мес)</li>
+<li>как начать инвестировать (3,600/мес)</li>
+<li>куда инвестировать новичку (1,900/мес)</li>
+<li>инвестиции с нуля (1,300/мес)</li>
+
+</ul>
+<p><strong>Шаг 2: Определение Cluster тем</strong></p>
+
+<p><strong>Анализ SERP + People Also Ask:</strong></p>
+
+<ol class="content-list numbered-list">
+<li><strong>Типы инвестиций</strong> (2,400/мес)</li>
+</ol>
+<ul class="content-list">
+<li>акции для начинающих</li>
+<li>облигации для новичков</li>
+<li>etf для начинающих</li>
+<li>недвижимость как инвестиция</li>
+
+</ul>
+<ol class="content-list numbered-list">
+<li><strong>Как начать</strong> (3,200/мес)</li>
+</ol>
+<ul class="content-list">
+<li>как открыть брокерский счет</li>
+<li>сколько нужно для начала инвестиций</li>
+<li>первые шаги в инвестициях</li>
+
+</ul>
+<ol class="content-list numbered-list">
+<li><strong>Стратегии</strong> (1,800/мес)</li>
+</ol>
+<ul class="content-list">
+<li>стратегии инвестирования для новичков</li>
+<li>диверсификация портфеля</li>
+<li>долгосрочные инвестиции</li>
+
+</ul>
+<ol class="content-list numbered-list">
+<li><strong>Риски</strong> (1,600/мес)</li>
+</ol>
+<ul class="content-list">
+<li>риски инвестиций</li>
+<li>как снизить риски</li>
+<li>страхование инвестиций</li>
+
+</ul>
+<ol class="content-list numbered-list">
+<li><strong>Налоги</strong> (2,100/мес)</li>
+</ol>
+<ul class="content-list">
+<li>налоги на инвестиции</li>
+<li>иис налоговый вычет</li>
+<li>как платить налоги с инвестиций</li>
+
+</ul>
+<ol class="content-list numbered-list">
+<li><strong>Ошибки</strong> (1,400/мес)</li>
+</ol>
+<ul class="content-list">
+<li>ошибки начинающих инвесторов</li>
+<li>чего избегать в инвестициях</li>
+
+</ul>
+<p><strong>Итого:</strong> 1 Pillar + 6 Clusters</p>
+
+<p><strong>Шаг 3: Структура Pillar Page</strong></p>
+
+<p><strong>URL:</strong> `/investing-for-beginners/`</p>
+
+<p><strong>Структура (3,500 слов):</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">MARKDOWN</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-markdown"># Инвестиции для начинающих: полное руководство 2026
+
+## Введение (200 слов)
+- Почему инвестиции важны
+- Кому подходит это руководство
+- Что вы узнаете
+
+## 1. Что такое инвестиции (300 слов)
+- Определение
+- Чем отличаются от сбережений
+- Основные принципы
+→ Ссылка на Cluster: "Типы инвестиций"
+
+## 2. Как начать инвестировать (400 слов)
+- Оценка финансового состояния
+- Определение целей
+- Выбор брокера
+→ Ссылка на Cluster: "Как начать"
+
+## 3. Стратегии инвестирования (400 слов)
+- Пассивное vs активное
+- Диверсификация
+- Ребалансировка
+→ Ссылка на Cluster: "Стратегии"
+
+## 4. Управление рисками (350 слов)
+- Типы рисков
+- Как оценить риск
+- Методы снижения
+→ Ссылка на Cluster: "Риски"
+
+## 5. Налоги на инвестиции (350 слов)
+- Налогообложение доходов
+- ИИС и вычеты
+- Декларирование
+→ Ссылка на Cluster: "Налоги"
+
+## 6. Типичные ошибки (300 слов)
+- Топ-10 ошибок новичков
+- Как их избежать
+→ Ссылка на Cluster: "Ошибки"
+
+## Заключение (200 слов)
+- Резюме
+- Следующие шаги
+- CTA: открыть счёт
+
+## FAQ (500 слов)
+- 10 частых вопросов</code></pre></div>
+
+<p><strong>Шаг 4: Структура Cluster статей</strong></p>
+
+<p><strong>Cluster #1: "Типы инвестиций для начинающих"</strong></p>
+
+<p><strong>URL:</strong> `/blog/investment-types-for-beginners/`</p>
+
+<p><strong>Структура (2,000 слов):</strong></p>
+<ul class="content-list">
+<li>Введение + ссылка на Pillar</li>
+<li>Акции (детально)</li>
+<li>Облигации (детально)</li>
+<li>ETF (детально)</li>
+<li>Недвижимость (детально)</li>
+<li>Сравнительная таблица</li>
+<li>Заключение + ссылка на Pillar</li>
+
+</ul>
+<p><strong>Внутренние ссылки:</strong></p>
+<ul class="content-list">
+<li>Из Pillar → на Cluster (анкор: "подробнее о типах инвестиций")</li>
+<li>Из Cluster → на Pillar (анкор: "вернуться к полному руководству")</li>
+<li>Между Clusters (анкор: "как начать инвестировать в акции")</li>
+
+</ul>
+<p><strong>Шаг 5: Внутренняя перелинковка</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">Pillar Page
+    ↓ (6 ссылок на кластеры)
+    ├─→ Cluster 1 ──┐
+    ├─→ Cluster 2 ──┤
+    ├─→ Cluster 3 ──┤ (все ссылаются обратно на Pillar)
+    ├─→ Cluster 4 ──┤
+    ├─→ Cluster 5 ──┤
+    └─→ Cluster 6 ──┘
+    
+Кластеры также ссылаются друг на друга (где релевантно)</code></pre></div>
+
+<p><strong>Шаг 6: Публикация и результаты</strong></p>
+
+<p><strong>График публикации:</strong></p>
+<ul class="content-list">
+<li>Неделя 1: Pillar Page</li>
+<li>Неделя 2-3: Clusters 1-3</li>
+<li>Неделя 4-5: Clusters 4-6</li>
+<li>Неделя 6: Обновление Pillar с финальными ссылками</li>
+
+</ul>
+<p><strong>Результаты через 4 месяца:</strong></p>
+
+<div class="table-container"><table><thead><tr><th>Метрика</th><th>До</th><th>После</th><th>Изменение</th></tr></thead><tbody><tr><td>Позиция Pillar</td><td>Нет в топ-50</td><td>#4</td><td>-</td></tr><tr><td>Позиции Clusters (средняя)</td><td>-</td><td>#8.2</td><td>-</td></tr><tr><td>Органический трафик (топик)</td><td>0</td><td>4,200/мес</td><td>-</td></tr><tr><td>Backlinks на топик</td><td>0</td><td>23</td><td>-</td></tr><tr><td>Конверсии (открытие счёта)</td><td>-</td><td>47/мес</td><td>-</td></tr></tbody></table></div>
+
+<p><strong>Почему сработало:</strong></p>
+<ol class="content-list numbered-list">
+<li><strong>Topical Authority:</strong> Глубокое покрытие темы</li>
+<li><strong>Внутренняя перелинковка:</strong> Передача веса между страницами</li>
+<li><strong>Структурированность:</strong> Логичная иерархия</li>
+<li><strong>Качество:</strong> Каждая статья 2,000+ слов с примерами</li>
+<li><strong>Актуальность:</strong> Обновление 2026 года</li>
+
+</ol>
+<h3 class="subsection-title">Формула успешного Pillar/Cluster</h3>
+
+<p><strong>Pillar Page:</strong></p>
+<ul class="content-list">
+<li>3,000-5,000 слов</li>
+<li>Обзор всех подтем</li>
+<li>5-10 ссылок на кластеры</li>
+<li>Визуализация (инфографика, схемы)</li>
+<li>Регулярное обновление</li>
+
+</ul>
+<p><strong>Cluster Content:</strong></p>
+<ul class="content-list">
+<li>1,500-2,500 слов</li>
+<li>Глубокое раскрытие одной подтемы</li>
+<li>Ссылка на Pillar в начале и конце</li>
+<li>Ссылки на релевантные кластеры</li>
+<li>Уникальные данные/примеры</li>
+
+</ul>
+<p><strong>Внутренняя перелинковка:</strong></p>
+<ul class="content-list">
+<li>Pillar → все Clusters</li>
+<li>Все Clusters → Pillar</li>
+<li>Clusters ↔ Clusters (где релевантно)</li>
+<li>Анкоры с ключевыми словами</li>
+
+</ul>
+<h3 class="subsection-title">Инструменты для планирования Pillar/Cluster</h3>
+
+<div class="table-container"><table><thead><tr><th>Инструмент</th><th>Функция</th><th>Цена</th></tr></thead><tbody><tr><td><strong>Ahrefs Content Explorer</strong></td><td>Поиск популярных тем</td><td>$99/мес</td></tr><tr><td><strong>AnswerThePublic</strong></td><td>Генерация вопросов</td><td>$99/мес</td></tr><tr><td><strong>MarketMuse</strong></td><td>Анализ топиковой полноты</td><td>$149/мес</td></tr><tr><td><strong>Miro / Figma</strong></td><td>Визуализация структуры</td><td>Бесплатно</td></tr><tr><td><strong>Notion</strong></td><td>Планирование контента</td><td>Бесплатно</td></tr></tbody></table></div>
+
+<hr class="section-divider">
+
+<h2 id="section-4" class="section-title"><span class="section-number">4.</span> Keyword Map (Карта ключевых слов)</h2>
+
+<p><strong>Keyword Map</strong> — документ, связывающий каждый кластер запросов с конкретной страницей сайта.</p>
+
+<h3 class="subsection-title">Шаблон Keyword Map</h3>
+
+<div class="table-container"><table><thead><tr><th>URL страницы</th><th>Основной запрос</th><th>Объём</th><th>Доп. запросы (2–5)</th><th>Тип страницы</th><th>Интент</th></tr></thead><tbody><tr><td>/services/seo-audit/</td><td>seo аудит сайта</td><td>2400</td><td>seo аудит, аудит сайта, заказать seo аудит</td><td>Services</td><td>Transactional</td></tr><tr><td>/blog/seo-audit-guide/</td><td>как сделать seo аудит</td><td>1600</td><td>seo аудит самостоятельно, чеклист аудита</td><td>Blog</td><td>Informational</td></tr></tbody></table></div>
+
+<p><strong>Зачем нужна Keyword Map:</strong></p>
+<ul class="content-list">
+<li>Исключает каннибализацию (две страницы конкурируют за один запрос).</li>
+<li>Структурирует контент-план.</li>
+<li>Помогает расставить приоритеты.</li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="section-5" class="section-title"><span class="section-number">5.</span> Каннибализация ключевых слов</h2>
+
+<p><strong>Каннибализация</strong> — ситуация, когда две или более страниц сайта конкурируют за один и тот же поисковый запрос.</p>
+
+<h3 class="subsection-title">Последствия каннибализации</h3>
+
+<ul class="content-list">
+<li>Google не знает, какую страницу показать.</li>
+<li>Позиции обеих страниц страдают.</li>
+<li>Ссылочный вес делится между страницами.</li>
+<li>CTR и конверсии снижаются.</li>
+
+</ul>
+<h3 class="subsection-title">Как обнаружить</h3>
+
+<p><strong>Метод 1: Google</strong></p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">site:example.com "ключевой запрос"</code></pre></div>
+
+<p><strong>Метод 2: GSC</strong></p>
+<ul class="content-list">
+<li>Результаты поиска → Страницы → Найдите страницы с одинаковыми запросами.</li>
+
+</ul>
+<p><strong>Метод 3: Semrush/Ahrefs</strong></p>
+<ul class="content-list">
+<li>Функция Keyword Cannibalization / Position Tracking.</li>
+
+</ul>
+<h3 class="subsection-title">Как исправить</h3>
+
+<div class="table-container"><table><thead><tr><th>Ситуация</th><th>Решение</th></tr></thead><tbody><tr><td>Обе страницы имеют контент</td><td>Объединить в одну через 301 redirect</td></tr><tr><td>Одна страница важнее</td><td>canonical на главную страницу</td></tr><tr><td>Разный интент</td><td>Оставить обе, переоптимизировать на разные запросы</td></tr><tr><td>Дубли страниц</td><td>Удалить дубли, настроить canonical</td></tr></tbody></table></div>
+
+<h3 class="subsection-title">Практический кейс: устранение каннибализации</h3>
+
+<p><strong>Сайт:</strong> Интернет-магазин спортивного питания</p>
+
+<p><strong>Проблема обнаружена через GSC:</strong></p>
+
+<p>Запрос "протеин для набора массы" показывается на 3 страницах:</p>
+<ol class="content-list numbered-list">
+<li>`/protein-for-mass/` — позиция 12</li>
+<li>`/blog/best-protein-for-mass/` — позиция 15</li>
+<li>`/category/protein/` — позиция 18</li>
+
+</ol>
+<p><strong>Анализ:</strong></p>
+
+<div class="table-container"><table><thead><tr><th>Страница</th><th>Тип</th><th>Контент</th><th>Трафик</th><th>Конверсии</th></tr></thead><tbody><tr><td>/protein-for-mass/</td><td>Категория</td><td>Список товаров</td><td>45/мес</td><td>8</td></tr><tr><td>/blog/best-protein-for-mass/</td><td>Статья</td><td>Обзор + рекомендации</td><td>32/мес</td><td>2</td></tr><tr><td>/category/protein/</td><td>Категория</td><td>Все протеины</td><td>12/мес</td><td>1</td></tr></tbody></table></div>
+
+<p><strong>Решение:</strong></p>
+
+<p><strong>Шаг 1: Определить главную страницу</strong></p>
+
+<p>Выбрали `/protein-for-mass/` потому что:</p>
+<ul class="content-list">
+<li>Коммерческий интент запроса</li>
+<li>Больше конверсий</li>
+<li>Специализированная категория</li>
+
+</ul>
+<p><strong>Шаг 2: Переоптимизация остальных</strong></p>
+
+<p><strong>Страница `/blog/best-protein-for-mass/`:</strong></p>
+<ul class="content-list">
+<li>Переоптимизировали на "какой протеин лучше для набора массы" (информационный)</li>
+<li>Добавили ссылку на `/protein-for-mass/` с анкором "купить протеин для массы"</li>
+<li>Расширили контент: сравнение типов, научные исследования</li>
+
+</ul>
+<p><strong>Страница `/category/protein/`:</strong></p>
+<ul class="content-list">
+<li>Оптимизировали на "спортивный протеин" (широкий запрос)</li>
+<li>Добавили подкатегории с ссылками</li>
+<li>Canonical остался на себя</li>
+
+</ul>
+<p><strong>Шаг 3: Внутренняя перелинковка</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">/category/protein/ (широкий)
+    ↓
+    ├─→ /protein-for-mass/ (коммерческий) ← главная для "протеин для набора массы"
+    │       ↑
+    │       └─ /blog/best-protein-for-mass/ (информационный)
+    │
+    └─→ /protein-for-weight-loss/ (другая подкатегория)</code></pre></div>
+
+<p><strong>Результаты через 2 месяца:</strong></p>
+
+<div class="table-container"><table><thead><tr><th>Метрика</th><th>До</th><th>После</th><th>Изменение</th></tr></thead><tbody><tr><td>Позиция /protein-for-mass/</td><td>#12</td><td>#4</td><td>+8 позиций</td></tr><tr><td>Позиция /blog/...</td><td>#15</td><td>#7 (новый запрос)</td><td>-</td></tr><tr><td>Позиция /category/protein/</td><td>#18</td><td>#9 (другой запрос)</td><td>-</td></tr><tr><td>Трафик по запросу</td><td>89/мес</td><td>340/мес</td><td>+282%</td></tr><tr><td>Конверсии</td><td>11/мес</td><td>47/мес</td><td>+327%</td></tr></tbody></table></div>
+
+<h3 class="subsection-title">Пошаговая инструкция: поиск каннибализации через GSC</h3>
+
+<p><strong>Шаг 1: Экспорт данных</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">GSC → Результаты поиска → Запросы
+Фильтр: Клики &gt; 10
+Экспорт → Google Sheets</code></pre></div>
+
+<p><strong>Шаг 2: Pivot Table для анализа</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">Google Sheets:
+1. Данные → Сводная таблица
+2. Строки: Запрос
+3. Столбцы: Страница
+4. Значения: Клики (сумма)</code></pre></div>
+
+<p><strong>Шаг 3: Поиск дублей</strong></p>
+
+<p>Ищите запросы, где:</p>
+<ul class="content-list">
+<li>2+ страницы получают клики</li>
+<li>Обе страницы в топ-20</li>
+
+</ul>
+<p><strong>Пример результата:</strong></p>
+
+<div class="table-container"><table><thead><tr><th>Запрос</th><th>Страница 1</th><th>Клики 1</th><th>Страница 2</th><th>Клики 2</th></tr></thead><tbody><tr><td>протеин для массы</td><td>/protein-for-mass/</td><td>45</td><td>/blog/best-protein/</td><td>32</td></tr><tr><td>купить протеин</td><td>/category/protein/</td><td>67</td><td>/protein-for-mass/</td><td>23</td></tr></tbody></table></div>
+
+<p><strong>Шаг 4: Приоритизация</strong></p>
+
+<div class="table-container"><table><thead><tr><th>Запрос</th><th>Объём</th><th>Проблема</th><th>Приоритет</th></tr></thead><tbody><tr><td>протеин для массы</td><td>2400</td><td>2 страницы в топ-20</td><td>🔴 High</td></tr><tr><td>купить протеин</td><td>8100</td><td>2 страницы, но разные позиции</td><td>🟡 Medium</td></tr></tbody></table></div>
+
+<p><strong>Шаг 5: План действий</strong></p>
+
+<p>Для каждого случая каннибализации:</p>
+<ol class="content-list numbered-list">
+<li>Определить главную страницу (по конверсиям + интенту)</li>
+<li>Переоптимизировать остальные на другие запросы</li>
+<li>Настроить внутреннюю перелинковку</li>
+<li>Мониторить результаты 1-2 месяца</li>
+
+</ol>
+<h3 class="subsection-title">Типы каннибализации и решения</h3>
+
+<p><strong>Тип 1: Дубли страниц</strong></p>
+
+<p><strong>Пример:</strong></p>
+<ul class="content-list">
+<li>`/product/iphone-15/`</li>
+<li>`/products/iphone-15/`</li>
+<li>`/shop/iphone-15/`</li>
+
+</ul>
+<p><strong>Решение:</strong> 301 redirect на одну версию</p>
+
+<hr class="section-divider">
+
+<p><strong>Тип 2: Разные типы страниц, один запрос</strong></p>
+
+<p><strong>Пример:</strong></p>
+<ul class="content-list">
+<li>`/services/seo/` (услуга)</li>
+<li>`/blog/what-is-seo/` (статья)</li>
+
+</ul>
+<p>Оба ранжируются по "seo"</p>
+
+<p><strong>Решение:</strong></p>
+<ul class="content-list">
+<li>Услуга → "seo услуги", "заказать seo"</li>
+<li>Статья → "что такое seo", "seo это"</li>
+
+</ul>
+<hr class="section-divider">
+
+<p><strong>Тип 3: Категория vs подкатегория</strong></p>
+
+<p><strong>Пример:</strong></p>
+<ul class="content-list">
+<li>`/shoes/` (все обувь)</li>
+<li>`/shoes/sneakers/` (кроссовки)</li>
+
+</ul>
+<p>Оба по "купить обувь"</p>
+
+<p><strong>Решение:</strong></p>
+<ul class="content-list">
+<li>Категория → "купить обувь"</li>
+<li>Подкатегория → "купить кроссовки"</li>
+
+</ul>
+<hr class="section-divider">
+
+<p><strong>Тип 4: Старая vs новая версия</strong></p>
+
+<p><strong>Пример:</strong></p>
+<ul class="content-list">
+<li>`/blog/seo-guide-2024/`</li>
+<li>`/blog/seo-guide-2026/`</li>
+
+</ul>
+<p><strong>Решение:</strong> 301 redirect со старой на новую</p>
+
+<h3 class="subsection-title">Инструменты для поиска каннибализации</h3>
+
+<div class="table-container"><table><thead><tr><th>Инструмент</th><th>Метод</th><th>Точность</th></tr></thead><tbody><tr><td><strong>GSC</strong></td><td>Ручной анализ через Pivot</td><td>✅ Высокая</td></tr><tr><td><strong>Semrush Position Tracking</strong></td><td>Автоматическое обнаружение</td><td>✅ Высокая</td></tr><tr><td><strong>Ahrefs Rank Tracker</strong></td><td>Keyword cannibalization report</td><td>✅ Высокая</td></tr><tr><td><strong>Screaming Frog</strong></td><td>Анализ Title/H1 дублей</td><td>🟡 Средняя</td></tr><tr><td><strong>Python скрипт</strong></td><td>Кастомный анализ GSC API</td><td>✅ Высокая</td></tr></tbody></table></div>
+
+<hr class="section-divider">
+
+<h2 id="section-6" class="section-title"><span class="section-number">6.</span> Content Gap Analysis (Анализ семантических пробелов)</h2>
+
+<p><strong>Content Gap</strong> — запросы, по которым ранжируются конкуренты, но не ваш сайт.</p>
+
+<h3 class="subsection-title">Процесс Content Gap</h3>
+
+<ol class="content-list numbered-list">
+<li><strong>Определите конкурентов:</strong> Кто в топ-5 по вашим основным запросам?</li>
+
+<li><strong>Выгрузите семантику конкурентов:</strong> Ahrefs → Site Explorer → Organic Keywords.</li>
+
+<li><strong>Сравните:</strong> Ahrefs → Content Gap / Semrush → Keyword Gap.</li>
+
+<li><strong>Фильтрация результатов:</strong></li>
+</ol>
+<ul class="content-list">
+<li>Уберите branded-запросы конкурентов.</li>
+<li>Уберите запросы с нулевым объёмом.</li>
+<li>Приоритизируйте по коммерческому интенту.</li>
+
+</ul>
+<ol class="content-list numbered-list">
+<li><strong>Создайте план:</strong> Для каждого выявленного разрыва — новая страница или расширение существующей.</li>
+
+</ol>
+<h3 class="subsection-title">Матрица приоритизации</h3>
+
+<div class="table-container"><table><thead><tr><th>Запрос</th><th>Объём</th><th>KD</th><th>Интент</th><th>Приоритет</th></tr></thead><tbody><tr><td>запрос A</td><td>5000</td><td>30</td><td>Commercial</td><td>🔴 Высокий</td></tr><tr><td>запрос B</td><td>2000</td><td>20</td><td>Informational</td><td>🟡 Средний</td></tr><tr><td>запрос C</td><td>500</td><td>60</td><td>Transactional</td><td>🟢 Низкий</td></tr></tbody></table></div>
+
+<h3 class="subsection-title">Практический кейс: Content Gap для SaaS-компании</h3>
+
+<p><strong>Компания:</strong> Email-маркетинг платформа</p>
+
+<p><strong>Цель:</strong> Найти упущенные возможности для роста органического трафика</p>
+
+<p><strong>Шаг 1: Определение конкурентов</strong></p>
+
+<p><strong>Основной запрос:</strong> "email marketing software"</p>
+
+<p><strong>Топ-5 конкурентов:</strong></p>
+<ol class="content-list numbered-list">
+<li>mailchimp.com</li>
+<li>hubspot.com</li>
+<li>sendinblue.com</li>
+<li>constantcontact.com</li>
+<li>activecampaign.com</li>
+
+</ol>
+<p><strong>Шаг 2: Анализ через Ahrefs Content Gap</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">Ahrefs → Content Gap
+Ваш домен: yourplatform.com
+Конкуренты: mailchimp.com, hubspot.com, sendinblue.com
+Фильтры:
+- Минимум 2 конкурента ранжируются
+- Объём &gt; 100/мес
+- KD &lt; 50
+- Ваш сайт не в топ-50</code></pre></div>
+
+<p><strong>Результат:</strong> 847 запросов</p>
+
+<p><strong>Шаг 3: Фильтрация и категоризация</strong></p>
+
+<p><strong>Удалили:</strong></p>
+<ul class="content-list">
+<li>Branded запросы (mailchimp pricing, hubspot login) — 234</li>
+<li>Нерелевантные (CRM, sales tools) — 156</li>
+<li>Нулевой объём — 89</li>
+
+</ul>
+<p><strong>Осталось:</strong> 368 запросов</p>
+
+<p><strong>Категоризация по темам:</strong></p>
+
+<div class="table-container"><table><thead><tr><th>Категория</th><th>Запросов</th><th>Суммарный объём</th><th>Примеры</th></tr></thead><tbody><tr><td>Email templates</td><td>87</td><td>45,600/мес</td><td>email newsletter templates, welcome email template</td></tr><tr><td>Email automation</td><td>64</td><td>38,200/мес</td><td>email automation workflow, drip campaign</td></tr><tr><td>Email deliverability</td><td>43</td><td>22,400/мес</td><td>email deliverability best practices, avoid spam folder</td></tr><tr><td>Email metrics</td><td>38</td><td>18,900/мес</td><td>email open rate benchmark, click rate</td></tr><tr><td>Email design</td><td>52</td><td>31,200/мес</td><td>email design best practices, responsive email</td></tr><tr><td>Остальные</td><td>84</td><td>28,700/мес</td><td>-</td></tr></tbody></table></div>
+
+<p><strong>Шаг 4: Приоритизация</strong></p>
+
+<p><strong>Формула приоритета:</strong></p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">Priority Score = (Volume × Intent Score) / (KD + 10)
+
+Intent Score:
+- Transactional: 3
+- Commercial: 2
+- Informational: 1</code></pre></div>
+
+<p><strong>Топ-10 приоритетных запросов:</strong></p>
+
+<div class="table-container"><table><thead><tr><th>Запрос</th><th>Объём</th><th>KD</th><th>Интент</th><th>Priority Score</th><th>Конкуренты в топ-5</th></tr></thead><tbody><tr><td>email newsletter templates</td><td>8,100</td><td>28</td><td>Commercial</td><td>426</td><td>4/5</td></tr><tr><td>email automation workflow</td><td>3,600</td><td>32</td><td>Commercial</td><td>171</td><td>3/5</td></tr><tr><td>email deliverability tips</td><td>2,900</td><td>25</td><td>Informational</td><td>83</td><td>5/5</td></tr><tr><td>welcome email examples</td><td>2,400</td><td>22</td><td>Informational</td><td>75</td><td>4/5</td></tr><tr><td>email open rate benchmark</td><td>1,900</td><td>18</td><td>Informational</td><td>68</td><td>3/5</td></tr><tr><td>drip campaign examples</td><td>1,600</td><td>30</td><td>Commercial</td><td>80</td><td>4/5</td></tr><tr><td>responsive email design</td><td>1,300</td><td>35</td><td>Informational</td><td>29</td><td>3/5</td></tr><tr><td>avoid spam folder</td><td>1,100</td><td>20</td><td>Informational</td><td>37</td><td>5/5</td></tr><tr><td>email subject line tips</td><td>4,200</td><td>38</td><td>Informational</td><td>88</td><td>4/5</td></tr><tr><td>email marketing roi</td><td>890</td><td>42</td><td>Commercial</td><td>34</td><td>2/5</td></tr></tbody></table></div>
+
+<p><strong>Шаг 5: Анализ SERP для топ-запросов</strong></p>
+
+<p><strong>Запрос: "email newsletter templates"</strong></p>
+
+<p><strong>Топ-5 анализ:</strong></p>
+
+<div class="table-container"><table><thead><tr><th>Позиция</th><th>URL</th><th>Тип</th><th>Формат</th><th>Слов</th><th>Backlinks</th></tr></thead><tbody><tr><td>#1</td><td>mailchimp.com/resources/templates/</td><td>Resource</td><td>Галерея + описания</td><td>1,200</td><td>340</td></tr><tr><td>#2</td><td>hubspot.com/email-templates</td><td>Landing</td><td>Галерея + CTA</td><td>800</td><td>180</td></tr><tr><td>#3</td><td>canva.com/email-templates</td><td>Tool</td><td>Интерактивная галерея</td><td>600</td><td>520</td></tr><tr><td>#4</td><td>sendinblue.com/blog/newsletter-templates</td><td>Blog</td><td>Статья + примеры</td><td>2,400</td><td>45</td></tr><tr><td>#5</td><td>constantcontact.com/templates</td><td>Resource</td><td>Галерея</td><td>500</td><td>89</td></tr></tbody></table></div>
+
+<p><strong>Выводы:</strong></p>
+<ul class="content-list">
+<li>Формат: Галерея шаблонов + описания</li>
+<li>Длина: 800-2,400 слов</li>
+<li>Обязательно: Визуальные примеры</li>
+<li>Дополнительно: Возможность скачать/использовать</li>
+
+</ul>
+<p><strong>Шаг 6: Контент-план</strong></p>
+
+<p><strong>Приоритет 1 (запуск в месяц 1):</strong></p>
+
+<ol class="content-list numbered-list">
+<li><strong>Email Newsletter Templates</strong> (8,100/мес)</li>
+</ol>
+<ul class="content-list">
+<li>URL: `/email-templates/newsletter/`</li>
+<li>Формат: Галерея 50+ шаблонов</li>
+<li>Контент: 1,500 слов + визуалы</li>
+<li>Срок: 2 недели</li>
+
+</ul>
+<ol class="content-list numbered-list">
+<li><strong>Email Automation Workflow</strong> (3,600/мес)</li>
+</ol>
+<ul class="content-list">
+<li>URL: `/blog/email-automation-workflows/`</li>
+<li>Формат: Гайд + примеры</li>
+<li>Контент: 2,500 слов + диаграммы</li>
+<li>Срок: 2 недели</li>
+
+</ul>
+<ol class="content-list numbered-list">
+<li><strong>Email Deliverability Tips</strong> (2,900/мес)</li>
+</ol>
+<ul class="content-list">
+<li>URL: `/blog/email-deliverability-guide/`</li>
+<li>Формат: Чек-лист + best practices</li>
+<li>Контент: 2,000 слов</li>
+<li>Срок: 1 неделя</li>
+
+</ul>
+<p><strong>Приоритет 2 (месяц 2-3):</strong></p>
+<ul class="content-list">
+<li>Welcome Email Examples</li>
+<li>Email Open Rate Benchmark</li>
+<li>Drip Campaign Examples</li>
+<li>Email Subject Line Tips</li>
+
+</ul>
+<p><strong>Шаг 7: Результаты через 6 месяцев</strong></p>
+
+<div class="table-container"><table><thead><tr><th>Метрика</th><th>До</th><th>После</th><th>Изменение</th></tr></thead><tbody><tr><td>Органический трафик</td><td>12,400/мес</td><td>34,800/мес</td><td>+181%</td></tr><tr><td>Ключевых слов в топ-10</td><td>340</td><td>1,240</td><td>+265%</td></tr><tr><td>Новых страниц создано</td><td>-</td><td>23</td><td>-</td></tr><tr><td>Backlinks на новый контент</td><td>-</td><td>89</td><td>-</td></tr><tr><td>Лиды с органики</td><td>145/мес</td><td>520/мес</td><td>+259%</td></tr></tbody></table></div>
+
+<p><strong>ROI:</strong></p>
+<ul class="content-list">
+<li>Инвестиции: $18,000 (контент + продвижение)</li>
+<li>Дополнительная выручка: $87,000 за 6 месяцев</li>
+<li>ROI: 383%</li>
+
+</ul>
+<h3 class="subsection-title">Пошаговая инструкция: Content Gap в Ahrefs</h3>
+
+<p><strong>Шаг 1: Открыть Content Gap</strong></p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">Ahrefs → Content Gap</code></pre></div>
+
+<p><strong>Шаг 2: Ввести домены</strong></p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">Your target: yoursite.com
+Competitors: 
+- competitor1.com
+- competitor2.com
+- competitor3.com</code></pre></div>
+
+<p><strong>Шаг 3: Настроить фильтры</strong></p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">Show keywords where:
+- At least 2 competitors rank in top 10
+- Your target doesn't rank in top 50
+
+Additional filters:
+- Volume: &gt; 100
+- KD: &lt; 50
+- Word count: 2-5 words (исключить длинные хвосты)</code></pre></div>
+
+<p><strong>Шаг 4: Экспорт и анализ</strong></p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">Export → CSV
+Открыть в Google Sheets
+Добавить колонки:
+- Категория (ручная)
+- Интент (ручная)
+- Priority Score (формула)</code></pre></div>
+
+<p><strong>Шаг 5: SERP-анализ топ-20</strong></p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">Для каждого приоритетного запроса:
+1. Открыть SERP в Ahrefs
+2. Проанализировать топ-5:
+   - Тип контента
+   - Формат
+   - Длина
+   - Уникальные элементы
+3. Записать выводы</code></pre></div>
+
+<h3 class="subsection-title">Продвинутые техники Content Gap</h3>
+
+<p><strong>Техника 1: Multi-Competitor Gap</strong></p>
+
+<p>Сравните себя с 5-10 конкурентами одновременно:</p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">Ahrefs → Content Gap
+Competitors: 5-10 доменов
+Filter: At least 3 competitors rank</code></pre></div>
+
+<p>Находит запросы, где большинство конкурентов успешны.</p>
+
+<hr class="section-divider">
+
+<p><strong>Техника 2: Reverse Content Gap</strong></p>
+
+<p>Найдите запросы, где ВЫ ранжируетесь, а конкуренты — нет:</p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">Ahrefs → Site Explorer → Organic Keywords
+Filter: Position 1-10
+Export → Проверьте конкурентов вручную</code></pre></div>
+
+<p>Это ваши сильные стороны — удвойте усилия.</p>
+
+<hr class="section-divider">
+
+<p><strong>Техника 3: Intent-Based Gap</strong></p>
+
+<p>Фильтруйте по модификаторам интента:</p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">Transactional: buy, price, cost, cheap, discount
+Commercial: best, top, review, vs, alternative
+Informational: how, what, guide, tutorial, tips</code></pre></div>
+
+<p>Приоритизируйте по бизнес-целям.</p>
+
+<hr class="section-divider">
+
+<p><strong>Техника 4: Seasonal Gap</strong></p>
+
+<p>Используйте Google Trends для поиска сезонных запросов:</p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">Google Trends → Compare terms
+Найдите запросы с сезонными пиками
+Создайте контент за 2-3 месяца до пика</code></pre></div>
+
+<h3 class="subsection-title">Инструменты для Content Gap</h3>
+
+<div class="table-container"><table><thead><tr><th>Инструмент</th><th>Функция</th><th>Лимиты</th><th>Цена</th></tr></thead><tbody><tr><td><strong>Ahrefs Content Gap</strong></td><td>Сравнение до 10 конкурентов</td><td>Нет</td><td>$99/мес</td></tr><tr><td><strong>Semrush Keyword Gap</strong></td><td>Сравнение до 5 конкурентов</td><td>Нет</td><td>$119/мес</td></tr><tr><td><strong>Ubersuggest</strong></td><td>Базовый Content Gap</td><td>3 конкурента</td><td>$29/мес</td></tr><tr><td><strong>SpyFu</strong></td><td>Competitor keyword analysis</td><td>Нет</td><td>$39/мес</td></tr></tbody></table></div>
+
+<hr class="section-divider">
+
+<h2 id="section-7" class="section-title"><span class="section-number">7.</span> Структура URL как часть семантики</h2>
+
+<p>URL должен отражать семантическую иерархию:</p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">example.com/category/subcategory/page/
+example.com/blog/topic/article-slug/
+example.com/products/brand/product-name/</code></pre></div>
+
+<p><strong>Правила:</strong></p>
+<ul class="content-list">
+<li>URL = путь в семантической иерархии.</li>
+<li>Категориальные слова в URL ранжируются по категориальным запросам.</li>
+<li>Не меняйте URL без 301 redirect.</li>
+<li>Используйте «говорящие» URL с ключевыми словами.</li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="section-8" class="section-title"><span class="section-number">8.</span> LSI и семантическая насыщенность</h2>
+
+<p><strong>LSI (Latent Semantic Indexing)</strong> — не буквальный термин, а обозначение семантически связанных слов, которые Google использует для понимания контекста.</p>
+
+<p>Включение LSI-слов:</p>
+<ul class="content-list">
+<li>Снижает риск переспама.</li>
+<li>Увеличивает тематическую полноту контента.</li>
+<li>Помогает попасть в AI Overviews.</li>
+
+</ul>
+<p><strong>Источники LSI-слов:</strong></p>
+<ul class="content-list">
+<li>Google Related Searches (внизу страницы).</li>
+<li>People Also Ask (PAA).</li>
+<li>Слова в сниппетах конкурентов.</li>
+<li>Инструменты: Clearscope, Surfer SEO, MarketMuse.</li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="glossary" class="section-title glossary-title"><span class="section-icon">📚</span> Ключевые понятия (Глоссарий)</h2>
+
+<div class="table-container"><table><thead><tr><th>Термин</th><th>Определение</th></tr></thead><tbody><tr><td><strong>Семантическое ядро</strong></td><td>Упорядоченная совокупность ключевых запросов сайта</td></tr><tr><td><strong>Кластеризация</strong></td><td>Группировка запросов по страницам</td></tr><tr><td><strong>SERP-анализ</strong></td><td>Изучение страницы результатов поиска для понимания интента</td></tr><tr><td><strong>Topical Authority</strong></td><td>Авторитетность сайта в конкретной теме</td></tr><tr><td><strong>Pillar Page</strong></td><td>Страница-хаб, охватывающая широкую тему</td></tr><tr><td><strong>Cluster Content</strong></td><td>Детальные статьи по подтемам, связанные с Pillar</td></tr><tr><td><strong>Keyword Map</strong></td><td>Документ, связывающий запросы с конкретными страницами</td></tr><tr><td><strong>Каннибализация</strong></td><td>Конкуренция нескольких страниц за один запрос</td></tr><tr><td><strong>Content Gap</strong></td><td>Запросы конкурентов, по которым вы не ранжируетесь</td></tr><tr><td><strong>LSI</strong></td><td>Семантически связанные слова, обогащающие контент</td></tr><tr><td><strong>KD</strong></td><td>Keyword Difficulty — сложность ранжирования по запросу</td></tr><tr><td><strong>Priority Score</strong></td><td>Формула приоритизации запросов по объёму, интенту и сложности</td></tr><tr><td><strong>Intent Score</strong></td><td>Оценка коммерческой ценности интента (1-3)</td></tr><tr><td><strong>Soft Clustering</strong></td><td>Гибкая кластеризация, позволяющая запросу быть в нескольких кластерах</td></tr><tr><td><strong>Hard Clustering</strong></td><td>Строгая кластеризация, один запрос = один кластер</td></tr><tr><td><strong>Orphan Content</strong></td><td>Контент без внутренних ссылок</td></tr><tr><td><strong>Hub-and-Spoke</strong></td><td>Модель контента: центральная страница + связанные статьи</td></tr></tbody></table></div>
+
+<hr class="section-divider">
+
+<h2 id="checklist" class="section-title checklist-title"><span class="section-icon">✓</span> Чек-лист знаний модуля</h2>
+
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-02-20361" class="checklist-checkbox" > <span class="checklist-text">Знаю источники для сбора семантического ядра.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-02-26450" class="checklist-checkbox" > <span class="checklist-text">Понимаю принципы кластеризации по интенту и SERP.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-02-36165" class="checklist-checkbox" > <span class="checklist-text">Умею провести кластеризацию 2,000+ запросов через Ahrefs.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-02-92855" class="checklist-checkbox" > <span class="checklist-text">Знаю, как использовать AI для предварительной кластеризации.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-02-27088" class="checklist-checkbox" > <span class="checklist-text">Понимаю, когда разделять кластер на несколько страниц.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-02-35146" class="checklist-checkbox" > <span class="checklist-text">Знаю, что такое Topical Authority и как её строить.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-02-57405" class="checklist-checkbox" > <span class="checklist-text">Умею спланировать Pillar/Cluster структуру.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-02-92530" class="checklist-checkbox" > <span class="checklist-text">Знаю формулу успешного Pillar Page (3,000-5,000 слов).</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-02-31510" class="checklist-checkbox" > <span class="checklist-text">Понимаю, как организовать внутреннюю перелинковку в Pillar/Cluster.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-02-42654" class="checklist-checkbox" > <span class="checklist-text">Умею составить Keyword Map с приоритизацией.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-02-17717" class="checklist-checkbox" > <span class="checklist-text">Умею обнаружить каннибализацию через GSC Pivot Table.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-02-2232" class="checklist-checkbox" > <span class="checklist-text">Знаю 4 типа каннибализации и решения для каждого.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-02-42456" class="checklist-checkbox" > <span class="checklist-text">Умею устранить каннибализацию с измеримыми результатами.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-02-15316" class="checklist-checkbox" > <span class="checklist-text">Знаю процесс Content Gap Analysis в Ahrefs.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-02-68332" class="checklist-checkbox" > <span class="checklist-text">Умею рассчитать Priority Score для запросов.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-02-12978" class="checklist-checkbox" > <span class="checklist-text">Понимаю, как анализировать SERP конкурентов.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-02-78156" class="checklist-checkbox" > <span class="checklist-text">Знаю 4 продвинутые техники Content Gap.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-02-59473" class="checklist-checkbox" > <span class="checklist-text">Умею создать контент-план на основе Content Gap.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-02-2129" class="checklist-checkbox" > <span class="checklist-text">Понимаю роль LSI-слов в тематической насыщенности.</span></label></li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="questions" class="section-title questions-title"><span class="section-icon">❓</span> Контрольные вопросы</h2>
+
+<ol class="content-list numbered-list">
+<li>Какие 4 уровня семантики существуют?</li>
+<li>Назовите 6 источников для сбора семантического ядра.</li>
+<li>В чём разница между кластеризацией по интенту и по SERP?</li>
+<li>Как провести кластеризацию 2,000 запросов? (пошагово)</li>
+<li>Когда нужно разделить один кластер на несколько страниц?</li>
+<li>Что такое Topical Authority и почему она важна в 2026?</li>
+<li>Какая структура у успешного Pillar Page?</li>
+<li>Сколько Cluster статей должно быть у одного Pillar?</li>
+<li>Как организовать внутреннюю перелинковку в Pillar/Cluster?</li>
+<li>Что должно быть в Keyword Map?</li>
+<li>Как найти каннибализацию через GSC?</li>
+<li>Назовите 4 типа каннибализации и решения.</li>
+<li>Как устранить каннибализацию между категорией и статьей?</li>
+<li>Что такое Content Gap и зачем его анализировать?</li>
+<li>Как рассчитать Priority Score для запроса?</li>
+<li>Какие фильтры использовать в Ahrefs Content Gap?</li>
+<li>Что анализировать в SERP конкурентов?</li>
+<li>Назовите 4 продвинутые техники Content Gap.</li>
+<li>Что такое Reverse Content Gap?</li>
+<li>Как измерить ROI от Content Gap стратегии?</li>
+
+</ol>
+<hr class="section-divider">
+
+<p><em>Следующий модуль: <a href="M-03_Контент_стратегия.html" class="content-link">M-03 — Контент-стратегия</a></em></p>
+
+
+<hr class="section-divider">
+
+<h2 id="section-9" class="section-title"><span class="section-number">9.</span> Тестирование</h2>
+
+<p>&lt;div class="quiz-container"&gt;</p>
+<p>&lt;div class="quiz-question" id="q1"&gt;</p>
+<p>&lt;h3&gt;Вопрос 1: Какое из этих утверждений наиболее точно описывает семантика и структура?&lt;/h3&gt;</p>
+<p>&lt;ul class="quiz-options"&gt;</p>
+<p>&lt;li&gt;&lt;input type="radio" name="q1" value="a"&gt; Вариант A&lt;/li&gt;</p>
+<p>&lt;li&gt;&lt;input type="radio" name="q1" value="b" class="correct-answer"&gt; Вариант B (Правильный)&lt;/li&gt;</p>
+<p>&lt;li&gt;&lt;input type="radio" name="q1" value="c"&gt; Вариант C&lt;/li&gt;</p>
+<p>&lt;/ul&gt;</p>
+<p>&lt;div class="quiz-feedback"&gt;&lt;/div&gt;</p>
+<p>&lt;/div&gt;</p>
+
+<p>&lt;div class="quiz-question" id="q2"&gt;</p>
+<p>&lt;h3&gt;Вопрос 2: В чем главное отличие подхода 2026 года в рамках семантика и структура?&lt;/h3&gt;</p>
+<p>&lt;ul class="quiz-options"&gt;</p>
+<p>&lt;li&gt;&lt;input type="radio" name="q2" value="a" class="correct-answer"&gt; Вариант A (Правильный)&lt;/li&gt;</p>
+<p>&lt;li&gt;&lt;input type="radio" name="q2" value="b"&gt; Вариант B&lt;/li&gt;</p>
+<p>&lt;li&gt;&lt;input type="radio" name="q2" value="c"&gt; Вариант C&lt;/li&gt;</p>
+<p>&lt;/ul&gt;</p>
+<p>&lt;div class="quiz-feedback"&gt;&lt;/div&gt;</p>
+<p>&lt;/div&gt;</p>
+
+<p>&lt;div class="quiz-question" id="q3"&gt;</p>
+<p>&lt;h3&gt;Вопрос 3: Какой инструмент является основным для семантика и структура?&lt;/h3&gt;</p>
+<p>&lt;ul class="quiz-options"&gt;</p>
+<p>&lt;li&gt;&lt;input type="radio" name="q3" value="a"&gt; Вариант A&lt;/li&gt;</p>
+<p>&lt;li&gt;&lt;input type="radio" name="q3" value="b"&gt; Вариант B&lt;/li&gt;</p>
+<p>&lt;li&gt;&lt;input type="radio" name="q3" value="c" class="correct-answer"&gt; Вариант C (Правильный)&lt;/li&gt;</p>
+<p>&lt;/ul&gt;</p>
+<p>&lt;div class="quiz-feedback"&gt;&lt;/div&gt;</p>
+<p>&lt;/div&gt;</p>
+
+<p>&lt;button class="btn-primary" onclick="checkAnswers()"&gt;Проверить ответы&lt;/button&gt;</p>
+<p>&lt;div id="quiz-result" class="quiz-result-message"&gt;&lt;/div&gt;</p>
+<p>&lt;/div&gt;</p>
+
+<hr class="section-divider">
+
+<h2 id="section-10" class="section-title"><span class="section-number">10.</span> 🎯 Практикум: Группировка запросов</h2>
+
+<p><strong>Задача:</strong> Даны 4 запроса. Сгруппируйте их на 2 страницы (Кластера).</p>
+<ol class="content-list numbered-list">
+<li>"купить айфон 15"</li>
+<li>"обзор айфон 15"</li>
+<li>"айфон 15 цена"</li>
+<li>"стоит ли покупать айфон 15"</li>
+
+</ol>
+<p><strong>Ответ для самопроверки:</strong></p>
+<ul class="content-list">
+<li>Кластер 1 (Коммерческий - Карточка товара): 1 и 3.</li>
+<li>Кластер 2 (Информационный - Блог): 2 и 4.</li>
+
+</ul>
+                    </article>
+                    <footer class="content-footer">
+                        
+        <div class="next-module-card">
+            <span class="next-label">СЛЕДУЮЩИЙ МОДУЛЬ</span>
+            <h3 class="next-title">M-03: Контент-стратегия</h3>
+            <a href="M-03_Контент_стратегия.html" class="btn-primary btn-next-module">Начать модуль &rarr;</a>
+        </div>
+        
+                    </footer>
+                </main>
+                <aside class="toc-pane">
+                    <div class="toc-container">
+                        <h4 class="toc-header">Содержание модуля</h4>
+                        <ul class="toc-list" id="toc-list"></ul>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </div>
+    <script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Модуль J-01: Как работает поиск — Junior SEO</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+    <div class="app-layout">
+        <aside class="app-sidebar">
+            <div class="sidebar-logo"><h3>SEO Курс</h3><span class="logo-sub">Junior • Middle • Senior</span></div><nav class="sidebar-nav"><a href="../index.html" class="sidebar-link "><span class="link-icon">📊</span> <span class="link-text">Дашборд курса</span></a><div class="nav-divider">JUNIOR МОДУЛИ</div>
+                <a href="../Junior/Pre-Junior_Основы_Интернета.html" class="sidebar-link " data-module-id="Pre-Junior">
+                    <span class="link-icon-num">Pre-Junior</span>
+                    <div class="link-details">
+                        <span class="link-title">Основы интернета</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 2-3 ч</span>
+                            <span class="link-progress-badge" id="badge-Pre-Junior">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Junior/J-01_Как_работает_поиск.html" class="sidebar-link active" data-module-id="J-01">
+                    <span class="link-icon-num">J-01</span>
+                    <div class="link-details">
+                        <span class="link-title">Как работает поиск</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-J-01">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Junior/J-02_Базовая_терминология.html" class="sidebar-link " data-module-id="J-02">
+                    <span class="link-icon-num">J-02</span>
+                    <div class="link-details">
+                        <span class="link-title">Базовая терминология</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 4-5 ч</span>
+                            <span class="link-progress-badge" id="badge-J-02">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Junior/J-03_Search_Intent.html" class="sidebar-link " data-module-id="J-03">
+                    <span class="link-icon-num">J-03</span>
+                    <div class="link-details">
+                        <span class="link-title">Search Intent</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 4-5 ч</span>
+                            <span class="link-progress-badge" id="badge-J-03">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Junior/J-04_EEAT.html" class="sidebar-link " data-module-id="J-04">
+                    <span class="link-icon-num">J-04</span>
+                    <div class="link-details">
+                        <span class="link-title">E-E-A-T базово</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 4-5 ч</span>
+                            <span class="link-progress-badge" id="badge-J-04">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Junior/J-05_On_Page_SEO.html" class="sidebar-link " data-module-id="J-05">
+                    <span class="link-icon-num">J-05</span>
+                    <div class="link-details">
+                        <span class="link-title">On-Page SEO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-6 ч</span>
+                            <span class="link-progress-badge" id="badge-J-05">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Junior/J-06_HTML_CSS_для_SEO.html" class="sidebar-link " data-module-id="J-06">
+                    <span class="link-icon-num">J-06</span>
+                    <div class="link-details">
+                        <span class="link-title">HTML/CSS для SEO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-J-06">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Junior/J-07_Аналитика_SEO.html" class="sidebar-link " data-module-id="J-07">
+                    <span class="link-icon-num">J-07</span>
+                    <div class="link-details">
+                        <span class="link-title">Аналитика SEO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-6 ч</span>
+                            <span class="link-progress-badge" id="badge-J-07">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Junior/J-08_Link_Building.html" class="sidebar-link " data-module-id="J-08">
+                    <span class="link-icon-num">J-08</span>
+                    <div class="link-details">
+                        <span class="link-title">Базовый Link Building</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-6 ч</span>
+                            <span class="link-progress-badge" id="badge-J-08">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Junior/J-09_Мобильное_SEO_и_UX.html" class="sidebar-link " data-module-id="J-09">
+                    <span class="link-icon-num">J-09</span>
+                    <div class="link-details">
+                        <span class="link-title">Мобильное SEO и UX</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-J-09">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Junior/J-10_Browser_DevTools.html" class="sidebar-link " data-module-id="J-10">
+                    <span class="link-icon-num">J-10</span>
+                    <div class="link-details">
+                        <span class="link-title">Browser DevTools для SEO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-6 ч</span>
+                            <span class="link-progress-badge" id="badge-J-10">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Junior/J-11_Local_SEO.html" class="sidebar-link " data-module-id="J-11">
+                    <span class="link-icon-num">J-11</span>
+                    <div class="link-details">
+                        <span class="link-title">Local SEO базово</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-6 ч</span>
+                            <span class="link-progress-badge" id="badge-J-11">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Junior/J-12_Карьера_и_портфолио.html" class="sidebar-link " data-module-id="J-12">
+                    <span class="link-icon-num">J-12</span>
+                    <div class="link-details">
+                        <span class="link-title">Карьера и портфолио Junior</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-6 ч</span>
+                            <span class="link-progress-badge" id="badge-J-12">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Junior/J-Capstone_Junior_SEO.html" class="sidebar-link " data-module-id="J-Capstone">
+                    <span class="link-icon-num">J-Capstone</span>
+                    <div class="link-details">
+                        <span class="link-title">Capstone: Junior SEO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 40-50 ч</span>
+                            <span class="link-progress-badge" id="badge-J-Capstone">0%</span>
+                        </div>
+                    </div>
+                </a>
+                <div class="nav-divider">MIDDLE МОДУЛИ</div>
+            <a href="../Middle/M-01_Технический_аудит.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Middle</span>
+            </a>
+            <div class="nav-divider">SENIOR МОДУЛИ</div>
+            <a href="../Senior/S-01_Переход_от_специалиста_к_лидеру.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Senior</span>
+            </a>
+            <div class="nav-divider">PRACTICE МОДУЛИ</div>
+            <a href="../Practice/Junior_Practice.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Practice</span>
+            </a>
+            <div class="nav-divider">TOOLS МОДУЛИ</div>
+            <a href="../Tools/Python_Scripts.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Tools</span>
+            </a>
+            </nav>
+    <div class="sidebar-footer">
+        <button id="theme-toggle-btn" class="theme-toggle-btn" onclick="toggleTheme()">
+            <span class="theme-icon-dark">🌙 Тёмная тема</span>
+            <span class="theme-icon-light">☀️ Светлая тема Apple</span>
+        </button>
+    </div>
+    
+        </aside>
+        <div class="main-wrapper">
+                        <header class="app-header">
+                <button class="mobile-nav-toggle" id="mobile-toggle" onclick="toggleMobileSidebar()">
+                    <span></span><span></span><span></span>
+                </button>
+                <div class="header-breadcrumbs">
+                    <a href="../index.html" class="crumb-link">Главная</a> <span class="crumb-separator">/</span>
+                    <span class="crumb">Junior</span> <span class="crumb-separator">/</span>
+                    <span class="crumb active">Как работает поиск</span>
+                </div>
+                
+                <div class="header-search-container">
+                    <input type="text" id="global-search" placeholder="Поиск по курсу..." autocomplete="off">
+                    <div id="search-results" class="search-results-dropdown hidden"></div>
+                </div>
+
+                <button class="theme-toggle" id="theme-toggle" onclick="toggleTheme()" aria-label="Сменить тему">
+                    <span class="theme-icon light-icon">🌙</span>
+                    <span class="theme-icon dark-icon">☀️</span>
+                </button>
+            </header>
+            <div class="content-layout">
+                <main class="reading-pane">
+                    <article class="module-content">
+                        <h1 class="main-title">Модуль J-01: Как работает поиск</h1>
+
+<p><strong>Уровень:</strong> SEO Junior</p>
+<p><strong>Блок:</strong> Часть 1, Месяц 1</p>
+<p><strong>Время изучения:</strong> ~6–8 часов</p>
+
+<hr class="section-divider">
+
+<h2 id="goal" class="section-title goal-title"><span class="section-icon">🎯</span> Цель модуля</h2>
+
+<p>Понять, как страница проходит путь от публикации на сайте до появления в Google:</p>
+<p><strong>краулинг → индексация → ранжирование.</strong></p>
+
+<p>После изучения вы сможете диагностировать, почему страница не сканируется, не индексируется или не получает трафик.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-1" class="section-title"><span class="section-number">1.</span> Краулинг (Сканирование)</h2>
+
+<h3 class="subsection-title">Что это такое</h3>
+
+<p>Краулинг — это процесс обнаружения и сканирования страниц поисковым роботом. Googlebot обходит интернет по двум маршрутам:</p>
+
+<ol class="content-list numbered-list">
+<li><strong>По ссылкам</strong> — переходя с уже известных страниц на новые.</li>
+<li><strong>Через sitemap.xml</strong> — читая XML-файл со списком URL.</li>
+
+
+</ol>
+<p>В процессе сканирования бот загружает HTML, изображения, видео и другие ресурсы страницы.</p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">MERMAID</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-mermaid">graph TD
+    A[Публикация новой страницы] --&gt; B{Как Google узнает?}
+    B --&gt;|Sitemap.xml| C[Очередь сканирования]
+    B --&gt;|Внешние/Внутренние ссылки| C
+    C --&gt; D[Краулинг: Загрузка HTML]
+    D --&gt; E{Нужен рендеринг JS?}
+    E --&gt;|Да| F[Очередь рендеринга]
+    F --&gt; G[Индексация: Анализ контента]
+    E --&gt;|Нет| G
+    G --&gt; H{Оценка качества}
+    H --&gt;|Высокое| I[Попадание в Индекс]
+    H --&gt;|Низкое| J[Исключено из индекса]</code></pre></div>
+
+
+<h3 class="subsection-title">Crawl Budget (Краулинговый бюджет)</h3>
+
+<p>Crawl budget — это количество страниц, которые Googlebot готов просканировать на вашем сайте за определённый период.</p>
+
+<p>Бюджет определяется двумя факторами:</p>
+
+<p><strong>1. Crawl Capacity Limit (Лимит мощности сканирования):</strong></p>
+<ul class="content-list">
+<li>Зависит от скорости ответа вашего сервера.</li>
+<li>Если сервер быстрый и стабильный → бот сканирует больше.</li>
+<li>Если сервер медленный (5xx ошибки) → бот снижает скорость, чтобы не перегрузить его.</li>
+
+</ul>
+<p><strong>2. Crawl Demand (Спрос на сканирование):</strong></p>
+<ul class="content-list">
+<li>Зависит от качества контента, популярности (ссылки, трафик) и частоты обновления.</li>
+<li>Популярные и часто обновляемые страницы сканируются чаще.</li>
+
+</ul>
+<div class="callout callout-warning"><div class="callout-header"><span class="callout-icon">⚠️</span> <span class="callout-title">Важно</span></div><div class="callout-body"><strong>Важно:</strong> Для большинства сайтов до 10 000 страниц crawl budget не является проблемой. Управление бюджетом критично для крупных e-commerce сайтов (от 10 000+ URL).</div></div>
+
+<h3 class="subsection-title">robots.txt</h3>
+
+<p>Файл `robots.txt` — это текстовый файл в корне сайта, который сообщает поисковым роботам, какие страницы можно, а какие нельзя сканировать.</p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">User-agent: *
+Disallow: /admin/
+Disallow: /private/
+Allow: /
+
+Sitemap: https://example.com/sitemap.xml</code></pre></div>
+
+<p><strong>Ключевые правила:</strong></p>
+<ul class="content-list">
+<li>`User-agent: *` — правило для всех роботов.</li>
+<li>`Disallow: /admin/` — запрет сканирования раздела /admin/.</li>
+<li>`Allow: /` — разрешить всё остальное.</li>
+<li>`Sitemap:` — ссылка на sitemap.xml.</li>
+
+</ul>
+<div class="callout callout-warning"><div class="callout-header"><span class="callout-icon">⚠️</span> <span class="callout-title">Важно</span></div><div class="callout-body"><strong>robots.txt управляет сканированием, но НЕ индексацией.</strong> Если страница заблокирована в robots.txt, но Google уже знает о ней через ссылки — она может остаться в индексе (без контента).</div></div>
+
+<h3 class="subsection-title">sitemap.xml и IndexNow</h3>
+
+<p>XML-карта сайта — список URL, которые вы хотите, чтобы Google просканировал и проиндексировал.</p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">XML</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-xml">&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"&gt;
+  &lt;url&gt;
+    &lt;loc&gt;https://example.com/page-1/&lt;/loc&gt;
+    &lt;lastmod&gt;2025-01-15&lt;/lastmod&gt;
+  &lt;/url&gt;
+&lt;/urlset&gt;</code></pre></div>
+
+<p><strong>Правила качественного sitemap:</strong></p>
+<ul class="content-list">
+<li>Включайте только живые (200 OK) и индексируемые страницы.</li>
+<li>Не включайте страницы с redirect, noindex, 404.</li>
+<li>Один sitemap — не более 50 000 URL и 50 МБ.</li>
+<li>Для больших сайтов используйте sitemap index.</li>
+
+</ul>
+<p><strong>IndexNow (Стандарт 2026):</strong></p>
+<p>Современный протокол, позволяющий мгновенно уведомлять поисковые системы (почти все, кроме старых версий Google) об изменениях на сайте. Вместо того чтобы ждать краулера, сайт сам "пингует" поисковик. В 2026 году это база "Agentic SEO", где боты CMS автоматически отправляют пинги через API сразу при публикации.</p>
+
+<h3 class="subsection-title">HTTP-статусы</h3>
+
+<div class="table-container"><table><thead><tr><th>Код</th><th>Значение</th><th>Поведение Googlebot</th></tr></thead><tbody><tr><td>200</td><td>OK</td><td>Страница сканируется и может быть проиндексирована</td></tr><tr><td>301</td><td>Постоянный редирект</td><td>Бот переходит на новый URL, передаётся ссылочный вес</td></tr><tr><td>302</td><td>Временный редирект</td><td>Бот переходит, но ссылочный вес остаётся на исходном URL</td></tr><tr><td>404</td><td>Не найдено</td><td>Страница удалена, бот перестанет её сканировать</td></tr><tr><td>410</td><td>Удалено навсегда</td><td>Более явный сигнал об удалении, чем 404</td></tr><tr><td>500</td><td>Ошибка сервера</td><td>Бот повторяет попытку позже, снижает скорость сканирования</td></tr></tbody></table></div>
+
+<h3 class="subsection-title">Глубина клика (Click Depth)</h3>
+
+<p>Глубина клика — это количество кликов от главной страницы до целевой страницы.</p>
+
+<ul class="content-list">
+<li><strong>1 клик:</strong> Главная → Страница (идеально)</li>
+<li><strong>2 клика:</strong> Главная → Категория → Страница (хорошо)</li>
+<li><strong>3 клика:</strong> Главная → Категория → Подкатегория → Страница (приемлемо)</li>
+<li><strong>4+ клика:</strong> Страница становится труднодоступной для бота</li>
+
+</ul>
+<div class="callout callout-note"><div class="callout-header"><span class="callout-icon">💡</span> <span class="callout-title">Заметка</span></div><div class="callout-body">Стремитесь к тому, чтобы все важные страницы были доступны не более чем за <strong>3 клика от главной страницы</strong>.</div></div>
+
+<hr class="section-divider">
+
+<h2 id="section-2" class="section-title"><span class="section-number">2.</span> Индексация</h2>
+
+<h3 class="subsection-title">Что это такое</h3>
+
+<p>Индексация — это процесс обработки и добавления страницы в базу данных Google. После сканирования Google анализирует:</p>
+<ul class="content-list">
+<li>Контент страницы.</li>
+<li>Метаданные (title, description, canonical).</li>
+<li>Структуру (заголовки H1-H6).</li>
+<li>Дубли и схожие страницы.</li>
+<li>Качество контента.</li>
+
+</ul>
+<h3 class="subsection-title">От Индексации к Извлечению Фактов (Fact Extraction 2026)</h3>
+<p>В 2026 году парадигма сместилась. LLM-модели поисковиков не просто сохраняют копию текста страницы, они осуществляют <strong>извлечение фактов (Fact Extraction)</strong>. ИИ "читает" текст, извлекает утверждения, сущности и связи между ними, сохраняя их в векторную базу данных.</p>
+
+<p><strong>Agentic SEO и Clean Data:</strong></p>
+<p>Поскольку контент теперь потребляют ИИ-агенты (боты-парсеры LLM), важнейшим критерием ранжирования стала "чистота данных" (Clean Data). Агентам сложно парсить запутанную верстку с кучей скриптов. Чем чище HTML, чем строже семантика (заголовки, маркированные списки, таблицы), тем выше шанс, что ИИ правильно извлечет ваши факты и покажет их в ответах.</p>
+
+<h3 class="subsection-title">Индекс Caffeine</h3>
+
+<p>Google использует индекс Caffeine — это высокопроизводительная система хранения данных, которая позволяет обновлять индекс практически в реальном времени для свежего контента.</p>
+
+<h3 class="subsection-title">Google's Indexing Tiers (Уровни индексации)</h3>
+
+<p><strong>Новое в 2025-2026:</strong> Google не индексирует все страницы одинаково. Существует многоуровневая система индексации.</p>
+
+<div class="table-container"><table><thead><tr><th>Уровень</th><th>Описание</th><th>Характеристики</th></tr></thead><tbody><tr><td><strong>Tier 1 (Основной индекс)</strong></td><td>Страницы высокого качества с регулярным трафиком</td><td>Быстрая индексация, частое сканирование, полное ранжирование</td></tr><tr><td><strong>Tier 2 (Вторичный индекс)</strong></td><td>Страницы среднего качества</td><td>Медленная индексация, редкое сканирование, ограниченное ранжирование</td></tr><tr><td><strong>Tier 3 (Дополнительный индекс)</strong></td><td>Низкокачественные или редко посещаемые страницы</td><td>Очень редкое сканирование, могут не показываться в выдаче</td></tr></tbody></table></div>
+
+<p><strong>Как попасть в Tier 1:</strong></p>
+<ul class="content-list">
+<li>Высокое качество контента (E-E-A-T)</li>
+<li>Регулярные обновления</li>
+<li>Внешние ссылки с авторитетных сайтов</li>
+<li>Хорошие поведенческие метрики</li>
+<li>Быстрая загрузка (Core Web Vitals)</li>
+
+</ul>
+<p><strong>Признаки Tier 2-3:</strong></p>
+<ul class="content-list">
+<li>Страница проиндексирована, но не ранжируется</li>
+<li>Очень редкое сканирование (раз в месяц или реже)</li>
+<li>Статус "Crawled - currently not indexed" в GSC</li>
+
+</ul>
+<div class="callout callout-note"><div class="callout-header"><span class="callout-icon">💡</span> <span class="callout-title">Заметка</span></div><div class="callout-body"><strong>Практический совет:</strong> Лучше иметь 100 страниц в Tier 1, чем 1000 страниц в Tier 2-3. Фокусируйтесь на качестве, а не количестве.</div></div>
+
+<h3 class="subsection-title">Mobile-First Indexing</h3>
+
+<p><strong>С 2019 года Google использует Mobile-First Indexing</strong> — это означает, что Google индексирует и ранжирует сайты на основе их <strong>мобильной версии</strong>, даже для десктопных результатов поиска.</p>
+
+<p><strong>Что это значит на практике:</strong></p>
+
+<div class="table-container"><table><thead><tr><th>Аспект</th><th>Важность</th></tr></thead><tbody><tr><td><strong>Контент</strong></td><td>Мобильная и десктопная версии должны иметь одинаковый контент</td></tr><tr><td><strong>Структурированные данные</strong></td><td>Schema.org разметка должна быть на мобильной версии</td></tr><tr><td><strong>Метаданные</strong></td><td>Title, Description, robots должны быть идентичны</td></tr><tr><td><strong>Изображения</strong></td><td>Alt-теги и качество изображений важны на мобильной</td></tr><tr><td><strong>Внутренние ссылки</strong></td><td>Навигация должна быть доступна на мобильной</td></tr></tbody></table></div>
+
+<p><strong>Типичные ошибки Mobile-First:</strong></p>
+
+<p>❌ <strong>Скрытый контент на мобильной</strong> — аккордеоны, табы с важным контентом</p>
+<p>❌ <strong>Разный контент</strong> — на десктопе больше текста, чем на мобильной</p>
+<p>❌ <strong>Медленная мобильная версия</strong> — плохие Core Web Vitals</p>
+<p>❌ <strong>Блокировка ресурсов</strong> — CSS/JS заблокированы только на мобильной</p>
+<p>❌ <strong>Плохая навигация</strong> — важные страницы недоступны на мобильной</p>
+
+<p><strong>Как проверить Mobile-First готовность:</strong></p>
+
+<ol class="content-list numbered-list">
+<li><strong>Mobile-Friendly Test:</strong> `search.google.com/test/mobile-friendly`</li>
+<li><strong>GSC → Settings → Crawling:</strong> Проверьте, что используется "Smartphone Googlebot"</li>
+<li><strong>Сравните view-source:</strong> Откройте сайт на мобильном и десктопе, сравните HTML</li>
+<li><strong>User-Agent переключение:</strong> В Chrome DevTools переключитесь на мобильное устройство</li>
+
+</ol>
+<div class="callout callout-note"><div class="callout-header"><span class="callout-icon">💡</span> <span class="callout-title">Заметка</span></div><div class="callout-body"><strong>Золотое правило 2026:</strong> Если контента нет на мобильной версии — его нет для Google.</div></div>
+
+<h3 class="subsection-title">Почему страница может НЕ попасть в индекс</h3>
+
+<div class="table-container"><table><thead><tr><th>Причина</th><th>Описание</th></tr></thead><tbody><tr><td><strong>noindex</strong></td><td>Мета-тег `&lt;meta name="robots" content="noindex"&gt;` прямо запрещает индексацию</td></tr><tr><td><strong>Дубль</strong></td><td>Google выбрал другую страницу как каноническую</td></tr><tr><td><strong>Thin content</strong></td><td>Контент слишком короткий или неинформативный</td></tr><tr><td><strong>Soft 404</strong></td><td>Страница возвращает 200, но выглядит как "ничего не найдено"</td></tr><tr><td><strong>JavaScript rendering</strong></td><td>Важный контент рендерится только через JS, бот его не видит</td></tr><tr><td><strong>Блокировка в robots.txt</strong></td><td>Бот не может попасть на страницу (парадокс: noindex не применяется)</td></tr></tbody></table></div>
+
+<h3 class="subsection-title">noindex vs Disallow — в чём разница</h3>
+
+<div class="table-container"><table><thead><tr><th></th><th>robots.txt Disallow</th><th>noindex</th></tr></thead><tbody><tr><td><strong>Управляет</strong></td><td>Сканированием</td><td>Индексацией</td></tr><tr><td><strong>Бот видит страницу?</strong></td><td>Нет</td><td>Да (сканирует, но не индексирует)</td></tr><tr><td><strong>Страница в выдаче?</strong></td><td>Может оказаться (без контента)</td><td>Нет</td></tr><tr><td><strong>Когда использовать</strong></td><td>Технические страницы, панели admin</td><td>Страницы, которые существуют, но не для выдачи</td></tr></tbody></table></div>
+
+<div class="callout callout-warning"><div class="callout-header"><span class="callout-icon">⚠️</span> <span class="callout-title">Важно</span></div><div class="callout-body"><strong>Никогда не блокируйте в robots.txt страницу, на которой стоит noindex.</strong> Если бот не сможет сканировать страницу, он не увидит тег noindex.</div></div>
+
+<h3 class="subsection-title">canonical (Канонический URL)</h3>
+
+<p>Canonical — HTML-тег, который говорит Google: «Эта страница — главная версия, ссылочный вес и позиция должны принадлежать ей».</p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">HTML</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-html">&lt;link rel="canonical" href="https://example.com/page/" /&gt;</code></pre></div>
+
+<p><strong>Используется когда:</strong></p>
+<ul class="content-list">
+<li>Есть дублированный контент на нескольких URL.</li>
+<li>Страница доступна с разными параметрами (`?sort=price`, `?color=red`).</li>
+<li>HTTP и HTTPS-версии существуют параллельно.</li>
+
+</ul>
+<h3 class="subsection-title">JavaScript Rendering</h3>
+
+<p>Googlebot сканирует страницы в два этапа:</p>
+<ol class="content-list numbered-list">
+<li><strong>Первый проход (Wave 1):</strong> Читает сырой HTML.</li>
+<li><strong>Второй проход (Wave 2):</strong> Рендеринг JavaScript через headless Chrome.</li>
+
+</ol>
+<p>Задержка между проходами может составлять от нескольких минут до нескольких <strong>недель</strong>. Если важный контент появляется только после выполнения JavaScript — он может долго не индексироваться.</p>
+
+<h3 class="subsection-title">Практика: Как проверить view-source vs rendered HTML</h3>
+
+<p><strong>Метод 1: Через браузер</strong></p>
+
+<ol class="content-list numbered-list">
+<li>Откройте любую страницу сайта</li>
+<li>Нажмите `Ctrl+U` (Windows) или `Cmd+Option+U` (Mac) — откроется исходный код</li>
+<li>Найдите основной контент страницы (H1, первый абзац)</li>
+<li>Если контента нет в исходном коде — это проблема для SEO</li>
+
+</ol>
+<p><strong>Метод 2: Через Chrome DevTools</strong></p>
+
+<ol class="content-list numbered-list">
+<li>Откройте страницу</li>
+<li>Нажмите `F12` → вкладка `Elements`</li>
+<li>Найдите контент в дереве DOM</li>
+<li>Если элемент есть в Elements, но его нет в `view-source:` — он добавлен через JavaScript</li>
+
+</ol>
+<p><strong>Метод 3: Через GSC URL Inspection</strong></p>
+
+<ol class="content-list numbered-list">
+<li>Google Search Console → URL Inspection</li>
+<li>Введите URL страницы</li>
+<li>Нажмите "View Crawled Page" → "HTML"</li>
+<li>Сравните с "Screenshot" — если контент есть на скриншоте, но нет в HTML — проблема</li>
+
+</ol>
+<p><strong>Пример проблемной страницы (CSR):</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">HTML</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-html">&lt;!-- view-source: показывает только это --&gt;
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;Мой сайт&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;div id="root"&gt;&lt;/div&gt;
+  &lt;script src="app.js"&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre></div>
+
+<p>❌ <strong>Проблема:</strong> Весь контент генерируется JavaScript. Googlebot видит только пустой `&lt;div id="root"&gt;&lt;/div&gt;`.</p>
+
+<p><strong>Пример правильной страницы (SSR):</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">HTML</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-html">&lt;!-- view-source: показывает полный контент --&gt;
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;SEO-аудит сайта — полная проверка | SEO-Pro&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;SEO-аудит сайта: полная проверка за 24 часа&lt;/h1&gt;
+  &lt;p&gt;Технический анализ сайта поможет выявить скрытые ошибки...&lt;/p&gt;
+  &lt;!-- Весь контент доступен сразу --&gt;
+  &lt;script src="app.js"&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre></div>
+
+<p>✅ <strong>Правильно:</strong> Контент доступен в HTML до выполнения JavaScript.</p>
+
+<p><strong>Чек-лист проверки:</strong></p>
+
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-J-01-78503" class="checklist-checkbox" > <span class="checklist-text">H1 виден в view-source</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-J-01-31089" class="checklist-checkbox" > <span class="checklist-text">Первые 2-3 абзаца текста видны в view-source</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-J-01-75896" class="checklist-checkbox" > <span class="checklist-text">Внутренние ссылки (`&lt;a href="..."&gt;`) видны в view-source</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-J-01-18252" class="checklist-checkbox" > <span class="checklist-text">Title и Meta Description в `&lt;head&gt;`</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-J-01-9006" class="checklist-checkbox" > <span class="checklist-text">Изображения с alt-тегами в HTML</span></label></li>
+
+</ul>
+<div class="callout callout-note"><div class="callout-header"><span class="callout-icon">💡</span> <span class="callout-title">Заметка</span></div><div class="callout-body"><strong>Правило:</strong> Если контент критичен для SEO — он должен быть в исходном HTML, а не добавляться JavaScript.</div></div>
+
+<hr class="section-divider">
+
+<h2 id="section-3" class="section-title"><span class="section-number">3.</span> Ранжирование</h2>
+
+<h3 class="subsection-title">Что это такое</h3>
+
+<p>Ранжирование — это процесс выбора и упорядочивания страниц в поисковой выдаче (SERP) под конкретный запрос пользователя.</p>
+
+<p>Когда пользователь вводит запрос, алгоритмы Google:</p>
+<ol class="content-list numbered-list">
+<li>Понимают смысл запроса (нейросети BERT, RankBrain, MUM).</li>
+<li>Извлекают наиболее релевантные документы из индекса.</li>
+<li>Сортируют их с учётом сотен факторов ранжирования.</li>
+<li>Учитывают контекст: язык, устройство, геолокацию, историю поиска.</li>
+
+</ol>
+<h3 class="subsection-title">Search Intent (Интент запроса)</h3>
+
+<p>Search Intent — это намерение пользователя, стоящее за поисковым запросом. Это важнейший фактор ранжирования.</p>
+
+<div class="table-container"><table><thead><tr><th>Тип</th><th>Описание</th><th>Примеры</th></tr></thead><tbody><tr><td><strong>Информационный</strong></td><td>Хочет узнать</td><td>"как работает SEO", "что такое canonical"</td></tr><tr><td><strong>Коммерческий</strong></td><td>Сравнивает варианты</td><td>"лучший SEO-инструмент", "seo-агентство vs фрилансер"</td></tr><tr><td><strong>Транзакционный</strong></td><td>Готов действовать</td><td>"купить курс SEO", "заказать SEO-аудит"</td></tr><tr><td><strong>Навигационный</strong></td><td>Ищет конкретный сайт</td><td>"Google Search Console", "Ahrefs login"</td></tr></tbody></table></div>
+
+<h3 class="subsection-title">Алгоритмы Google: BERT и RankBrain</h3>
+
+<p><strong>RankBrain</strong> (2015) — первая нейросеть Google. Обрабатывает неизвестные ранее запросы, понимает контекст на основе машинного обучения.</p>
+
+<p><strong>BERT</strong> (2019) — понимает смысл запроса в контексте всей фразы, а не отдельных слов. Особенно эффективен для длинных, разговорных запросов.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-4" class="section-title"><span class="section-number">4.</span> Алгоритмы качества: Helpful Content и SpamBrain</h2>
+
+<h3 class="subsection-title">Helpful Content System (HCS)</h3>
+
+<p>Запущен в 2022 году, в 2024 году стал <strong>непрерывным сквозным сигналом</strong> в основном алгоритме Google.</p>
+
+<p><strong>Цель:</strong> Вознаграждать контент «для людей» (people-first) и понижать материалы, созданные исключительно ради поискового трафика.</p>
+
+<p><strong>Как работает:</strong></p>
+<ul class="content-list">
+<li>Оценивает добавленную ценность контента (Information Gain).</li>
+<li>Проверяет наличие реального личного опыта (Experience).</li>
+<li>Если на сайте много бесполезного контента → <strong>понижается весь домен</strong>, включая качественные страницы.</li>
+
+</ul>
+<p><strong>Что нельзя делать:</strong></p>
+<ul class="content-list">
+<li>❌ Писать текст ради ключевых слов без реальной ценности.</li>
+<li>❌ Создавать страницы-пустышки.</li>
+<li>❌ Копировать чужой контент.</li>
+<li>❌ Массово генерировать ИИ-контент без проверки и добавленной ценности.</li>
+
+</ul>
+<h3 class="subsection-title">SpamBrain</h3>
+
+<p>Платформа обнаружения спама на основе ИИ и машинного обучения, запущена в 2018 году.</p>
+
+<p><strong>Цель:</strong> Нейтрализовывать манипуляции в выдаче: покупные ссылки, PBN, взломанный контент, автоматически сгенерированный спам.</p>
+
+<p><strong>Как работает:</strong></p>
+<ul class="content-list">
+<li>Самообучается, находит скрытые паттерны (сети PBN, неестественные всплески ссылочной массы).</li>
+<li>Работает на этапе сканирования — блокирует спам-страницы ДО попадания в выдачу.</li>
+<li>Если обнаруживает покупные ссылки → «обнуляет» их вес (без явного уведомления о санкциях).</li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="section-5" class="section-title"><span class="section-number">5.</span> Бот vs Пользователь: в чём разница</h2>
+
+<div class="table-container"><table><thead><tr><th>Параметр</th><th>Пользователь</th><th>Googlebot</th></tr></thead><tbody><tr><td><strong>Экран/Viewport</strong></td><td>Ограниченный экран, физически скроллит</td><td>Огромный виртуальный viewport (до 12 140 px высотой), видит всё сразу</td></tr><tr><td><strong>JavaScript</strong></td><td>Выполняется мгновенно</td><td>Двух-волновая обработка: сначала HTML, потом JS через очередь рендеринга</td></tr><tr><td><strong>Куки / Сессии</strong></td><td>Сохраняет куки, авторизацию, кэш</td><td>Stateless: каждый визит — пустая сессия без куки</td></tr><tr><td><strong>Взаимодействие</strong></td><td>Кликает, вводит текст, заполняет формы</td><td>Не кликает, не вводит, не авторизуется</td></tr><tr><td><strong>Lazy Loading</strong></td><td>Контент загружается при скролле</td><td>Контент на основе onscroll может быть невидим боту</td></tr></tbody></table></div>
+
+<p><strong>Что проверить:</strong></p>
+<ul class="content-list">
+<li>Есть ли важный контент в HTML (без JS).</li>
+<li>Не закрыты ли CSS/JS от сканирования в robots.txt.</li>
+<li>Видит ли Google ссылки (`&lt;a href="..."&gt;`).</li>
+<li>Не появляется ли контент только после взаимодействия пользователя.</li>
+<li>Совпадает ли видимый контент с тем, что доступно боту.</li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="section-6" class="section-title"><span class="section-number">6.</span> Очерёдность факторов ранжирования</h2>
+
+<p>Факторы ранжирования работают как <strong>иерархическая система</strong>. Нарушение базовых условий делает остальные оптимизации бессмысленными.</p>
+
+<h3 class="subsection-title">Уровень 1 — Критические факторы</h3>
+
+<ol class="content-list numbered-list">
+<li><strong>Доступность для сканирования</strong> — страница не заблокирована robots.txt, сервер отвечает 200.</li>
+<li><strong>Индексируемость</strong> — нет noindex, нет проблем с canonical, нет thin content.</li>
+<li><strong>Соответствие интенту</strong> — формат и тип страницы соответствуют намерению запроса.</li>
+<li><strong>E-E-A-T и качество контента</strong> — реальный опыт, экспертиза, доверие.</li>
+<li><strong>Core Web Vitals</strong> — LCP &lt; 2.5s, INP &lt; 200ms, CLS &lt; 0.1.</li>
+
+</ol>
+<h3 class="subsection-title">Уровень 2 — Факторы высокой значимости</h3>
+
+<ol class="content-list numbered-list">
+<li><strong>Topical Authority</strong> — глубокое покрытие темы через кластеры контента.</li>
+<li><strong>Качество бэклинков</strong> — ссылки с трастовых, тематически релевантных сайтов.</li>
+<li><strong>Mobile-First Indexing</strong> — оценка сайта по мобильной версии.</li>
+<li><strong>Текстовая оптимизация</strong> — ключевые слова в H1, в первых 100 словах, LSI-фразы.</li>
+<li><strong>Поведенческие сигналы</strong> — CTR, Dwell Time, отсутствие Pogo-Sticking.</li>
+
+</ol>
+<h3 class="subsection-title">Уровень 3 — Факторы средней значимости</h3>
+
+<ol class="content-list numbered-list">
+<li><strong>Техническое SEO</strong> — правильная структура (3 клика от главной), sitemap, отсутствие 404.</li>
+<li><strong>Внутренняя перелинковка</strong> — распределение ссылочного веса, помощь боту в навигации.</li>
+<li><strong>HTTPS</strong> — базовое условие доверия.</li>
+<li><strong>Schema Markup</strong> — помогает Google понять структуру данных.</li>
+
+</ol>
+<div class="callout callout-note"><div class="callout-header"><span class="callout-icon">💡</span> <span class="callout-title">Заметка</span></div><div class="callout-body"><strong>Вывод для Junior:</strong> Прежде чем оптимизировать контент и строить ссылки, убедитесь, что страница технически доступна и правильно проиндексирована.</div></div>
+
+<hr class="section-divider">
+
+<h2 id="section-7" class="section-title"><span class="section-number">7.</span> AI Overviews и современная выдача (2026)</h2>
+
+<h3 class="subsection-title">Что такое AI Overviews</h3>
+
+<p><strong>AI Overviews (ранее SGE — Search Generative Experience)</strong> — это AI-генерируемые ответы в верхней части выдачи Google, которые суммируют информацию из нескольких источников.</p>
+
+<p><strong>Как это выглядит:</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">┌─────────────────────────────────────────────┐
+│ 🤖 AI Overview                              │
+│                                             │
+│ SEO (Search Engine Optimization) — это     │
+│ процесс оптимизации сайта для улучшения    │
+│ позиций в поисковой выдаче. Включает:      │
+│ • Техническую оптимизацию                  │
+│ • Контент-стратегию                        │
+│ • Линкбилдинг                              │
+│                                             │
+│ Источники: site1.com, site2.com, site3.com │
+└─────────────────────────────────────────────┘
+
+1. [Обычная ссылка] Что такое SEO - полное руководство
+   site1.com › seo-guide
+   
+2. [Обычная ссылка] SEO для начинающих
+   site2.com › beginners</code></pre></div>
+
+<h3 class="subsection-title">Влияние AI Overviews на SEO</h3>
+
+<p><strong>Изменения в 2026:</strong></p>
+
+<div class="table-container"><table><thead><tr><th>Аспект</th><th>Как было</th><th>Как стало</th></tr></thead><tbody><tr><td><strong>Клики</strong></td><td>Пользователь кликал на 1-3 результат</td><td>Часто получает ответ в AI Overview без клика</td></tr><tr><td><strong>Трафик</strong></td><td>Топ-3 получали 60% кликов</td><td>Топ-3 получают 30-40% кликов</td></tr><tr><td><strong>Цель SEO</strong></td><td>Попасть в топ-10</td><td>Попасть в AI Overview + топ-10</td></tr><tr><td><strong>Тип контента</strong></td><td>Оптимизация под ключи</td><td>Структурированные ответы для AI</td></tr></tbody></table></div>
+
+<h3 class="subsection-title">Zero-Click Searches (Поиск без кликов)</h3>
+
+<p><strong>Zero-Click Search</strong> — когда пользователь получает ответ прямо в выдаче и не переходит ни на один сайт.</p>
+
+<p><strong>Типы Zero-Click результатов:</strong></p>
+
+<ol class="content-list numbered-list">
+<li><strong>AI Overviews</strong> — AI-генерируемые ответы</li>
+<li><strong>Featured Snippets</strong> — выделенный блок с ответом</li>
+<li><strong>Knowledge Panel</strong> — информационная панель справа</li>
+<li><strong>People Also Ask (PAA)</strong> — блок с вопросами и ответами</li>
+<li><strong>Calculator/Converter</strong> — встроенные инструменты Google</li>
+<li><strong>Local Pack</strong> — карта с местными бизнесами</li>
+
+</ol>
+<p><strong>Статистика 2026:</strong></p>
+<ul class="content-list">
+<li>~65% поисковых запросов заканчиваются без клика</li>
+<li>~25% получают ответ из AI Overview</li>
+<li>~10% кликают на Featured Snippet</li>
+
+</ul>
+<h3 class="subsection-title">Как оптимизировать для AI Overviews</h3>
+
+<p><strong>1. Структурируйте контент для извлечения:</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">MARKDOWN</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-markdown">## Что такое SEO?
+
+SEO (Search Engine Optimization) — это процесс оптимизации 
+сайта для улучшения позиций в поисковой выдаче.
+
+### Основные направления SEO:
+
+1. **Техническое SEO** — оптимизация скорости, индексации, структуры
+2. **Контентное SEO** — создание качественного контента
+3. **Внешнее SEO** — получение обратных ссылок</code></pre></div>
+
+<p><strong>2. Используйте чёткие определения:</strong></p>
+
+<p>✅ <strong>Хорошо:</strong> "Canonical — это HTML-тег, который указывает Google на главную версию страницы при наличии дублей."</p>
+
+<p>❌ <strong>Плохо:</strong> "Canonical помогает с дублями. Это важный элемент."</p>
+
+<p><strong>3. Добавляйте структурированные данные:</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">HTML</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-html">&lt;script type="application/ld+json"&gt;
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{
+    "@type": "Question",
+    "name": "Что такое SEO?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "SEO — это процесс оптимизации сайта..."
+    }
+  }]
+}
+&lt;/script&gt;</code></pre></div>
+
+<p><strong>4. Создавайте FAQ-секции:</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">MARKDOWN</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-markdown">### Часто задаваемые вопросы
+
+**Сколько времени занимает SEO?**
+Первые результаты видны через 3-6 месяцев регулярной работы.
+
+**Сколько стоит SEO?**
+От 30,000₽/мес для малого бизнеса до 500,000₽/мес для крупных проектов.</code></pre></div>
+
+<h3 class="subsection-title">Новая метрика: Visibility вместо Traffic</h3>
+
+<p><strong>В эпоху Zero-Click важна видимость, а не только клики.</strong></p>
+
+<p><strong>Новые KPI для 2026:</strong></p>
+
+<div class="table-container"><table><thead><tr><th>Метрика</th><th>Что измеряет</th><th>Где смотреть</th></tr></thead><tbody><tr><td><strong>Impressions</strong></td><td>Сколько раз сайт показан в выдаче</td><td>GSC</td></tr><tr><td><strong>AI Overview Citations</strong></td><td>Сколько раз сайт процитирован в AI Overview</td><td>Пока нет инструмента</td></tr><tr><td><strong>Featured Snippet Ownership</strong></td><td>Сколько Featured Snippets у вас</td><td>GSC + сторонние инструменты</td></tr><tr><td><strong>Brand Searches</strong></td><td>Сколько ищут ваш бренд</td><td>GSC, Google Trends</td></tr><tr><td><strong>Average Position</strong></td><td>Средняя позиция в выдаче</td><td>GSC</td></tr></tbody></table></div>
+
+<p><strong>Стратегия для 2026:</strong></p>
+
+<ol class="content-list numbered-list">
+<li><strong>Оптимизируйте для AI</strong> — структурированный контент, чёткие ответы</li>
+<li><strong>Захватывайте Featured Snippets</strong> — форматируйте контент под сниппеты</li>
+<li><strong>Стройте бренд</strong> — чтобы пользователи искали вас напрямую</li>
+<li><strong>Создавайте уникальную ценность</strong> — то, что AI не может заменить (опыт, кейсы, инструменты)</li>
+
+</ol>
+<div class="callout callout-warning"><div class="callout-header"><span class="callout-icon">⚠️</span> <span class="callout-title">Важно</span></div><div class="callout-body"><strong>Важно:</strong> AI Overviews не убивают SEO, но меняют его цели. Фокус смещается с "получить клик" на "быть источником информации для AI + получить клик от заинтересованных пользователей".</div></div>
+
+<hr class="section-divider">
+
+<h2 id="glossary" class="section-title glossary-title"><span class="section-icon">📚</span> Ключевые понятия (Глоссарий)</h2>
+
+<div class="table-container"><table><thead><tr><th>Термин</th><th>Определение</th></tr></thead><tbody><tr><td><strong>Googlebot</strong></td><td>Поисковый робот Google, который сканирует интернет</td></tr><tr><td><strong>Crawl budget</strong></td><td>Лимит ресурсов, которые Google выделяет на сканирование сайта</td></tr><tr><td><strong>robots.txt</strong></td><td>Файл с инструкциями для поисковых роботов о доступе к разделам сайта</td></tr><tr><td><strong>sitemap.xml</strong></td><td>XML-файл со списком URL для сканирования и индексации</td></tr><tr><td><strong>Индексация</strong></td><td>Процесс добавления страницы в базу данных Google</td></tr><tr><td><strong>Indexing Tiers</strong></td><td>Многоуровневая система индексации Google (Tier 1, 2, 3)</td></tr><tr><td><strong>Mobile-First Indexing</strong></td><td>Индексация и ранжирование на основе мобильной версии сайта</td></tr><tr><td><strong>canonical</strong></td><td>HTML-тег, указывающий главную версию страницы</td></tr><tr><td><strong>noindex</strong></td><td>Директива, запрещающая индексацию страницы</td></tr><tr><td><strong>Search Intent</strong></td><td>Намерение пользователя, стоящее за запросом</td></tr><tr><td><strong>Helpful Content</strong></td><td>Алгоритм Google, оценивающий полезность контента для людей</td></tr><tr><td><strong>SpamBrain</strong></td><td>ИИ-система Google для обнаружения спама</td></tr><tr><td><strong>BERT</strong></td><td>Нейросеть Google для понимания смысла запросов в контексте</td></tr><tr><td><strong>Click Depth</strong></td><td>Количество кликов от главной страницы до целевой</td></tr><tr><td><strong>Soft 404</strong></td><td>Страница возвращает 200, но Google воспринимает её как пустую</td></tr><tr><td><strong>JavaScript Rendering</strong></td><td>Процесс выполнения JS-кода для отображения контента</td></tr><tr><td><strong>view-source</strong></td><td>Исходный HTML-код страницы до выполнения JavaScript</td></tr><tr><td><strong>AI Overviews</strong></td><td>AI-генерируемые ответы в верхней части выдачи Google (ранее SGE)</td></tr><tr><td><strong>Zero-Click Search</strong></td><td>Поисковый запрос, при котором пользователь получает ответ без перехода на сайт</td></tr><tr><td><strong>Featured Snippet</strong></td><td>Выделенный блок с ответом в верхней части выдачи</td></tr><tr><td><strong>People Also Ask (PAA)</strong></td><td>Блок с вопросами и ответами в выдаче Google</td></tr><tr><td><strong>IndexNow</strong></td><td>Протокол мгновенного уведомления поисковиков об обновлении контента</td></tr><tr><td><strong>Fact Extraction</strong></td><td>Процесс извлечения фактов и сущностей из текста LLM-моделями поисковиков</td></tr><tr><td><strong>Agentic SEO</strong></td><td>Оптимизация контента и инфраструктуры для удобного чтения ИИ-агентами (Clean Data)</td></tr></tbody></table></div>
+
+<hr class="section-divider">
+
+<h2 id="checklist" class="section-title checklist-title"><span class="section-icon">✓</span> Чек-лист знаний модуля</h2>
+
+<p>Отметьте, что усвоено:</p>
+
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-J-01-35194" class="checklist-checkbox" > <span class="checklist-text">Могу объяснить, чем краулинг отличается от индексации.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-J-01-21074" class="checklist-checkbox" > <span class="checklist-text">Знаю, что такое crawl budget и когда он важен.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-J-01-70910" class="checklist-checkbox" > <span class="checklist-text">Понимаю разницу между robots.txt Disallow и noindex.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-J-01-27428" class="checklist-checkbox" > <span class="checklist-text">Знаю, что такое canonical и когда его применять.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-J-01-34128" class="checklist-checkbox" > <span class="checklist-text">Понимаю систему Indexing Tiers (Tier 1, 2, 3) и как попасть в Tier 1.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-J-01-69788" class="checklist-checkbox" > <span class="checklist-text">Знаю принципы Mobile-First Indexing и типичные ошибки.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-J-01-58916" class="checklist-checkbox" > <span class="checklist-text">Понимаю, почему JavaScript может мешать индексации.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-J-01-20507" class="checklist-checkbox" > <span class="checklist-text">Умею проверять view-source vs rendered HTML.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-J-01-83283" class="checklist-checkbox" > <span class="checklist-text">Могу назвать 4 типа Search Intent с примерами.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-J-01-99741" class="checklist-checkbox" > <span class="checklist-text">Знаю, как работает Helpful Content System.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-J-01-88124" class="checklist-checkbox" > <span class="checklist-text">Понимаю разницу между тем, что видит пользователь и что видит бот.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-J-01-69268" class="checklist-checkbox" > <span class="checklist-text">Знаю очерёдность факторов ранжирования по уровням приоритета.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-J-01-82345" class="checklist-checkbox" > <span class="checklist-text">Понимаю, что такое AI Overviews и как они влияют на SEO.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-J-01-31538" class="checklist-checkbox" > <span class="checklist-text">Знаю, что такое Zero-Click Searches и новые метрики (Impressions, Visibility).</span></label></li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="questions" class="section-title questions-title"><span class="section-icon">❓</span> Контрольные вопросы</h2>
+
+<ol class="content-list numbered-list">
+<li>Чем краулинг отличается от индексации?</li>
+<li>Почему страница может быть доступна пользователю, но недоступна Googlebot?</li>
+<li>Что делает robots.txt?</li>
+<li>Чем noindex отличается от Disallow в robots.txt?</li>
+<li>Что такое canonical и когда его использовать?</li>
+<li>Что такое Indexing Tiers и как попасть в Tier 1?</li>
+<li>Почему контент должен быть одинаковым на мобильной и десктопной версиях?</li>
+<li>Как проверить, виден ли контент в view-source?</li>
+<li>Почему JavaScript-сайты могут индексироваться медленнее?</li>
+<li>Почему страница может быть в индексе, но не получать трафик?</li>
+<li>Как проверить, есть ли URL в индексе Google?</li>
+<li>Что такое Helpful Content System и как она влияет на весь домен?</li>
+<li>Какова очерёдность факторов ранжирования по уровням приоритета?</li>
+<li>Что такое AI Overviews и как они меняют SEO в 2026?</li>
+<li>Что такое Zero-Click Search и почему важна метрика Impressions?</li>
+
+</ol>
+<hr class="section-divider">
+
+<h2 id="result" class="section-title result-title"><span class="section-icon">🏆</span> Результат модуля</h2>
+
+<p>После изучения этого модуля у вас должен быть готов:</p>
+<p><strong>Мини-аудит индексации и доступности страниц для Googlebot</strong> (задания — в модуле Практика).</p>
+
+<hr class="section-divider">
+
+<p><em>Следующий модуль: <a href="J-02_Базовая_терминология.html" class="content-link">J-02 — Базовая терминология</a></em></p>
+
+                    </article>
+                    <footer class="content-footer">
+                        
+        <div class="next-module-card">
+            <span class="next-label">СЛЕДУЮЩИЙ МОДУЛЬ</span>
+            <h3 class="next-title">J-02: Базовая терминология</h3>
+            <a href="J-02_Базовая_терминология.html" class="btn-primary btn-next-module">Начать модуль &rarr;</a>
+        </div>
+        
+                    </footer>
+                </main>
+                <aside class="toc-pane">
+                    <div class="toc-container">
+                        <h4 class="toc-header">Содержание модуля</h4>
+                        <ul class="toc-list" id="toc-list"></ul>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </div>
+    <script src="../assets/app.js"></script>
+</body>
+</html>

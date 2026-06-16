@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Модуль J-10: Browser DevTools для SEO — Junior SEO</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+    <div class="app-layout">
+        <aside class="app-sidebar">
+            <div class="sidebar-logo"><h3>SEO Курс</h3><span class="logo-sub">Junior • Middle • Senior</span></div><nav class="sidebar-nav"><a href="../index.html" class="sidebar-link "><span class="link-icon">📊</span> <span class="link-text">Дашборд курса</span></a><div class="nav-divider">JUNIOR МОДУЛИ</div>
+                <a href="../Junior/Pre-Junior_Основы_Интернета.html" class="sidebar-link " data-module-id="Pre-Junior">
+                    <span class="link-icon-num">Pre-Junior</span>
+                    <div class="link-details">
+                        <span class="link-title">Основы интернета</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 2-3 ч</span>
+                            <span class="link-progress-badge" id="badge-Pre-Junior">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Junior/J-01_Как_работает_поиск.html" class="sidebar-link " data-module-id="J-01">
+                    <span class="link-icon-num">J-01</span>
+                    <div class="link-details">
+                        <span class="link-title">Как работает поиск</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-J-01">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Junior/J-02_Базовая_терминология.html" class="sidebar-link " data-module-id="J-02">
+                    <span class="link-icon-num">J-02</span>
+                    <div class="link-details">
+                        <span class="link-title">Базовая терминология</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 4-5 ч</span>
+                            <span class="link-progress-badge" id="badge-J-02">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Junior/J-03_Search_Intent.html" class="sidebar-link " data-module-id="J-03">
+                    <span class="link-icon-num">J-03</span>
+                    <div class="link-details">
+                        <span class="link-title">Search Intent</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 4-5 ч</span>
+                            <span class="link-progress-badge" id="badge-J-03">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Junior/J-04_EEAT.html" class="sidebar-link " data-module-id="J-04">
+                    <span class="link-icon-num">J-04</span>
+                    <div class="link-details">
+                        <span class="link-title">E-E-A-T базово</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 4-5 ч</span>
+                            <span class="link-progress-badge" id="badge-J-04">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Junior/J-05_On_Page_SEO.html" class="sidebar-link " data-module-id="J-05">
+                    <span class="link-icon-num">J-05</span>
+                    <div class="link-details">
+                        <span class="link-title">On-Page SEO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-6 ч</span>
+                            <span class="link-progress-badge" id="badge-J-05">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Junior/J-06_HTML_CSS_для_SEO.html" class="sidebar-link " data-module-id="J-06">
+                    <span class="link-icon-num">J-06</span>
+                    <div class="link-details">
+                        <span class="link-title">HTML/CSS для SEO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-J-06">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Junior/J-07_Аналитика_SEO.html" class="sidebar-link " data-module-id="J-07">
+                    <span class="link-icon-num">J-07</span>
+                    <div class="link-details">
+                        <span class="link-title">Аналитика SEO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-6 ч</span>
+                            <span class="link-progress-badge" id="badge-J-07">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Junior/J-08_Link_Building.html" class="sidebar-link " data-module-id="J-08">
+                    <span class="link-icon-num">J-08</span>
+                    <div class="link-details">
+                        <span class="link-title">Базовый Link Building</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-6 ч</span>
+                            <span class="link-progress-badge" id="badge-J-08">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Junior/J-09_Мобильное_SEO_и_UX.html" class="sidebar-link " data-module-id="J-09">
+                    <span class="link-icon-num">J-09</span>
+                    <div class="link-details">
+                        <span class="link-title">Мобильное SEO и UX</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-J-09">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Junior/J-10_Browser_DevTools.html" class="sidebar-link active" data-module-id="J-10">
+                    <span class="link-icon-num">J-10</span>
+                    <div class="link-details">
+                        <span class="link-title">Browser DevTools для SEO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-6 ч</span>
+                            <span class="link-progress-badge" id="badge-J-10">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Junior/J-11_Local_SEO.html" class="sidebar-link " data-module-id="J-11">
+                    <span class="link-icon-num">J-11</span>
+                    <div class="link-details">
+                        <span class="link-title">Local SEO базово</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-6 ч</span>
+                            <span class="link-progress-badge" id="badge-J-11">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Junior/J-12_Карьера_и_портфолио.html" class="sidebar-link " data-module-id="J-12">
+                    <span class="link-icon-num">J-12</span>
+                    <div class="link-details">
+                        <span class="link-title">Карьера и портфолио Junior</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-6 ч</span>
+                            <span class="link-progress-badge" id="badge-J-12">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Junior/J-Capstone_Junior_SEO.html" class="sidebar-link " data-module-id="J-Capstone">
+                    <span class="link-icon-num">J-Capstone</span>
+                    <div class="link-details">
+                        <span class="link-title">Capstone: Junior SEO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 40-50 ч</span>
+                            <span class="link-progress-badge" id="badge-J-Capstone">0%</span>
+                        </div>
+                    </div>
+                </a>
+                <div class="nav-divider">MIDDLE МОДУЛИ</div>
+            <a href="../Middle/M-01_Технический_аудит.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Middle</span>
+            </a>
+            <div class="nav-divider">SENIOR МОДУЛИ</div>
+            <a href="../Senior/S-01_Переход_от_специалиста_к_лидеру.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Senior</span>
+            </a>
+            <div class="nav-divider">PRACTICE МОДУЛИ</div>
+            <a href="../Practice/Junior_Practice.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Practice</span>
+            </a>
+            <div class="nav-divider">TOOLS МОДУЛИ</div>
+            <a href="../Tools/Python_Scripts.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Tools</span>
+            </a>
+            </nav>
+    <div class="sidebar-footer">
+        <button id="theme-toggle-btn" class="theme-toggle-btn" onclick="toggleTheme()">
+            <span class="theme-icon-dark">🌙 Тёмная тема</span>
+            <span class="theme-icon-light">☀️ Светлая тема Apple</span>
+        </button>
+    </div>
+    
+        </aside>
+        <div class="main-wrapper">
+                        <header class="app-header">
+                <button class="mobile-nav-toggle" id="mobile-toggle" onclick="toggleMobileSidebar()">
+                    <span></span><span></span><span></span>
+                </button>
+                <div class="header-breadcrumbs">
+                    <a href="../index.html" class="crumb-link">Главная</a> <span class="crumb-separator">/</span>
+                    <span class="crumb">Junior</span> <span class="crumb-separator">/</span>
+                    <span class="crumb active">Browser DevTools для SEO</span>
+                </div>
+                
+                <div class="header-search-container">
+                    <input type="text" id="global-search" placeholder="Поиск по курсу..." autocomplete="off">
+                    <div id="search-results" class="search-results-dropdown hidden"></div>
+                </div>
+
+                <button class="theme-toggle" id="theme-toggle" onclick="toggleTheme()" aria-label="Сменить тему">
+                    <span class="theme-icon light-icon">🌙</span>
+                    <span class="theme-icon dark-icon">☀️</span>
+                </button>
+            </header>
+            <div class="content-layout">
+                <main class="reading-pane">
+                    <article class="module-content">
+                        <h1 class="main-title">Модуль J-10: Browser DevTools для SEO</h1>
+
+<p><strong>Уровень:</strong> SEO Junior</p>
+<p><strong>Блок:</strong> Часть 1, Месяц 4</p>
+<p><strong>Время изучения:</strong> ~5–6 часов</p>
+
+<hr class="section-divider">
+
+<h2 id="goal" class="section-title goal-title"><span class="section-icon">🎯</span> Цель модуля</h2>
+
+<p>Освоить <strong>Chrome DevTools</strong> на уровне рабочего инструмента ежедневного SEO-аудита: уметь без сторонних программ за 5 минут проверить любую страницу на технические SEO-проблемы, найти рендеринг-issues, замерить производительность, эмулировать мобильное устройство и Googlebot, расшифровать любой HTTP-заголовок. К концу модуля вы сможете заменить 70% задач, которые junior часто делает в Screaming Frog/Sitebulb, прямо в браузере.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-1" class="section-title"><span class="section-number">1.</span> Почему DevTools — главный инструмент SEO</h2>
+
+<p>Большинство платных SEO-инструментов (Screaming Frog, Sitebulb, Ahrefs Page Audit) <strong>используют те же данные, что и DevTools</strong> — они просто показывают их в более структурированном виде. Junior, который знает DevTools, может:</p>
+
+<ul class="content-list">
+<li>Сделать быструю проверку любой страницы за 2 минуты (vs запуск crawler на 30+ мин).</li>
+<li>Отлаживать конкретные баги, которые не показывают сторонние тулы.</li>
+<li>Видеть то же, что видит <strong>Googlebot</strong>, через emulation.</li>
+<li>Работать с любым сайтом — без логина в платные тулы.</li>
+
+</ul>
+<h3 class="subsection-title">Что покрывает DevTools для SEO</h3>
+
+<div class="table-container"><table><thead><tr><th>Задача</th><th>Вкладка</th></tr></thead><tbody><tr><td>Проверить title, meta, H1, canonical, schema</td><td>Elements</td></tr><tr><td>Найти rendering issues (JS vs static HTML)</td><td>Elements + View Source</td></tr><tr><td>Проверить status code, headers, redirects</td><td>Network</td></tr><tr><td>Базовый SEO + performance audit</td><td>Lighthouse</td></tr><tr><td>Замерить CWV (LCP, INP, CLS)</td><td>Performance + Lighthouse</td></tr><tr><td>Эмулировать мобильное устройство</td><td>Device Mode</td></tr><tr><td>Эмулировать Googlebot User-Agent</td><td>Network Conditions</td></tr><tr><td>Проверить, что грузится с медленной сетью</td><td>Throttling</td></tr><tr><td>Дебажить cookie consent / GA</td><td>Application</td></tr><tr><td>Найти unused CSS/JS</td><td>Coverage</td></tr></tbody></table></div>
+
+<hr class="section-divider">
+
+<h2 id="section-2" class="section-title"><span class="section-number">2.</span> Открытие DevTools и расположение</h2>
+
+<h3 class="subsection-title">Способы открыть</h3>
+
+<div class="table-container"><table><thead><tr><th>Платформа</th><th>Способ</th></tr></thead><tbody><tr><td>Windows / Linux</td><td>F12, или `Ctrl + Shift + I`, или правый клик → Inspect</td></tr><tr><td>macOS</td><td>`Cmd + Option + I`, или правый клик → Inspect</td></tr><tr><td>Все</td><td>Меню Chrome → More tools → Developer tools</td></tr></tbody></table></div>
+
+<h3 class="subsection-title">Расположение панели</h3>
+
+<p>В правом верхнем углу DevTools — три точки (Customize). Там можно:</p>
+
+<ul class="content-list">
+<li><strong>Dock side:</strong> снизу, справа, слева, в отдельном окне.</li>
+<li><strong>Theme:</strong> Light / Dark.</li>
+
+</ul>
+<p><strong>Рекомендация для SEO:</strong> Dock right на широком мониторе или undock в отдельное окно. Так видна страница и DevTools одновременно.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-3" class="section-title"><span class="section-number">3.</span> Elements — финальный DOM страницы</h2>
+
+<h3 class="subsection-title">3.1 Что показывает Elements</h3>
+
+<p><strong>Финальный DOM</strong> — то, что осталось после выполнения JavaScript и применения CSS. Это <strong>не</strong> исходный HTML.</p>
+
+<h3 class="subsection-title">3.2 Базовые SEO-проверки одним взглядом</h3>
+
+<p>Откройте Elements и проверьте:</p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">HTML</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-html">&lt;head&gt;
+    &lt;!-- 1. Title — должен быть один, 50-65 chars --&gt;
+    &lt;title&gt;...&lt;/title&gt;
+
+    &lt;!-- 2. Meta description — 140-160 chars --&gt;
+    &lt;meta name="description" content="..."&gt;
+
+    &lt;!-- 3. Canonical — указывает основной URL --&gt;
+    &lt;link rel="canonical" href="https://..."&gt;
+
+    &lt;!-- 4. Robots — индексация --&gt;
+    &lt;meta name="robots" content="index, follow"&gt;
+
+    &lt;!-- 5. Viewport — для mobile --&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+
+    &lt;!-- 6. Open Graph (social) --&gt;
+    &lt;meta property="og:title" content="..."&gt;
+    &lt;meta property="og:image" content="..."&gt;
+
+    &lt;!-- 7. Hreflang (если многоязычный) --&gt;
+    &lt;link rel="alternate" hreflang="en" href="..."&gt;
+
+    &lt;!-- 8. Schema.org JSON-LD --&gt;
+    &lt;script type="application/ld+json"&gt;...&lt;/script&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+    &lt;!-- 9. H1 — должен быть один --&gt;
+    &lt;h1&gt;...&lt;/h1&gt;
+
+    &lt;!-- 10. Структура H2/H3 — иерархия --&gt;
+&lt;/body&gt;</code></pre></div>
+
+<p><strong>Сочетание клавиш для поиска:</strong> `Ctrl + F` внутри Elements ищет по DOM.</p>
+
+<h3 class="subsection-title">3.3 Inspect Element (правый клик на элементе)</h3>
+
+<p>ПКМ на элементе страницы → <strong>Inspect</strong> — открывает DevTools и подсвечивает этот элемент. Самый быстрый способ изучить конкретную часть страницы.</p>
+
+<h3 class="subsection-title">3.4 Редактирование на лету</h3>
+
+<ul class="content-list">
+<li>Двойной клик по тексту тега — редактирование.</li>
+<li>ПКМ на теге → Edit as HTML — редактировать как HTML-блок.</li>
+
+</ul>
+<p><strong>Зачем для SEO:</strong> проверить, как будет выглядеть страница с другим Title без деплоя — например, обрезается ли он в Google preview.</p>
+
+<div class="callout callout-warning"><div class="callout-header"><span class="callout-icon">⚠️</span> <span class="callout-title">Важно</span></div><div class="callout-body"><strong>Важно:</strong> изменения в Elements <strong>не сохраняются</strong> на сервере. После reload всё откатится. Это только для визуальной проверки.</div></div>
+
+<h3 class="subsection-title">3.5 Styles, Computed, Layout</h3>
+
+<p>Правая панель в Elements:</p>
+
+<ul class="content-list">
+<li><strong>Styles</strong> — CSS-правила, применяемые к элементу.</li>
+<li><strong>Computed</strong> — финальные вычисленные значения CSS.</li>
+<li><strong>Layout</strong> — Grid/Flexbox debugger (полезно для проверки CLS).</li>
+<li><strong>Event Listeners</strong> — какие JS-обработчики висят на элементе.</li>
+<li><strong>Accessibility</strong> — accessibility tree, ARIA-атрибуты.</li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="section-4" class="section-title"><span class="section-number">4.</span> Console — JavaScript-консоль для SEO</h2>
+
+<p>Console — мощнейший инструмент для <strong>быстрых проверок одной командой</strong>. Junior, освоивший этот раздел, экономит часы при аудитах.</p>
+
+<h3 class="subsection-title">4.1 Готовые команды для SEO-аудита</h3>
+
+<p>#### Найти все ссылки на странице</p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">JAVASCRIPT</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-javascript">// Простой список
+document.querySelectorAll('a').forEach(a =&gt; console.log(a.href));
+
+// С анкорами
+[...document.querySelectorAll('a')].map(a =&gt; ({
+    href: a.href,
+    text: a.innerText.trim(),
+    rel: a.rel
+}));
+
+// Только внешние
+[...document.querySelectorAll('a')]
+    .filter(a =&gt; !a.href.includes(window.location.hostname))
+    .map(a =&gt; a.href);
+
+// Только nofollow
+[...document.querySelectorAll('a[rel*=nofollow]')]
+    .map(a =&gt; a.href);</code></pre></div>
+
+<p>#### Найти изображения без alt</p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">JAVASCRIPT</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-javascript">const imgsWithoutAlt = [...document.querySelectorAll('img:not([alt]), img[alt=""]')];
+console.log(`Изображений без alt: ${imgsWithoutAlt.length}`);
+imgsWithoutAlt.forEach(img =&gt; console.log(img.src));</code></pre></div>
+
+<p>#### Проверить структуру заголовков (H1-H6)</p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">JAVASCRIPT</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-javascript">['h1','h2','h3','h4','h5','h6'].forEach(tag =&gt; {
+    const els = document.querySelectorAll(tag);
+    console.log(`${tag}: ${els.length}`);
+    els.forEach(el =&gt; console.log(`  → ${el.innerText.substring(0, 80)}`));
+});</code></pre></div>
+
+<div class="callout callout-note"><div class="callout-header"><span class="callout-icon">💡</span> <span class="callout-title">Заметка</span></div><div class="callout-body"><strong>Заметка:</strong> Здоровая структура: 1 H1, несколько H2, под каждым H2 — H3 при необходимости. H1 без H2 или H3 без H2 — плохая иерархия.</div></div>
+
+<p>#### Найти все meta-теги</p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">JAVASCRIPT</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-javascript">[...document.querySelectorAll('meta')].forEach(m =&gt; {
+    console.log(m.outerHTML);
+});</code></pre></div>
+
+<p>#### Проверить canonical</p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">JAVASCRIPT</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-javascript">const canonical = document.querySelector('link[rel=canonical]');
+console.log(canonical ? canonical.href : '❌ Canonical отсутствует');</code></pre></div>
+
+<p>#### Проверить robots meta</p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">JAVASCRIPT</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-javascript">const robots = document.querySelector('meta[name=robots]');
+console.log(robots ? robots.content : '✅ Нет meta robots — индексируется');</code></pre></div>
+
+<p>#### Проверить hreflang</p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">JAVASCRIPT</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-javascript">[...document.querySelectorAll('link[rel=alternate][hreflang]')]
+    .forEach(l =&gt; console.log(`${l.hreflang} → ${l.href}`));</code></pre></div>
+
+<p>#### Извлечь schema.org JSON-LD</p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">JAVASCRIPT</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-javascript">[...document.querySelectorAll('script[type="application/ld+json"]')]
+    .forEach((s, i) =&gt; {
+        try {
+            console.log(`Schema #${i+1}:`, JSON.parse(s.textContent));
+        } catch (e) {
+            console.error(`Schema #${i+1} невалидный JSON`);
+        }
+    });</code></pre></div>
+
+<p>#### Базовый SEO-сводка одной командой</p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">JAVASCRIPT</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-javascript">console.table({
+    Title: document.title,
+    'Title length': document.title.length,
+    'Meta description': document.querySelector('meta[name=description]')?.content,
+    'Canonical': document.querySelector('link[rel=canonical]')?.href,
+    'H1 count': document.querySelectorAll('h1').length,
+    'H1 text': document.querySelector('h1')?.innerText,
+    'Images without alt': document.querySelectorAll('img:not([alt]), img[alt=""]').length,
+    'Schema blocks': document.querySelectorAll('script[type="application/ld+json"]').length,
+    'Internal links': [...document.querySelectorAll('a')].filter(a =&gt; a.href.includes(location.hostname)).length,
+    'External links': [...document.querySelectorAll('a')].filter(a =&gt; !a.href.includes(location.hostname) &amp;&amp; a.href.startsWith('http')).length
+});</code></pre></div>
+
+<h3 class="subsection-title">4.2 Сохранение команд как Snippets</h3>
+
+<p>DevTools → Sources → Snippets → New snippet. Туда можно сохранять часто используемые команды и запускать одной кнопкой.</p>
+
+<p><strong>Готовые snippets</strong> (положите в `Tools/Python_Scripts/devtools_snippets.js`):</p>
+
+<ul class="content-list">
+<li>SEO Quick Audit</li>
+<li>Find broken images</li>
+<li>Find redirect chains</li>
+<li>Schema validator</li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="section-5" class="section-title"><span class="section-number">5.</span> Network — HTTP-запросы и заголовки</h2>
+
+<p>Самая важная вкладка для технического SEO.</p>
+
+<h3 class="subsection-title">5.1 Базовый workflow</h3>
+
+<ol class="content-list numbered-list">
+<li>Открыть Network.</li>
+<li>Поставить галочку <strong>Preserve log</strong> (чтобы данные не очищались при reload).</li>
+<li>Поставить <strong>Disable cache</strong> (чтобы видеть реальную загрузку, не из кэша).</li>
+<li>Перезагрузить страницу (`Ctrl + R`).</li>
+<li>Изучить список запросов.</li>
+
+</ol>
+<h3 class="subsection-title">5.2 Колонки и что они значат</h3>
+
+<div class="table-container"><table><thead><tr><th>Колонка</th><th>Что показывает</th><th>SEO-значение</th></tr></thead><tbody><tr><td><strong>Status</strong></td><td>HTTP-код ответа</td><td>🔴 200/301/404/500</td></tr><tr><td><strong>Type</strong></td><td>Тип ресурса (HTML/JS/CSS/Image)</td><td>🟠 Полезно для аудита</td></tr><tr><td><strong>Initiator</strong></td><td>Кто запросил ресурс</td><td>🟢 Дебаг загрузки</td></tr><tr><td><strong>Size</strong></td><td>Размер ресурса + transfer size</td><td>🟠 Performance</td></tr><tr><td><strong>Time</strong></td><td>Время загрузки</td><td>🔴 Влияет на CWV</td></tr><tr><td><strong>Protocol</strong></td><td>h2, h3, http/1.1</td><td>🟠 Должен быть h2+</td></tr><tr><td><strong>Priority</strong></td><td>Приоритет загрузки браузером</td><td>🟠 Для оптимизации</td></tr><tr><td><strong>Waterfall</strong></td><td>Визуальная timeline загрузки</td><td>🔴 Главное для performance</td></tr></tbody></table></div>
+
+<h3 class="subsection-title">5.3 Проверка цепочки редиректов</h3>
+
+<ol class="content-list numbered-list">
+<li>Открыть проблемный URL.</li>
+<li>Network → клик на главный документ.</li>
+<li>Headers → секция <strong>General</strong> → видеть Status Code.</li>
+<li>Внизу — список <strong>Redirect chain</strong> (если есть).</li>
+
+</ol>
+<p><strong>Что искать:</strong></p>
+<ul class="content-list">
+<li>Цепочки 301 → 301 → 200 (так нельзя — теряется link equity).</li>
+<li>Mixed http/https в цепочке.</li>
+<li>302 там, где должно быть 301.</li>
+
+</ul>
+<h3 class="subsection-title">5.4 Проверка response headers (детально)</h3>
+
+<p>Клик на главный документ → правая панель → <strong>Headers</strong> → <strong>Response Headers</strong>.</p>
+
+<p><strong>Что искать для SEO:</strong></p>
+
+<div class="table-container"><table><thead><tr><th>Заголовок</th><th>Что проверять</th></tr></thead><tbody><tr><td>`X-Robots-Tag`</td><td>Нет `noindex` (если хотим индексацию)</td></tr><tr><td>`Cache-Control`</td><td>Правильная стратегия кэширования</td></tr><tr><td>`Content-Type`</td><td>`text/html; charset=utf-8` для страниц</td></tr><tr><td>`Content-Language`</td><td>Правильный язык (для i18n)</td></tr><tr><td>`Link`</td><td>Canonical через header для PDF</td></tr><tr><td>`Strict-Transport-Security`</td><td>HSTS включён</td></tr><tr><td>`Content-Encoding`</td><td>gzip или brotli (br)</td></tr></tbody></table></div>
+
+<h3 class="subsection-title">5.5 Фильтры по типу</h3>
+
+<p>Кнопки сверху: All / Doc / CSS / JS / Img / Media / Font / WS / Other.</p>
+
+<p><strong>Для SEO часто:</strong></p>
+<ul class="content-list">
+<li><strong>Doc</strong> — только HTML-документы.</li>
+<li><strong>Img</strong> — все изображения (искать неоптимизированные).</li>
+<li><strong>JS</strong> — все скрипты (искать render-blocking).</li>
+
+</ul>
+<h3 class="subsection-title">5.6 Поиск по запросам</h3>
+
+<p>В Filter-баре можно вводить:</p>
+<ul class="content-list">
+<li>Часть URL.</li>
+<li>`status-code:404` — только 404.</li>
+<li>`larger-than:100kb` — большие ресурсы.</li>
+<li>`is:from-cache` — закэшированные.</li>
+<li>`-domain:example.com` — исключить домен.</li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="section-6" class="section-title"><span class="section-number">6.</span> Lighthouse — встроенный SEO + Performance аудит</h2>
+
+<h3 class="subsection-title">6.1 Что покрывает</h3>
+
+<div class="table-container"><table><thead><tr><th>Категория</th><th>Что проверяет</th></tr></thead><tbody><tr><td><strong>Performance</strong></td><td>CWV (LCP, CLS, FCP, TBT, SI), recommendations</td></tr><tr><td><strong>Accessibility</strong></td><td>A11y issues</td></tr><tr><td><strong>Best Practices</strong></td><td>Общие практики (HTTPS, deprecated APIs)</td></tr><tr><td><strong>SEO</strong></td><td>Базовые SEO-проверки (~15 пунктов)</td></tr></tbody></table></div>
+
+<h3 class="subsection-title">6.2 SEO-чек-лист Lighthouse (что он проверяет)</h3>
+
+<ul class="content-list">
+<li>Document has `&lt;title&gt;` element.</li>
+<li>Document has a meta description.</li>
+<li>Page has successful HTTP status code.</li>
+<li>Links have descriptive text.</li>
+<li>Links are crawlable.</li>
+<li>Page isn't blocked from indexing.</li>
+<li>robots.txt is valid.</li>
+<li>Image elements have `[alt]` attributes.</li>
+<li>Document has a valid `hreflang`.</li>
+<li>Document has a valid `rel=canonical`.</li>
+<li>Document avoids plugins.</li>
+<li>Document has a `&lt;meta name="viewport"&gt;` tag.</li>
+<li>Document uses legible font sizes.</li>
+<li>Tap targets are sized appropriately.</li>
+<li>Structured data is valid.</li>
+
+</ul>
+<h3 class="subsection-title">6.3 Workflow</h3>
+
+<ol class="content-list numbered-list">
+<li>DevTools → <strong>Lighthouse</strong>.</li>
+<li>Mode: <strong>Navigation</strong> (одна страница) / <strong>Snapshot</strong> (текущее состояние) / <strong>Timespan</strong> (запись действий).</li>
+<li>Device: <strong>Mobile</strong> / <strong>Desktop</strong>.</li>
+<li>Categories: оставьте все или выберите нужные.</li>
+<li><strong>Analyze page load</strong>.</li>
+<li>Дождитесь отчёта (60-120 секунд).</li>
+
+</ol>
+<h3 class="subsection-title">6.4 Что делать с результатами</h3>
+
+<p><strong>Performance score 0-49 (красный):</strong> критично, начинайте с самых тяжёлых ресурсов.</p>
+<p><strong>50-89 (оранжевый):</strong> есть проблемы, оптимизируйте по приоритету.</p>
+<p><strong>90-100 (зелёный):</strong> хорошо, поддерживайте.</p>
+
+<div class="callout callout-warning"><div class="callout-header"><span class="callout-icon">⚠️</span> <span class="callout-title">Важно</span></div><div class="callout-body"><strong>Важно:</strong> Lighthouse использует <strong>лабораторные</strong> замеры (один прогон в эмулированных условиях). Реальные пользовательские данные — в GSC Core Web Vitals report (Field data).</div></div>
+
+<hr class="section-divider">
+
+<h2 id="section-7" class="section-title"><span class="section-number">7.</span> Performance — глубокое профилирование (для продвинутых)</h2>
+
+<p>Для Junior это опциональная вкладка, но базовые понятия пригодятся.</p>
+
+<h3 class="subsection-title">7.1 Запись профиля</h3>
+
+<ol class="content-list numbered-list">
+<li>Performance → кнопка <strong>Record</strong>.</li>
+<li>Reload страницы.</li>
+<li>Дождитесь окончания загрузки.</li>
+<li><strong>Stop</strong>.</li>
+
+</ol>
+<h3 class="subsection-title">7.2 Что искать</h3>
+
+<ul class="content-list">
+<li><strong>Long Tasks</strong> (красные блоки в Main) — задачи &gt; 50ms, блокируют main thread.</li>
+<li><strong>Layout shifts</strong> (CLS markers) — где происходят прыжки.</li>
+<li><strong>Largest Contentful Paint marker</strong> — момент LCP.</li>
+<li><strong>First Contentful Paint marker</strong> — первая отрисовка.</li>
+
+</ul>
+<p>Это пригодится для отладки производительности на M-01 уровне.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-8" class="section-title"><span class="section-number">8.</span> Application — Cookies, Storage, Service Workers</h2>
+
+<h3 class="subsection-title">8.1 Cookies</h3>
+
+<p>Application → Storage → Cookies → выбрать домен.</p>
+
+<p><strong>Что смотреть для SEO:</strong></p>
+<ul class="content-list">
+<li>Какие куки ставит сайт.</li>
+<li>Httponly / Secure flags.</li>
+<li>Cookie consent — работает ли (есть ли «согласия» куки).</li>
+
+</ul>
+<h3 class="subsection-title">8.2 Local Storage / Session Storage</h3>
+
+<p>Если критичный контент сохраняется только сюда — Google его не увидит.</p>
+
+<h3 class="subsection-title">8.3 Service Workers</h3>
+
+<p>Application → Service Workers — показывает зарегистрированные SW. Полезно для PWA-сайтов (см. J-09).</p>
+
+<h3 class="subsection-title">8.4 Manifest</h3>
+
+<p>Если у сайта есть `manifest.json` (PWA) — отобразится здесь, можно проверить корректность.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-9" class="section-title"><span class="section-number">9.</span> Coverage — найти неиспользуемый CSS и JS</h2>
+
+<p>Откройте через `Ctrl + Shift + P` → ввести «Coverage».</p>
+
+<h3 class="subsection-title">9.1 Запуск</h3>
+
+<ol class="content-list numbered-list">
+<li>Открыть Coverage tab.</li>
+<li>Нажать кнопку <strong>⏺ Start instrumenting coverage and reload page</strong>.</li>
+<li>Дождитесь окончания загрузки.</li>
+<li><strong>⏹ Stop</strong>.</li>
+
+</ol>
+<h3 class="subsection-title">9.2 Что показывает</h3>
+
+<p>Каждый JS/CSS файл с процентом <strong>неиспользуемого кода</strong>.</p>
+
+<div class="table-container"><table><thead><tr><th>Цвет</th><th>Значение</th></tr></thead><tbody><tr><td>Красная полоса</td><td>Неиспользуемый код</td></tr><tr><td>Синяя полоса</td><td>Используется</td></tr></tbody></table></div>
+
+<p><strong>Что делать:</strong></p>
+<ul class="content-list">
+<li>Если CSS файл 90% не используется — критично, разбейте на чанки.</li>
+<li>Если JS большой и неиспользуемый — используйте code splitting.</li>
+<li>Удалите legacy-фреймворки, которые тащите «по привычке».</li>
+
+</ul>
+<div class="callout callout-note"><div class="callout-header"><span class="callout-icon">💡</span> <span class="callout-title">Заметка</span></div><div class="callout-body"><strong>Заметка:</strong> Coverage показывает только тот код, который <strong>не выполнился до момента остановки</strong>. Если функция вызывается через 5 секунд после load — она может попасть в «unused», хотя на самом деле нужна.</div></div>
+
+<hr class="section-divider">
+
+<h2 id="section-10" class="section-title"><span class="section-number">10.</span> Device Mode — эмуляция мобильных устройств</h2>
+
+<p>Главная иконка слева вверху в DevTools: `Ctrl + Shift + M` (или кнопка с двумя прямоугольниками).</p>
+
+<h3 class="subsection-title">10.1 Что можно эмулировать</h3>
+
+<ul class="content-list">
+<li><strong>Размер экрана:</strong> iPhone, Pixel, Galaxy, iPad, или Responsive (свободно).</li>
+<li><strong>Touch events:</strong> клики становятся тапами.</li>
+<li><strong>User Agent:</strong> мобильный браузер.</li>
+<li><strong>DPR (Device Pixel Ratio):</strong> 1x / 2x / 3x.</li>
+<li><strong>Orientation:</strong> Portrait / Landscape.</li>
+
+</ul>
+<h3 class="subsection-title">10.2 Throttling (имитация медленной сети и CPU)</h3>
+
+<p>В Device Mode сверху панель:</p>
+
+<ul class="content-list">
+<li><strong>Network:</strong> No throttling / Fast 3G / Slow 3G / Offline.</li>
+<li><strong>CPU:</strong> No throttling / 4x slowdown / 6x slowdown.</li>
+
+</ul>
+<p><strong>Зачем для SEO:</strong></p>
+<ul class="content-list">
+<li>Googlebot Smartphone работает с эмуляцией медленного устройства.</li>
+<li>CWV для мобильных замеряется на «слабом» устройстве с 4G сетью.</li>
+<li>Slow 3G + 4x CPU slowdown ≈ условия Googlebot.</li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="section-11" class="section-title"><span class="section-number">11.</span> Network Conditions — эмуляция Googlebot</h2>
+
+<p>DevTools → ⋮ → More tools → <strong>Network conditions</strong>.</p>
+
+<h3 class="subsection-title">11.1 User Agent</h3>
+
+<p>Снять галочку «Use browser default» → выбрать из списка:</p>
+
+<ul class="content-list">
+<li>Googlebot Desktop</li>
+<li><strong>Googlebot Smartphone</strong> (главное для 2026)</li>
+<li>Bingbot</li>
+<li>Custom — ввести свой UA</li>
+
+</ul>
+<p>После смены — reload страницы. Увидите её глазами выбранного бота.</p>
+
+<h3 class="subsection-title">11.2 Зачем</h3>
+
+<ul class="content-list">
+<li>Проверить cloaking (показывает ли сайт боту другое, чем пользователю).</li>
+<li>Увидеть, нет ли ошибок при заходе бота.</li>
+<li>Проверить, что geo-блокировки не закрывают сайт от Googlebot.</li>
+
+</ul>
+<div class="callout callout-note"><div class="callout-header"><span class="callout-icon">💡</span> <span class="callout-title">Заметка</span></div><div class="callout-body"><strong>Внимание:</strong> Эмуляция UA не даёт точно того же опыта, что и реальный Googlebot. Это приближение. Для точной проверки — <strong>GSC URL Inspection → Live Test</strong>.</div></div>
+
+<hr class="section-divider">
+
+<h2 id="section-12" class="section-title"><span class="section-number">12.</span> Полезные хоткеи и фишки</h2>
+
+<h3 class="subsection-title">12.1 Командная палитра</h3>
+
+<p>`Ctrl + Shift + P` (Windows / Linux) или `Cmd + Shift + P` (Mac) — открывает командную палитру DevTools.</p>
+
+<p>Полезные команды:</p>
+<ul class="content-list">
+<li>`Capture full size screenshot` — скриншот всей страницы.</li>
+<li>`Capture node screenshot` — скриншот выбранного элемента.</li>
+<li>`Disable JavaScript` — отключить JS (увидеть, что без него).</li>
+<li>`Show Coverage` — открыть Coverage tab.</li>
+
+</ul>
+<h3 class="subsection-title">12.2 Disable JavaScript</h3>
+
+<p><strong>Главный тест на JS-зависимость контента:</strong></p>
+
+<ol class="content-list numbered-list">
+<li>`Ctrl + Shift + P` → `Disable JavaScript`.</li>
+<li>Reload.</li>
+<li>Видите контент?</li>
+
+</ol>
+<ul class="content-list">
+<li>Виден → Google увидит без проблем.</li>
+<li>Не виден / пустая страница → у сайта JS SEO problem.</li>
+
+</ul>
+<h3 class="subsection-title">12.3 Screenshot страницы целиком</h3>
+
+<p>`Ctrl + Shift + P` → `Capture full size screenshot`. Удобно для аудит-отчётов.</p>
+
+<h3 class="subsection-title">12.4 Скопировать как cURL</h3>
+
+<p>В Network → ПКМ на запросе → Copy → Copy as cURL. Получаете готовую команду для воспроизведения запроса из терминала. Полезно для дебага серверной части.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-13" class="section-title"><span class="section-number">13.</span> Сравнение DevTools в разных браузерах</h2>
+
+<div class="table-container"><table><thead><tr><th>Браузер</th><th>DevTools</th><th>Особенности для SEO</th></tr></thead><tbody><tr><td><strong>Chrome</strong></td><td>Главные DevTools</td><td>Best-in-class, эмуляция Googlebot, Lighthouse</td></tr><tr><td><strong>Microsoft Edge</strong></td><td>Те же DevTools (Chromium) + 3D View, CSS Mirror</td><td>Можно использовать всё то же</td></tr><tr><td><strong>Firefox</strong></td><td>Свои Dev Tools</td><td>Хороши для accessibility (Accessibility Inspector)</td></tr><tr><td><strong>Safari</strong></td><td>Web Inspector</td><td>Только для iOS-debugging реальных устройств</td></tr></tbody></table></div>
+
+<p><strong>Рекомендация для SEO:</strong> Chrome — основной (Googlebot основан на Chrome). Edge — удобен для PWA. Firefox — для accessibility-аудитов.</p>
+
+<hr class="section-divider">
+
+<h2 id="glossary" class="section-title glossary-title"><span class="section-icon">📚</span> Ключевые понятия (Глоссарий)</h2>
+
+<ul class="content-list">
+<li><strong>DevTools (Developer Tools):</strong> Встроенные инструменты разработчика в браузере.</li>
+<li><strong>Elements:</strong> Финальный DOM страницы (после JS).</li>
+<li><strong>Network:</strong> Все HTTP-запросы и ответы.</li>
+<li><strong>Console:</strong> JavaScript-консоль и логи.</li>
+<li><strong>Lighthouse:</strong> Встроенный SEO + Performance аудит от Google.</li>
+<li><strong>Coverage:</strong> Анализ неиспользуемого CSS/JS.</li>
+<li><strong>Device Mode:</strong> Эмуляция мобильных устройств.</li>
+<li><strong>Throttling:</strong> Замедление сети и CPU для тестирования.</li>
+<li><strong>User-Agent switching:</strong> Подмена идентификатора клиента для эмуляции бота.</li>
+<li><strong>Snippet:</strong> Сохранённый JS-код для повторного запуска.</li>
+<li><strong>Long Task:</strong> JS-задача &gt; 50ms, блокирующая main thread.</li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="checklist" class="section-title checklist-title"><span class="section-icon">✓</span> Чек-лист знаний модуля</h2>
+
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-J-10-45708" class="checklist-checkbox" > <span class="checklist-text">Я могу открыть DevTools на любой странице и быстро найти Title, H1, canonical.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-J-10-4393" class="checklist-checkbox" > <span class="checklist-text">Я знаю разницу между Elements (DOM) и View Source (HTML до JS).</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-J-10-96627" class="checklist-checkbox" > <span class="checklist-text">Я могу проверить HTTP-заголовки и status code в Network.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-J-10-28621" class="checklist-checkbox" > <span class="checklist-text">Я знаю, как найти цепочку редиректов.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-J-10-89491" class="checklist-checkbox" > <span class="checklist-text">Я могу выполнить 5+ JS-команд в Console для SEO-аудита.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-J-10-26807" class="checklist-checkbox" > <span class="checklist-text">Я умею сохранять полезные команды как Snippets.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-J-10-5130" class="checklist-checkbox" > <span class="checklist-text">Я могу запустить Lighthouse-аудит и интерпретировать результат.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-J-10-80811" class="checklist-checkbox" > <span class="checklist-text">Я знаю, как эмулировать Googlebot Smartphone через Network Conditions.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-J-10-30117" class="checklist-checkbox" > <span class="checklist-text">Я могу включить Throttling для проверки сайта на медленной сети.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-J-10-1633" class="checklist-checkbox" > <span class="checklist-text">Я могу отключить JavaScript и проверить, виден ли контент.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-J-10-40867" class="checklist-checkbox" > <span class="checklist-text">Я знаю Coverage и могу найти неиспользуемый код.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-J-10-83098" class="checklist-checkbox" > <span class="checklist-text">Я могу сделать полный screenshot страницы через Command Palette.</span></label></li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="questions" class="section-title questions-title"><span class="section-icon">❓</span> Контрольные вопросы</h2>
+
+<ol class="content-list numbered-list">
+<li>В чём разница между «Elements» и «View Source»? Когда они показывают разный контент?</li>
+<li>Какую JS-команду в Console использовать, чтобы найти все изображения без alt?</li>
+<li>Где в Network посмотреть `X-Robots-Tag` для конкретной страницы?</li>
+<li>Как проверить, что Googlebot Smartphone видит ваш сайт корректно, прямо из DevTools?</li>
+<li>Что означает Long Task &gt; 50ms и как он влияет на INP?</li>
+<li>Как в DevTools проверить, виден ли контент без JS?</li>
+<li>Какой Throttling-профиль ближе всего к условиям, в которых Googlebot оценивает CWV?</li>
+<li>Что такое Snippet и зачем сохранять туда SEO-скрипты?</li>
+<li>Какой score Lighthouse Performance считается «зелёным» и какие метрики туда входят?</li>
+<li>Как в Network увидеть цепочку редиректов от исходного URL до финальной страницы 200 OK?</li>
+
+</ol>
+<hr class="section-divider">
+
+<h2 id="result" class="section-title result-title"><span class="section-icon">🏆</span> Результат модуля</h2>
+
+<p>После прохождения вы можете:</p>
+
+<ul class="content-list">
+<li>За <strong>2–5 минут</strong> провести базовый технический SEO-аудит любой страницы без сторонних инструментов.</li>
+<li>Видеть страницу глазами <strong>Googlebot Smartphone</strong>.</li>
+<li>Найти JS-rendering issues, неоптимизированные ресурсы, проблемы с заголовками.</li>
+<li>Замерить CWV и понять, что нужно оптимизировать.</li>
+<li>Сохранить <strong>набор JS-снипетов</strong> для повторных проверок.</li>
+<li>Сделать <strong>скриншоты с разметкой</strong> для своих отчётов.</li>
+
+</ul>
+<p>DevTools — это ваш ежедневный инструмент. Освойте его — и 70% работы Junior SEO будет занимать минуты, а не часы.</p>
+
+<hr class="section-divider">
+
+<p><strong>Артефакт в портфолио:</strong></p>
+<p>Папка `seo-snippets/` на GitHub с 10+ собственными JS-snippet'ами для DevTools (Title checker, broken images, redirect chain visualizer, schema validator, и т.д.). README с описанием каждого snippet и скриншотами использования.</p>
+
+                    </article>
+                    <footer class="content-footer">
+                        
+        <div class="next-module-card">
+            <span class="next-label">СЛЕДУЮЩИЙ МОДУЛЬ</span>
+            <h3 class="next-title">J-11: Local SEO базово</h3>
+            <a href="J-11_Local_SEO.html" class="btn-primary btn-next-module">Начать модуль &rarr;</a>
+        </div>
+        
+                    </footer>
+                </main>
+                <aside class="toc-pane">
+                    <div class="toc-container">
+                        <h4 class="toc-header">Содержание модуля</h4>
+                        <ul class="toc-list" id="toc-list"></ul>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </div>
+    <script src="../assets/app.js"></script>
+</body>
+</html>

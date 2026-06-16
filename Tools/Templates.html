@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Модуль T-Templates: Шаблоны документов — Tools SEO</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+    <div class="app-layout">
+        <aside class="app-sidebar">
+            <div class="sidebar-logo"><h3>SEO Курс</h3><span class="logo-sub">Junior • Middle • Senior</span></div><nav class="sidebar-nav"><a href="../index.html" class="sidebar-link "><span class="link-icon">📊</span> <span class="link-text">Дашборд курса</span></a><div class="nav-divider">JUNIOR МОДУЛИ</div>
+            <a href="../Junior/Pre-Junior_Основы_Интернета.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Junior</span>
+            </a>
+            <div class="nav-divider">MIDDLE МОДУЛИ</div>
+            <a href="../Middle/M-01_Технический_аудит.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Middle</span>
+            </a>
+            <div class="nav-divider">SENIOR МОДУЛИ</div>
+            <a href="../Senior/S-01_Переход_от_специалиста_к_лидеру.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Senior</span>
+            </a>
+            <div class="nav-divider">PRACTICE МОДУЛИ</div>
+            <a href="../Practice/Junior_Practice.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Practice</span>
+            </a>
+            <div class="nav-divider">TOOLS МОДУЛИ</div>
+                <a href="../Tools/Python_Scripts.html" class="sidebar-link " data-module-id="T-Scripts">
+                    <span class="link-icon-num">T-Scripts</span>
+                    <div class="link-details">
+                        <span class="link-title">Python Скрипты</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ Скрипты</span>
+                            <span class="link-progress-badge" id="badge-T-Scripts">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Tools/Templates.html" class="sidebar-link active" data-module-id="T-Templates">
+                    <span class="link-icon-num">T-Templates</span>
+                    <div class="link-details">
+                        <span class="link-title">Шаблоны документов</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ Документы</span>
+                            <span class="link-progress-badge" id="badge-T-Templates">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Tools/Tool_Stack_Matrix.html" class="sidebar-link " data-module-id="T-Matrix">
+                    <span class="link-icon-num">T-Matrix</span>
+                    <div class="link-details">
+                        <span class="link-title">Tool Stack Matrix</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ Обзор</span>
+                            <span class="link-progress-badge" id="badge-T-Matrix">0%</span>
+                        </div>
+                    </div>
+                </a>
+                </nav>
+    <div class="sidebar-footer">
+        <button id="theme-toggle-btn" class="theme-toggle-btn" onclick="toggleTheme()">
+            <span class="theme-icon-dark">🌙 Тёмная тема</span>
+            <span class="theme-icon-light">☀️ Светлая тема Apple</span>
+        </button>
+    </div>
+    
+        </aside>
+        <div class="main-wrapper">
+                        <header class="app-header">
+                <button class="mobile-nav-toggle" id="mobile-toggle" onclick="toggleMobileSidebar()">
+                    <span></span><span></span><span></span>
+                </button>
+                <div class="header-breadcrumbs">
+                    <a href="../index.html" class="crumb-link">Главная</a> <span class="crumb-separator">/</span>
+                    <span class="crumb">Tools</span> <span class="crumb-separator">/</span>
+                    <span class="crumb active">Шаблоны документов</span>
+                </div>
+                
+                <div class="header-search-container">
+                    <input type="text" id="global-search" placeholder="Поиск по курсу..." autocomplete="off">
+                    <div id="search-results" class="search-results-dropdown hidden"></div>
+                </div>
+
+                <button class="theme-toggle" id="theme-toggle" onclick="toggleTheme()" aria-label="Сменить тему">
+                    <span class="theme-icon light-icon">🌙</span>
+                    <span class="theme-icon dark-icon">☀️</span>
+                </button>
+            </header>
+            <div class="content-layout">
+                <main class="reading-pane">
+                    <article class="module-content">
+                        <h1 class="main-title">SEO Templates Toolkit</h1>
+
+<p>Готовые шаблоны для повседневной работы SEO-специалиста: аудиты, отчёты, ТЗ, чек-листы.</p>
+
+<h2 id="section-1" class="section-title"><span class="section-number">1.</span> Структура</h2>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">Tools/Templates/
+├── Audits/
+│   ├── Technical_SEO_Audit.md
+│   ├── Content_Audit_Template.md
+│   ├── Migration_Checklist.md
+│   ├── International_SEO_Audit.md
+│   └── AEO_Audit_Checklist.md
+├── Briefs/
+│   ├── Copywriter_Brief.md
+│   ├── Developer_Ticket_Template.md
+│   ├── Designer_Brief_Landing.md
+│   └── Outreach_Email_Templates.md
+├── Reporting/
+│   ├── Monthly_Report_Template.md
+│   ├── Quarterly_Executive_Summary.md
+│   └── Client_Onboarding_Doc.md
+├── Strategy/
+│   ├── SEO_Roadmap_4Q.md
+│   ├── OKR_Template.md
+│   ├── Risk_Register.md
+│   ├── Forecasting_Model.md
+│   └── Keyword_Map_Template.md
+├── Cheatsheets/
+│   ├── HTTP_Status_Codes.md
+│   ├── Schema_Decision_Tree.md
+│   ├── Robots_Canonical_Noindex.md
+│   └── Hreflang_Quick_Reference.md
+└── SOP/
+    ├── SOP_New_Page_Launch.md
+    ├── SOP_Algo_Update_Response.md
+    └── SOP_Monthly_Audit.md</code></pre></div>
+
+<h2 id="section-2" class="section-title"><span class="section-number">2.</span> Использование</h2>
+
+<p>Каждый шаблон — markdown-файл с плейсхолдерами в `[квадратных скобках]`. Скопируйте, заполните, отправьте стейкхолдерам или в портфолио.</p>
+
+<h2 id="section-3" class="section-title"><span class="section-number">3.</span> Принципы шаблонов</h2>
+
+<ul class="content-list">
+<li><strong>Action-oriented</strong>: каждый раздел даёт конкретные действия, не общие слова.</li>
+<li><strong>Measurable</strong>: фокус на цифрах (метрики "до/после", дедлайны, owners).</li>
+<li><strong>Reusable</strong>: легко адаптируются под разные проекты.</li>
+
+</ul>
+                    </article>
+                    <footer class="content-footer">
+                        
+        <div class="next-module-card">
+            <span class="next-label">СЛЕДУЮЩИЙ МОДУЛЬ</span>
+            <h3 class="next-title">T-Matrix: Tool Stack Matrix</h3>
+            <a href="Tool_Stack_Matrix.html" class="btn-primary btn-next-module">Начать модуль &rarr;</a>
+        </div>
+        
+                    </footer>
+                </main>
+                <aside class="toc-pane">
+                    <div class="toc-container">
+                        <h4 class="toc-header">Содержание модуля</h4>
+                        <ul class="toc-list" id="toc-list"></ul>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </div>
+    <script src="../assets/app.js"></script>
+</body>
+</html>

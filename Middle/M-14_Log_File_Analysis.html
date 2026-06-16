@@ -1,0 +1,1241 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Модуль M-14: Log file analysis — Middle SEO</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+    <div class="app-layout">
+        <aside class="app-sidebar">
+            <div class="sidebar-logo"><h3>SEO Курс</h3><span class="logo-sub">Junior • Middle • Senior</span></div><nav class="sidebar-nav"><a href="../index.html" class="sidebar-link "><span class="link-icon">📊</span> <span class="link-text">Дашборд курса</span></a><div class="nav-divider">JUNIOR МОДУЛИ</div>
+            <a href="../Junior/Pre-Junior_Основы_Интернета.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Junior</span>
+            </a>
+            <div class="nav-divider">MIDDLE МОДУЛИ</div>
+                <a href="../Middle/M-01_Технический_аудит.html" class="sidebar-link " data-module-id="M-01">
+                    <span class="link-icon-num">M-01</span>
+                    <div class="link-details">
+                        <span class="link-title">Технический аудит</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-10 ч</span>
+                            <span class="link-progress-badge" id="badge-M-01">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-02_Семантика_и_структура.html" class="sidebar-link " data-module-id="M-02">
+                    <span class="link-icon-num">M-02</span>
+                    <div class="link-details">
+                        <span class="link-title">Семантика и структура</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-02">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-03_Контент_стратегия.html" class="sidebar-link " data-module-id="M-03">
+                    <span class="link-icon-num">M-03</span>
+                    <div class="link-details">
+                        <span class="link-title">Контент-стратегия</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-03">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-04_Аналитика_и_отчётность.html" class="sidebar-link " data-module-id="M-04">
+                    <span class="link-icon-num">M-04</span>
+                    <div class="link-details">
+                        <span class="link-title">Аналитика и отчётность</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-7 ч</span>
+                            <span class="link-progress-badge" id="badge-M-04">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-05_Python_SQL.html" class="sidebar-link " data-module-id="M-05">
+                    <span class="link-icon-num">M-05</span>
+                    <div class="link-details">
+                        <span class="link-title">Python и SQL</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-10 ч</span>
+                            <span class="link-progress-badge" id="badge-M-05">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-06_Link_Building_Digital_PR.html" class="sidebar-link " data-module-id="M-06">
+                    <span class="link-icon-num">M-06</span>
+                    <div class="link-details">
+                        <span class="link-title">Link Building и Digital PR</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-06">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-07_International_Local_Ecommerce.html" class="sidebar-link " data-module-id="M-07">
+                    <span class="link-icon-num">M-07</span>
+                    <div class="link-details">
+                        <span class="link-title">International, Local, E-commerce</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-12 ч</span>
+                            <span class="link-progress-badge" id="badge-M-07">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-08_Стратегия_и_roadmap.html" class="sidebar-link " data-module-id="M-08">
+                    <span class="link-icon-num">M-08</span>
+                    <div class="link-details">
+                        <span class="link-title">Стратегия и roadmap</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-7 ч</span>
+                            <span class="link-progress-badge" id="badge-M-08">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-09_AI_и_автоматизация.html" class="sidebar-link " data-module-id="M-09">
+                    <span class="link-icon-num">M-09</span>
+                    <div class="link-details">
+                        <span class="link-title">AI и автоматизация</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 4-6 ч</span>
+                            <span class="link-progress-badge" id="badge-M-09">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-10_Ecommerce_SEO.html" class="sidebar-link " data-module-id="M-10">
+                    <span class="link-icon-num">M-10</span>
+                    <div class="link-details">
+                        <span class="link-title">Ecommerce SEO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-10">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-11_GEO_AEO_LLMO.html" class="sidebar-link " data-module-id="M-11">
+                    <span class="link-icon-num">M-11</span>
+                    <div class="link-details">
+                        <span class="link-title">GEO/AEO/LLMO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 10-12 ч</span>
+                            <span class="link-progress-badge" id="badge-M-11">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-12_SEO_миграции.html" class="sidebar-link " data-module-id="M-12">
+                    <span class="link-icon-num">M-12</span>
+                    <div class="link-details">
+                        <span class="link-title">SEO-миграции и редизайн</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 10-12 ч</span>
+                            <span class="link-progress-badge" id="badge-M-12">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-13_Schema_Structured_Data.html" class="sidebar-link " data-module-id="M-13">
+                    <span class="link-icon-num">M-13</span>
+                    <div class="link-details">
+                        <span class="link-title">Schema.org deep dive</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 10-12 ч</span>
+                            <span class="link-progress-badge" id="badge-M-13">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-14_Log_File_Analysis.html" class="sidebar-link active" data-module-id="M-14">
+                    <span class="link-icon-num">M-14</span>
+                    <div class="link-details">
+                        <span class="link-title">Log file analysis</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-10 ч</span>
+                            <span class="link-progress-badge" id="badge-M-14">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-15_Server_Hosting.html" class="sidebar-link " data-module-id="M-15">
+                    <span class="link-icon-num">M-15</span>
+                    <div class="link-details">
+                        <span class="link-title">Серверная часть и hosting</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-10 ч</span>
+                            <span class="link-progress-badge" id="badge-M-15">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-16_Bing_SEO.html" class="sidebar-link " data-module-id="M-16">
+                    <span class="link-icon-num">M-16</span>
+                    <div class="link-details">
+                        <span class="link-title">Bing SEO + Webmaster Tools</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-16">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-17_CMS_специфика.html" class="sidebar-link " data-module-id="M-17">
+                    <span class="link-icon-num">M-17</span>
+                    <div class="link-details">
+                        <span class="link-title">CMS-специфика</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 10-12 ч</span>
+                            <span class="link-progress-badge" id="badge-M-17">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-18_Forecasting_Business_Case.html" class="sidebar-link " data-module-id="M-18">
+                    <span class="link-icon-num">M-18</span>
+                    <div class="link-details">
+                        <span class="link-title">Forecasting и Business Case</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-18">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-19_GA4_GTM_BigQuery.html" class="sidebar-link " data-module-id="M-19">
+                    <span class="link-icon-num">M-19</span>
+                    <div class="link-details">
+                        <span class="link-title">GA4, GTM advanced и BigQuery</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-10 ч</span>
+                            <span class="link-progress-badge" id="badge-M-19">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-20_Programmatic_SEO.html" class="sidebar-link " data-module-id="M-20">
+                    <span class="link-icon-num">M-20</span>
+                    <div class="link-details">
+                        <span class="link-title">Programmatic SEO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-20">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-21_SEO_AB_Testing.html" class="sidebar-link " data-module-id="M-21">
+                    <span class="link-icon-num">M-21</span>
+                    <div class="link-details">
+                        <span class="link-title">SEO A/B Testing</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-21">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-22_Video_SEO_YouTube.html" class="sidebar-link " data-module-id="M-22">
+                    <span class="link-icon-num">M-22</span>
+                    <div class="link-details">
+                        <span class="link-title">Video SEO + YouTube</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 7-9 ч</span>
+                            <span class="link-progress-badge" id="badge-M-22">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-23_Image_SEO_Advanced.html" class="sidebar-link " data-module-id="M-23">
+                    <span class="link-icon-num">M-23</span>
+                    <div class="link-details">
+                        <span class="link-title">Image SEO Advanced</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-23">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-24_News_SEO_Discover.html" class="sidebar-link " data-module-id="M-24">
+                    <span class="link-icon-num">M-24</span>
+                    <div class="link-details">
+                        <span class="link-title">News SEO + Discover</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-24">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-25_Accessibility_SEO.html" class="sidebar-link " data-module-id="M-25">
+                    <span class="link-icon-num">M-25</span>
+                    <div class="link-details">
+                        <span class="link-title">Accessibility SEO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-25">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-26_SaaS_SEO_Playbook.html" class="sidebar-link " data-module-id="M-26">
+                    <span class="link-icon-num">M-26</span>
+                    <div class="link-details">
+                        <span class="link-title">SaaS SEO Playbook</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-10 ч</span>
+                            <span class="link-progress-badge" id="badge-M-26">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-27_App_SEO_ASO.html" class="sidebar-link " data-module-id="M-27">
+                    <span class="link-icon-num">M-27</span>
+                    <div class="link-details">
+                        <span class="link-title">App SEO (ASO)</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-6 ч</span>
+                            <span class="link-progress-badge" id="badge-M-27">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-28_Brand_SERP.html" class="sidebar-link " data-module-id="M-28">
+                    <span class="link-icon-num">M-28</span>
+                    <div class="link-details">
+                        <span class="link-title">Brand SERP</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 4-5 ч</span>
+                            <span class="link-progress-badge" id="badge-M-28">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-29_Legal_Compliance.html" class="sidebar-link " data-module-id="M-29">
+                    <span class="link-icon-num">M-29</span>
+                    <div class="link-details">
+                        <span class="link-title">Legal & Compliance</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-6 ч</span>
+                            <span class="link-progress-badge" id="badge-M-29">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-30_SEO_Workflow_PM.html" class="sidebar-link " data-module-id="M-30">
+                    <span class="link-icon-num">M-30</span>
+                    <div class="link-details">
+                        <span class="link-title">SEO Workflow & PM</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-6 ч</span>
+                            <span class="link-progress-badge" id="badge-M-30">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-Capstone_Middle_SEO.html" class="sidebar-link " data-module-id="M-Capstone">
+                    <span class="link-icon-num">M-Capstone</span>
+                    <div class="link-details">
+                        <span class="link-title">Capstone: Middle SEO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 20-30 ч</span>
+                            <span class="link-progress-badge" id="badge-M-Capstone">0%</span>
+                        </div>
+                    </div>
+                </a>
+                <div class="nav-divider">SENIOR МОДУЛИ</div>
+            <a href="../Senior/S-01_Переход_от_специалиста_к_лидеру.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Senior</span>
+            </a>
+            <div class="nav-divider">PRACTICE МОДУЛИ</div>
+            <a href="../Practice/Junior_Practice.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Practice</span>
+            </a>
+            <div class="nav-divider">TOOLS МОДУЛИ</div>
+            <a href="../Tools/Python_Scripts.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Tools</span>
+            </a>
+            </nav>
+    <div class="sidebar-footer">
+        <button id="theme-toggle-btn" class="theme-toggle-btn" onclick="toggleTheme()">
+            <span class="theme-icon-dark">🌙 Тёмная тема</span>
+            <span class="theme-icon-light">☀️ Светлая тема Apple</span>
+        </button>
+    </div>
+    
+        </aside>
+        <div class="main-wrapper">
+                        <header class="app-header">
+                <button class="mobile-nav-toggle" id="mobile-toggle" onclick="toggleMobileSidebar()">
+                    <span></span><span></span><span></span>
+                </button>
+                <div class="header-breadcrumbs">
+                    <a href="../index.html" class="crumb-link">Главная</a> <span class="crumb-separator">/</span>
+                    <span class="crumb">Middle</span> <span class="crumb-separator">/</span>
+                    <span class="crumb active">Log file analysis</span>
+                </div>
+                
+                <div class="header-search-container">
+                    <input type="text" id="global-search" placeholder="Поиск по курсу..." autocomplete="off">
+                    <div id="search-results" class="search-results-dropdown hidden"></div>
+                </div>
+
+                <button class="theme-toggle" id="theme-toggle" onclick="toggleTheme()" aria-label="Сменить тему">
+                    <span class="theme-icon light-icon">🌙</span>
+                    <span class="theme-icon dark-icon">☀️</span>
+                </button>
+            </header>
+            <div class="content-layout">
+                <main class="reading-pane">
+                    <article class="module-content">
+                        <h1 class="main-title">Модуль M-14: Log file analysis</h1>
+
+<p><strong>Уровень:</strong> SEO Middle</p>
+<p><strong>Блок:</strong> Часть 2, Месяц 10</p>
+<p><strong>Время изучения:</strong> ~8–10 часов</p>
+
+<hr class="section-divider">
+
+<h2 id="goal" class="section-title goal-title"><span class="section-icon">🎯</span> Цель модуля</h2>
+
+<p>Освоить анализ серверных логов для SEO: понимать, как Googlebot реально взаимодействует с сайтом, оптимизировать Crawl Budget, находить orphan pages и crawl traps, диагностировать индексационные проблемы. Уметь работать с инструментами от Screaming Frog Log Analyser до Python + pandas и BigQuery для enterprise-объёмов.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-1" class="section-title"><span class="section-number">1.</span> Зачем SEO-специалисту логи</h2>
+
+<h3 class="subsection-title">Что показывает GSC и чего НЕ показывает</h3>
+
+<div class="table-container"><table><thead><tr><th>Источник данных</th><th>Что показывает</th><th>Чего НЕ показывает</th></tr></thead><tbody><tr><td><strong>GSC Coverage</strong></td><td>Какие URL индексированы</td><td>Когда и как часто Google их посещает</td></tr><tr><td><strong>GSC Crawl Stats</strong></td><td>Агрегированная статистика по дням</td><td>Какие конкретно URL и как часто</td></tr><tr><td><strong>GSC URL Inspection</strong></td><td>Статус 1 URL за раз</td><td>Не помогает для массового анализа</td></tr><tr><td><strong>GA4</strong></td><td>Поведение пользователей</td><td>Что делает Googlebot</td></tr><tr><td><strong>Crawler (Screaming Frog)</strong></td><td>Что видит сторонний crawler</td><td>Что видит именно Googlebot</td></tr><tr><td><strong>Server Logs</strong></td><td>КАЖДЫЙ запрос к серверу</td><td>— (это источник истины)</td></tr></tbody></table></div>
+
+<h3 class="subsection-title">Главное: логи = источник правды</h3>
+
+<p>Логи показывают <strong>реальное поведение Googlebot</strong> — какие URL он сканирует, сколько раз, какой статус-код получает, сколько времени тратит. Это единственный источник, из которого можно ответить на вопросы:</p>
+
+<ol class="content-list numbered-list">
+<li><strong>Crawl Budget:</strong> Сколько Google тратит на наш сайт?</li>
+<li><strong>Crawl Distribution:</strong> Какие разделы получают больше всего внимания?</li>
+<li><strong>Wasted Crawls:</strong> Какие URL Googlebot сканирует, хотя они не нужны (фасеты, дубли, 404)?</li>
+<li><strong>Orphan Pages:</strong> Какие страницы Googlebot НЕ сканирует?</li>
+<li><strong>New Page Discovery:</strong> Через сколько времени Google находит новый URL?</li>
+<li><strong>Index Bloat:</strong> Какие URL индексируются, но не приносят трафика?</li>
+<li><strong>Server Performance:</strong> Не падает ли сайт при пиках Googlebot?</li>
+
+</ol>
+<h3 class="subsection-title">Когда логи критичны для бизнеса</h3>
+
+<div class="table-container"><table><thead><tr><th>Сценарий</th><th>Зачем нужны логи</th></tr></thead><tbody><tr><td><strong>E-commerce 10K+ товаров</strong></td><td>Crawl Budget = выжить или умереть</td></tr><tr><td><strong>Enterprise 100K+ страниц</strong></td><td>Без логов невозможно управлять индексацией</td></tr><tr><td><strong>JavaScript-сайт</strong></td><td>Видит ли Googlebot контент после рендера?</td></tr><tr><td><strong>После миграции</strong></td><td>Что Google видит на новой структуре?</td></tr><tr><td><strong>Падение трафика</strong></td><td>Перестал ли Google сканировать важное?</td></tr><tr><td><strong>Многоязычный сайт</strong></td><td>Сканирует ли Google все языковые версии?</td></tr><tr><td><strong>Crawl traps</strong></td><td>Бесконечные URL от фильтров, календарей</td></tr></tbody></table></div>
+
+<hr class="section-divider">
+
+<h2 id="section-2" class="section-title"><span class="section-number">2.</span> Анатомия лог-файла</h2>
+
+<h3 class="subsection-title">Что такое лог сервера</h3>
+
+<p>Лог-файл — это построчная запись каждого HTTP-запроса к серверу. Стандартный формат: <strong>Common Log Format (CLF)</strong> или <strong>Combined Log Format</strong>.</p>
+
+<h3 class="subsection-title">Combined Log Format (стандартный nginx/Apache)</h3>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">66.249.66.1 - - [15/Mar/2026:08:23:45 +0000] "GET /blog/seo-2026 HTTP/1.1" 200 12456 "-" "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"</code></pre></div>
+
+<p><strong>Разбор:</strong></p>
+<div class="table-container"><table><thead><tr><th>Поле</th><th>Пример</th><th>Что означает</th></tr></thead><tbody><tr><td>IP</td><td>`66.249.66.1`</td><td>IP клиента (важно для verification ботов)</td></tr><tr><td>Date/Time</td><td>`[15/Mar/2026:08:23:45 +0000]`</td><td>Когда запрос пришёл</td></tr><tr><td>Method</td><td>`GET`</td><td>HTTP-метод</td></tr><tr><td>URL</td><td>`/blog/seo-2026`</td><td>Запрошенный путь</td></tr><tr><td>Protocol</td><td>`HTTP/1.1`</td><td>Версия HTTP</td></tr><tr><td>Status</td><td>`200`</td><td>Код ответа</td></tr><tr><td>Bytes</td><td>`12456`</td><td>Размер ответа в байтах</td></tr><tr><td>Referer</td><td>`-`</td><td>Откуда пришёл (для ботов обычно "-")</td></tr><tr><td>User-Agent</td><td>`Googlebot/2.1...`</td><td>Клиент</td></tr></tbody></table></div>
+
+<h3 class="subsection-title">IP-диапазоны для верификации Google ботов</h3>
+
+<p><strong>Важно:</strong> Любой может подменить User-Agent. Чтобы убедиться, что это Google, проверяйте:</p>
+<ol class="content-list numbered-list">
+<li>Reverse DNS lookup → должен указывать на googlebot.com / google.com</li>
+<li>Forward DNS lookup → должен возвращать тот же IP</li>
+
+</ol>
+<p><strong>Официальный список IP-диапазонов Google:</strong></p>
+<ul class="content-list">
+<li>`https://developers.google.com/static/search/apis/ipranges/googlebot.json`</li>
+<li>`https://developers.google.com/static/search/apis/ipranges/special-crawlers.json`</li>
+<li>`https://developers.google.com/static/search/apis/ipranges/user-triggered-fetchers.json`</li>
+
+</ul>
+<h3 class="subsection-title">Все боты Google (которые надо различать)</h3>
+
+<div class="table-container"><table><thead><tr><th>User-Agent (содержит)</th><th>Назначение</th></tr></thead><tbody><tr><td><strong>Googlebot/2.1</strong></td><td>Основной crawler</td></tr><tr><td><strong>Googlebot-Image</strong></td><td>Сканер изображений</td></tr><tr><td><strong>Googlebot-Video</strong></td><td>Сканер видео</td></tr><tr><td><strong>Googlebot-News</strong></td><td>Сканер новостей</td></tr><tr><td><strong>Mediapartners-Google</strong></td><td>AdSense</td></tr><tr><td><strong>AdsBot-Google</strong></td><td>Ads landing pages</td></tr><tr><td><strong>AdsBot-Google-Mobile</strong></td><td>Mobile Ads</td></tr><tr><td><strong>Google-Read-Aloud</strong></td><td>TTS engine</td></tr><tr><td><strong>Google-Extended</strong></td><td>AI/Bard training (новое в 2023+)</td></tr><tr><td><strong>GoogleOther</strong></td><td>Прочие задачи</td></tr></tbody></table></div>
+
+<p><strong>Главное:</strong> для SEO-анализа Crawl Budget смотрите <strong>только Googlebot/2.1</strong> (без других подвидов).</p>
+
+<h3 class="subsection-title">Mobile-First Indexing: проверка через логи</h3>
+
+<p>Google использует mobile bot для большинства сайтов. В User-Agent должно быть:</p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 ... Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)</code></pre></div>
+
+<p>Если ваш сайт сканируется преимущественно <strong>desktop</strong>-ботом — это сигнал, что Google ещё не перешёл на mobile-first индексацию (редкая ситуация в 2026).</p>
+
+<hr class="section-divider">
+
+<h2 id="section-3" class="section-title"><span class="section-number">3.</span> Получение доступа к логам</h2>
+
+<h3 class="subsection-title">Где живут логи</h3>
+
+<div class="table-container"><table><thead><tr><th>Хостинг / Окружение</th><th>Расположение</th></tr></thead><tbody><tr><td><strong>nginx (Linux)</strong></td><td>`/var/log/nginx/access.log`</td></tr><tr><td><strong>Apache (Linux)</strong></td><td>`/var/log/apache2/access.log`</td></tr><tr><td><strong>Cloudflare</strong></td><td>Logpush к S3 / GCS / Datadog / Splunk</td></tr><tr><td><strong>AWS CloudFront</strong></td><td>S3 bucket (настраивается)</td></tr><tr><td><strong>Fastly</strong></td><td>Real-Time Log Streaming</td></tr><tr><td><strong>Shopify</strong></td><td>НЕ ДОСТУПНЫ. Только через app: «Loggly Shopify»</td></tr><tr><td><strong>WordPress на shared hosting</strong></td><td>Через cPanel → Raw Access Logs</td></tr><tr><td><strong>Vercel / Netlify</strong></td><td>Через dashboard, ограниченно</td></tr><tr><td><strong>Bitrix24</strong></td><td>НЕ ДОСТУПНЫ напрямую</td></tr></tbody></table></div>
+
+<h3 class="subsection-title">Что просить у DevOps / хостинга</h3>
+
+<p><strong>Шаблон запроса:</strong></p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">Привет, мне нужны логи доступа для SEO-анализа.
+
+1. Период: последние 30 дней (минимум) или 90 дней (идеально)
+2. Формат: Combined Log Format или Apache/nginx default
+3. Объём: примерно ___ GB (зависит от трафика)
+4. Включить:
+   - Все User-Agent (без фильтрации)
+   - Все статус-коды (включая 4xx и 5xx)
+   - Все URL (без urlpath truncation)
+
+5. Доставка: S3 bucket / SFTP / прямая выгрузка по email
+6. Формат файлов: gzipped (.gz), один файл = один день
+
+Дополнительно (если возможно):
+- Логи отдельных поддоменов (cdn., api., images.)
+- Логи с CDN (Cloudflare/Fastly), если используется</code></pre></div>
+
+<h3 class="subsection-title">Объём логов: что ожидать</h3>
+
+<div class="table-container"><table><thead><tr><th>Размер сайта</th><th>Логи в день (плотность 1KB/строка)</th></tr></thead><tbody><tr><td>10K посетителей/мес</td><td>~10-30 MB</td></tr><tr><td>100K посетителей/мес</td><td>~100-300 MB</td></tr><tr><td>1M посетителей/мес</td><td>~1-3 GB</td></tr><tr><td>10M+ посетителей/мес</td><td>~10-30 GB</td></tr></tbody></table></div>
+
+<p>Для 90 дней: умножайте × 90. Для крупного сайта это десятки-сотни GB.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-4" class="section-title"><span class="section-number">4.</span> Инструменты анализа</h2>
+
+<h3 class="subsection-title">Сравнение инструментов</h3>
+
+<div class="table-container"><table><thead><tr><th>Инструмент</th><th>Цена</th><th>Размер сайта</th><th>Сложность</th><th>Глубина анализа</th></tr></thead><tbody><tr><td><strong>GoAccess</strong></td><td>Free</td><td>До 1M строк</td><td>Низкая</td><td>Базовая</td></tr><tr><td><strong>Screaming Frog Log Analyser</strong></td><td>£99/год</td><td>До 1B строк</td><td>Низкая</td><td>Хорошая</td></tr><tr><td><strong>JetOctopus</strong></td><td>$99-499/мес</td><td>До 100M URL</td><td>Средняя</td><td>Отличная</td></tr><tr><td><strong>Botify</strong></td><td>$$$$ Enterprise</td><td>Безлимит</td><td>Высокая</td><td>Профессиональная</td></tr><tr><td><strong>OnCrawl</strong></td><td>$$$$ Enterprise</td><td>Безлимит</td><td>Высокая</td><td>Профессиональная</td></tr><tr><td><strong>Lumar (Deepcrawl)</strong></td><td>$$$$ Enterprise</td><td>Безлимит</td><td>Высокая</td><td>Профессиональная</td></tr><tr><td><strong>Python + pandas</strong></td><td>Free</td><td>До 100M строк</td><td>Высокая</td><td>Безлимитная</td></tr><tr><td><strong>BigQuery + SQL</strong></td><td>$$ pay-per-query</td><td>Безлимит</td><td>Высокая</td><td>Безлимитная</td></tr><tr><td><strong>Splunk / Elastic</strong></td><td>$$$</td><td>Безлимит</td><td>Очень высокая</td><td>Универсальная</td></tr></tbody></table></div>
+
+<p><strong>Рекомендация Middle:</strong></p>
+<ul class="content-list">
+<li><strong>Старт:</strong> Screaming Frog Log Analyser (универсальный, понятный UI)</li>
+<li><strong>Расширение:</strong> Python + pandas (когда хочется кастомных метрик)</li>
+<li><strong>Enterprise:</strong> JetOctopus или Botify (для регулярного мониторинга)</li>
+
+</ul>
+<h3 class="subsection-title">Screaming Frog Log Analyser</h3>
+
+<p><strong>Что умеет:</strong></p>
+<ul class="content-list">
+<li>Импорт логов (gz, .log, .txt)</li>
+<li>Верификация Googlebot по IP</li>
+<li>Crawl Frequency по URL</li>
+<li>Status codes distribution</li>
+<li>Comparison с crawl от Screaming Frog SEO Spider</li>
+<li>Orphan pages detection</li>
+<li>Wasted crawls (на 4xx, 5xx, redirects)</li>
+
+</ul>
+<p><strong>Setup workflow:</strong></p>
+<ol class="content-list numbered-list">
+<li>Экспорт логов в .gz (один файл на день)</li>
+<li>Открыть Log File Analyser → Import → Drag&Drop файлы</li>
+<li>Settings → Project → Verify Bots (Google, Bing, etc.)</li>
+<li>Дождаться обработки</li>
+<li>Импорт crawl данных (URLs.xlsx из SEO Spider)</li>
+<li>Cross-Analysis tab → Insights</li>
+
+</ol>
+<h3 class="subsection-title">JetOctopus</h3>
+
+<p><strong>Преимущества над Screaming Frog:</strong></p>
+<ul class="content-list">
+<li>Real-time дашборд (не offline-программа)</li>
+<li>Multi-user коллаборация</li>
+<li>API для интеграции с BI</li>
+<li>Готовые reports для C-level</li>
+<li>Crawl Budget Heatmap</li>
+<li>AI-powered insights</li>
+
+</ul>
+<p><strong>Когда выбирать:</strong> регулярный мониторинг (еженедельный/ежедневный), команда 2+ человек, enterprise-сайт.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-5" class="section-title"><span class="section-number">5.</span> Ключевые метрики log analysis</h2>
+
+<h3 class="subsection-title">Метрика 1: Crawl Budget Distribution</h3>
+
+<p><strong>Что это:</strong> какой процент Googlebot-визитов попадает на разные типы страниц.</p>
+
+<p><strong>Пример здоровой распределения для e-commerce:</strong></p>
+<div class="table-container"><table><thead><tr><th>Тип страниц</th><th>% краулов</th><th>Норма</th></tr></thead><tbody><tr><td>Products</td><td>45%</td><td>40-60%</td></tr><tr><td>Categories</td><td>20%</td><td>15-25%</td></tr><tr><td>Blog/Content</td><td>15%</td><td>10-20%</td></tr><tr><td>Static (about, contact)</td><td>5%</td><td>3-7%</td></tr><tr><td>Pagination</td><td>8%</td><td>5-10%</td></tr><tr><td>Filters/Facets</td><td>3%</td><td>&lt;5%</td></tr><tr><td>404 / Redirects</td><td>&lt;2%</td><td>&lt;3%</td></tr><tr><td>Resources (CSS, JS)</td><td>2%</td><td>1-3%</td></tr></tbody></table></div>
+
+<p><strong>Сигнал проблемы:</strong> если фильтры/фасеты &gt;10%, у вас crawl trap.</p>
+
+<h3 class="subsection-title">Метрика 2: Crawl Frequency по URL</h3>
+
+<p><strong>Что это:</strong> как часто Google сканирует каждый URL.</p>
+
+<p><strong>Анализ:</strong></p>
+<ul class="content-list">
+<li>Top 100 URL по crawl-частоте → должны быть важными (главная, ключевые категории, недавно обновлённые)</li>
+<li>URL с трафиком (GSC clicks), но низким crawl rate → проблема discovery</li>
+<li>URL без трафика, но высоким crawl rate → wasted crawls</li>
+
+</ul>
+<p><strong>Целевая частота для разных типов:</strong></p>
+<div class="table-container"><table><thead><tr><th>Тип страницы</th><th>Норма (среднее интервал между visits)</th></tr></thead><tbody><tr><td>Главная</td><td>Несколько раз в день</td></tr><tr><td>Активные категории</td><td>Раз в 1-3 дня</td></tr><tr><td>Товары (с обновлениями)</td><td>Раз в 3-7 дней</td></tr><tr><td>Статичные страницы (about)</td><td>Раз в неделю</td></tr><tr><td>Старый контент без обновлений</td><td>Раз в месяц</td></tr></tbody></table></div>
+
+<h3 class="subsection-title">Метрика 3: Status Code Distribution</h3>
+
+<p><strong>Здоровое распределение для Googlebot:</strong></p>
+<div class="table-container"><table><thead><tr><th>Status</th><th>%</th><th>Норма</th></tr></thead><tbody><tr><td>200 OK</td><td>85-95%</td><td>&gt;85%</td></tr><tr><td>301 / 302</td><td>3-8%</td><td>&lt;10%</td></tr><tr><td>304 Not Modified</td><td>3-7%</td><td>3-10% (хорошо!)</td></tr><tr><td>404 / 410</td><td>&lt;2%</td><td>&lt;3%</td></tr><tr><td>5xx</td><td>&lt;0.5%</td><td>&lt;0.5%</td></tr></tbody></table></div>
+
+<p><strong>304 Not Modified</strong> — Google спрашивает «изменилась ли страница?», сервер отвечает «нет». Это <strong>экономит</strong> Crawl Budget. Если у вас много 304 — это хороший знак.</p>
+
+<h3 class="subsection-title">Метрика 4: Orphan Pages</h3>
+
+<p><strong>Что это:</strong> страницы, которые Googlebot сканирует, но которые <strong>отсутствуют</strong> в вашем sitemap/crawl.</p>
+
+<p><strong>Откуда берутся:</strong></p>
+<ul class="content-list">
+<li>Старые URL, которые Google помнит</li>
+<li>Битые внутренние ссылки на старые версии</li>
+<li>Backlinks с старых url</li>
+<li>URL из удалённых старых sitemaps</li>
+
+</ul>
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Если страница важная → добавить в sitemap, перелинковать</li>
+<li>Если устаревшая → 301 редирект на актуальную</li>
+<li>Если бесполезная → 410 Gone</li>
+
+</ol>
+<h3 class="subsection-title">Метрика 5: Crawl on 4xx/5xx</h3>
+
+<p><strong>Wasted crawls</strong> = Googlebot тратит Crawl Budget на ошибки.</p>
+
+<p><strong>Анализ:</strong></p>
+<ul class="content-list">
+<li>Топ-10 4xx URL по количеству визитов → сразу исправлять</li>
+<li>Внутренние ссылки на эти URL (источники проблемы) → искать через Screaming Frog</li>
+<li>Backlinks на эти URL → 301-редирект на живые страницы (восстановить equity)</li>
+
+</ul>
+<h3 class="subsection-title">Метрика 6: Time-to-Discovery новых URL</h3>
+
+<p><strong>Как замерить:</strong> запустите новый URL, отслеживайте логи — когда Googlebot его впервые посетит?</p>
+
+<p><strong>Норма:</strong></p>
+<ul class="content-list">
+<li>Авторитетные сайты: 1-24 часа</li>
+<li>Средние сайты: 1-7 дней</li>
+<li>Молодые сайты: 7-30 дней</li>
+
+</ul>
+<p><strong>Если медленно:</strong></p>
+<ul class="content-list">
+<li>Submit URL через GSC URL Inspection</li>
+<li>Submit через Indexing API (для job postings/events)</li>
+<li>Внутренняя перелинковка с главной/категории</li>
+<li>Sitemap update + ping в GSC</li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="section-6" class="section-title"><span class="section-number">6.</span> Анализ через Python + pandas</h2>
+
+<h3 class="subsection-title">Базовый импорт лог-файла</h3>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">PYTHON</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-python">import pandas as pd
+import re
+from datetime import datetime
+
+def parse_log_line(line):
+    """Парсит одну строку Combined Log Format."""
+    pattern = r'(\S+) \S+ \S+ \[(.+?)\] "(\S+) (\S+) (\S+)" (\d+) (\S+) "([^"]*)" "([^"]*)"'
+    match = re.match(pattern, line)
+    if not match:
+        return None
+    return {
+        'ip': match.group(1),
+        'timestamp': match.group(2),
+        'method': match.group(3),
+        'url': match.group(4),
+        'protocol': match.group(5),
+        'status': int(match.group(6)),
+        'bytes': match.group(7),
+        'referer': match.group(8),
+        'user_agent': match.group(9)
+    }
+
+def parse_log_file(filepath):
+    """Парсит весь лог-файл в DataFrame."""
+    records = []
+    with open(filepath, 'r', encoding='utf-8', errors='ignore') as f:
+        for line in f:
+            parsed = parse_log_line(line)
+            if parsed:
+                records.append(parsed)
+    df = pd.DataFrame(records)
+    df['timestamp'] = pd.to_datetime(df['timestamp'], format='%d/%b/%Y:%H:%M:%S %z')
+    df['date'] = df['timestamp'].dt.date
+    df['hour'] = df['timestamp'].dt.hour
+    df['bytes'] = pd.to_numeric(df['bytes'], errors='coerce').fillna(0).astype(int)
+    return df
+
+# Загрузка
+df = parse_log_file('access.log')
+print(f"Загружено {len(df):,} строк")</code></pre></div>
+
+<h3 class="subsection-title">Фильтрация только Googlebot</h3>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">PYTHON</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-python">def is_googlebot(user_agent):
+    """Проверяет, является ли User-Agent Googlebot."""
+    if not isinstance(user_agent, str):
+        return False
+    return 'Googlebot/2.1' in user_agent and 'Mediapartners' not in user_agent
+
+df_google = df[df['user_agent'].apply(is_googlebot)].copy()
+print(f"Googlebot visits: {len(df_google):,}")</code></pre></div>
+
+<h3 class="subsection-title">Верификация через reverse DNS</h3>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">PYTHON</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-python">import socket
+
+def verify_googlebot_ip(ip, cache={}):
+    """Проверяет, что IP действительно принадлежит Google."""
+    if ip in cache:
+        return cache[ip]
+    try:
+        hostname = socket.gethostbyaddr(ip)[0]
+        is_valid = hostname.endswith(('.googlebot.com', '.google.com'))
+        # Forward lookup для двойной проверки
+        if is_valid:
+            forward_ip = socket.gethostbyname(hostname)
+            is_valid = forward_ip == ip
+        cache[ip] = is_valid
+        return is_valid
+    except (socket.herror, socket.gaierror):
+        cache[ip] = False
+        return False
+
+# Применяем только к уникальным IP (для скорости)
+unique_ips = df_google['ip'].unique()
+verified_ips = {ip: verify_googlebot_ip(ip) for ip in unique_ips}
+df_google['verified'] = df_google['ip'].map(verified_ips)
+df_google = df_google[df_google['verified']]
+print(f"Verified Googlebot visits: {len(df_google):,}")</code></pre></div>
+
+<h3 class="subsection-title">Crawl Budget Distribution</h3>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">PYTHON</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-python">def categorize_url(url):
+    """Категоризирует URL по типу страницы."""
+    if url == '/':
+        return 'Homepage'
+    elif url.startswith('/product/') or url.startswith('/shop/'):
+        return 'Product'
+    elif url.startswith('/category/') or url.startswith('/c/'):
+        return 'Category'
+    elif url.startswith('/blog/') or url.startswith('/article/'):
+        return 'Blog'
+    elif '?' in url and ('filter=' in url or 'sort=' in url):
+        return 'Filter/Facet'
+    elif url.startswith('/page/') or '?page=' in url:
+        return 'Pagination'
+    elif url.endswith(('.css', '.js', '.png', '.jpg', '.svg', '.webp')):
+        return 'Resource'
+    elif url in ['/about', '/contact', '/privacy', '/terms']:
+        return 'Static'
+    else:
+        return 'Other'
+
+df_google['page_type'] = df_google['url'].apply(categorize_url)
+
+distribution = df_google['page_type'].value_counts(normalize=True) * 100
+print("Crawl Budget Distribution:")
+print(distribution.round(1))</code></pre></div>
+
+<h3 class="subsection-title">Wasted Crawls</h3>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">PYTHON</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-python"># Топ-30 URL с 4xx статусом
+wasted_4xx = df_google[df_google['status'].isin([404, 410, 403, 401])]
+top_wasted = wasted_4xx['url'].value_counts().head(30)
+print("Top 30 wasted crawls (4xx):")
+print(top_wasted)</code></pre></div>
+
+<h3 class="subsection-title">Orphan Pages Detection</h3>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">PYTHON</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-python"># Список URL из crawl Screaming Frog
+import pandas as pd
+crawl_df = pd.read_csv('screaming_frog_crawl.csv')
+crawled_urls = set(crawl_df['Address'].str.replace('https://example.com', '').values)
+
+# URL из логов, которых нет в crawl
+log_urls = set(df_google[df_google['status'] == 200]['url'].unique())
+orphans = log_urls - crawled_urls
+print(f"Found {len(orphans)} orphan pages")
+print("Top 20 orphans by crawl frequency:")
+orphan_counts = df_google[df_google['url'].isin(orphans)]['url'].value_counts().head(20)
+print(orphan_counts)</code></pre></div>
+
+<h3 class="subsection-title">Crawl Frequency Heatmap</h3>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">PYTHON</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-python">import matplotlib.pyplot as plt
+import seaborn as sns
+
+# Hourly crawl distribution
+hourly = df_google.groupby(['date', 'hour']).size().unstack(fill_value=0)
+plt.figure(figsize=(20, 8))
+sns.heatmap(hourly, cmap='YlOrRd', cbar_kws={'label': 'Crawls per hour'})
+plt.title('Googlebot Crawl Frequency Heatmap')
+plt.xlabel('Hour of Day')
+plt.ylabel('Date')
+plt.tight_layout()
+plt.savefig('crawl_heatmap.png', dpi=150)</code></pre></div>
+
+<hr class="section-divider">
+
+<h2 id="section-7" class="section-title"><span class="section-number">7.</span> BigQuery для enterprise-объёмов</h2>
+
+<h3 class="subsection-title">Когда логи не помещаются в pandas</h3>
+
+<p>Для сайтов с 100M+ запросов в месяц pandas начинает падать (память). Решение — BigQuery.</p>
+
+<h3 class="subsection-title">Workflow</h3>
+
+<p><strong>1. Логи → Cloud Storage (GCS)</strong></p>
+<ul class="content-list">
+<li>Cloudflare Logpush → GCS bucket</li>
+<li>AWS Athena → экспорт в Parquet → GCS</li>
+<li>Nginx → fluentd → GCS</li>
+
+</ul>
+<p><strong>2. GCS → BigQuery</strong></p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">SQL</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-sql">LOAD DATA INTO `project.logs.access_log`
+FROM FILES (
+  format = 'CSV',
+  uris = ['gs://my-logs-bucket/2026/*/*/*.log.gz']
+);</code></pre></div>
+
+<p><strong>3. Анализ в SQL</strong></p>
+
+<h3 class="subsection-title">SQL: Crawl Budget Distribution</h3>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">SQL</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-sql">SELECT
+  CASE
+    WHEN url = '/' THEN 'Homepage'
+    WHEN url LIKE '/product/%' THEN 'Product'
+    WHEN url LIKE '/category/%' THEN 'Category'
+    WHEN url LIKE '/blog/%' THEN 'Blog'
+    WHEN REGEXP_CONTAINS(url, r'(filter=|sort=)') THEN 'Filter'
+    ELSE 'Other'
+  END AS page_type,
+  COUNT(*) AS crawls,
+  ROUND(COUNT(*) * 100.0 / SUM(COUNT(*)) OVER (), 2) AS percentage
+FROM `project.logs.access_log`
+WHERE user_agent LIKE '%Googlebot/2.1%'
+  AND DATE(timestamp) BETWEEN '2026-03-01' AND '2026-03-31'
+GROUP BY page_type
+ORDER BY crawls DESC;</code></pre></div>
+
+<h3 class="subsection-title">SQL: Top wasted crawls</h3>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">SQL</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-sql">SELECT
+  url,
+  COUNT(*) AS visits,
+  STRING_AGG(DISTINCT CAST(status AS STRING)) AS status_codes
+FROM `project.logs.access_log`
+WHERE user_agent LIKE '%Googlebot/2.1%'
+  AND status IN (404, 410, 500, 503)
+  AND DATE(timestamp) BETWEEN '2026-03-01' AND '2026-03-31'
+GROUP BY url
+ORDER BY visits DESC
+LIMIT 100;</code></pre></div>
+
+<h3 class="subsection-title">SQL: Discovery time для новых URL</h3>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">SQL</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-sql">WITH new_urls AS (
+  SELECT DISTINCT url, MIN(DATE(timestamp)) AS first_publish_date
+  FROM `project.urls.sitemap_history`
+  WHERE DATE(timestamp) &gt; '2026-01-01'
+  GROUP BY url
+),
+first_crawl AS (
+  SELECT url, MIN(timestamp) AS first_crawl_time
+  FROM `project.logs.access_log`
+  WHERE user_agent LIKE '%Googlebot/2.1%'
+    AND status = 200
+  GROUP BY url
+)
+SELECT
+  n.url,
+  n.first_publish_date,
+  fc.first_crawl_time,
+  TIMESTAMP_DIFF(fc.first_crawl_time, TIMESTAMP(n.first_publish_date), HOUR) AS hours_to_discovery
+FROM new_urls n
+JOIN first_crawl fc ON n.url = fc.url
+ORDER BY hours_to_discovery DESC;</code></pre></div>
+
+<h3 class="subsection-title">Cost-сценарии BigQuery</h3>
+
+<div class="table-container"><table><thead><tr><th>Объём логов</th><th>Cost для анализа за месяц</th></tr></thead><tbody><tr><td>10 GB</td><td>~$0.05 за query</td></tr><tr><td>100 GB</td><td>~$0.50 за query</td></tr><tr><td>1 TB</td><td>~$5 за query</td></tr></tbody></table></div>
+
+<p>Используйте <strong>partitioning</strong> по дате — это режет cost в 10-30x.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-8" class="section-title"><span class="section-number">8.</span> Практический кейс: enterprise e-commerce</h2>
+
+<h3 class="subsection-title">Контекст</h3>
+
+<p><strong>Сайт:</strong> Marketplace электроники</p>
+<p><strong>Размер:</strong> 8.2M URL, 14M посетителей/мес</p>
+<p><strong>Проблема:</strong> Падение органического трафика на 22% за 3 месяца. Причина неясна.</p>
+
+<h3 class="subsection-title">Аудит логов (Неделя 1)</h3>
+
+<p>Получили 90 дней логов через Cloudflare Logpush → GCS → BigQuery. Объём: 1.4 TB.</p>
+
+<p><strong>Шаг 1: Crawl Budget Distribution</strong></p>
+
+<div class="table-container"><table><thead><tr><th>Тип страниц</th><th>% Crawl</th><th>Изменение vs 90 дней назад</th></tr></thead><tbody><tr><td>Products</td><td>32%</td><td>-14 п.п. ⚠️</td></tr><tr><td>Categories</td><td>12%</td><td>-8 п.п. ⚠️</td></tr><tr><td>Blog</td><td>8%</td><td>+1 п.п.</td></tr><tr><td>Filters/Facets</td><td><strong>38%</strong></td><td><strong>+22 п.п.</strong> 🔴</td></tr><tr><td>Static</td><td>3%</td><td>0</td></tr><tr><td>404 / 5xx</td><td>7%</td><td>+4 п.п. 🟠</td></tr></tbody></table></div>
+
+<p><strong>Insight:</strong> Фильтры съели бюджет важных страниц.</p>
+
+<p><strong>Шаг 2: Анализ filter URLs</strong></p>
+
+<p>Топ-100 filter URLs по crawl frequency:</p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">/category/laptops?color=black&amp;brand=lenovo&amp;ram=16gb&amp;sort=price&amp;page=12  — 4,580 visits
+/category/laptops?color=black&amp;brand=lenovo&amp;ram=16gb&amp;sort=price&amp;page=13  — 4,470 visits
+/category/laptops?color=black&amp;brand=lenovo&amp;ram=16gb&amp;sort=price&amp;page=14  — 4,390 visits
+... ещё тысячи похожих URL</code></pre></div>
+
+<p><strong>Проблема:</strong> недавний релиз новой системы фильтров создал миллионы комбинаций URL без noindex/canonical.</p>
+
+<p><strong>Шаг 3: Анализ 4xx wasted crawls</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">SQL</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-sql">SELECT url, COUNT(*) as visits, status
+FROM access_log
+WHERE user_agent LIKE '%Googlebot%' AND status IN (404, 410)
+GROUP BY url, status
+ORDER BY visits DESC LIMIT 50;</code></pre></div>
+
+<p>Found: 12,400 уникальных 404 URL получают 89K Googlebot-визитов в месяц.</p>
+
+<p><strong>Top источник:</strong> старые URL до миграции 2024 года — редиректы поставлены не были.</p>
+
+<p><strong>Шаг 4: Orphan pages</strong></p>
+
+<p>Cross-analysis crawl vs logs показал 4,800 orphan pages, получающих по 50+ Googlebot visits.</p>
+
+<p>Анализ: большинство — старые блог-посты, переехавшие на новый URL без редиректа.</p>
+
+<h3 class="subsection-title">План действий</h3>
+
+<p><strong>Неделя 2: Эмерженси фиксы</strong></p>
+
+<ol class="content-list numbered-list">
+<li><strong>Filters:</strong> добавили `&lt;meta robots="noindex,follow"&gt;` на комбинации из 2+ фильтров</li>
+<li><strong>404:</strong> настроили 301 redirects для топ-1000 404 URL</li>
+<li><strong>Orphans:</strong> добавили в sitemap или 301 redirects</li>
+
+</ol>
+<p><strong>Неделя 3-4: Стратегические улучшения</strong></p>
+
+<ol class="content-list numbered-list">
+<li>Запретили в robots.txt параметры sort, page (для фильтров)</li>
+<li>Внедрили rel=canonical на all filter URLs → на категорию</li>
+<li>Создали отдельные SEO-friendly URL для важных комбинаций фильтров с спросом</li>
+<li>Обновили sitemap.xml с только важными URL (8M → 2.4M)</li>
+
+</ol>
+<h3 class="subsection-title">Результаты через 90 дней</h3>
+
+<div class="table-container"><table><thead><tr><th>Метрика</th><th>До</th><th>После</th><th>Δ</th></tr></thead><tbody><tr><td>Crawl на Products</td><td>32%</td><td>52%</td><td><strong>+62%</strong></td></tr><tr><td>Crawl на Filters</td><td>38%</td><td>6%</td><td><strong>-84%</strong></td></tr><tr><td>4xx visits</td><td>89K/мес</td><td>4.2K/мес</td><td><strong>-95%</strong></td></tr><tr><td>Indexed URLs (GSC)</td><td>1.8M</td><td>1.4M</td><td>-22% (очистились мусорные)</td></tr><tr><td>Organic sessions</td><td>-22% (baseline)</td><td>+18% (vs baseline)</td><td><strong>+40 п.п.</strong></td></tr><tr><td>Revenue from organic</td><td>$720K/мес</td><td>$980K/мес</td><td><strong>+36%</strong></td></tr></tbody></table></div>
+
+<p><strong>ROI log-анализа:</strong> 280 часов работы Middle + dev = $28K. Прирост revenue в первый квартал: $780K. ROI = 2,686%.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-9" class="section-title"><span class="section-number">9.</span> Регулярный мониторинг</h2>
+
+<h3 class="subsection-title">Daily checks (автоматизация)</h3>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">PYTHON</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-python"># scripts/daily_log_check.py
+def daily_log_check():
+    """Запускается каждое утро после ротации логов."""
+    df = parse_log_file(f'/var/log/nginx/access.log.1')  # вчерашний
+    df_google = df[df['user_agent'].apply(is_googlebot)]
+
+    metrics = {
+        'total_googlebot_visits': len(df_google),
+        'pct_200': (df_google['status'] == 200).mean() * 100,
+        'pct_404': (df_google['status'].isin([404, 410])).mean() * 100,
+        'pct_5xx': (df_google['status'] &gt;= 500).mean() * 100,
+        'unique_urls': df_google['url'].nunique(),
+    }
+
+    # Алерт если что-то аномальное
+    if metrics['pct_5xx'] &gt; 1:
+        send_slack_alert(f"🚨 5xx crawl rate: {metrics['pct_5xx']:.2f}%")
+    if metrics['pct_404'] &gt; 3:
+        send_slack_alert(f"⚠️ 404 crawl rate: {metrics['pct_404']:.2f}%")
+
+    # Сохранить в DB для тренда
+    save_to_db(metrics)</code></pre></div>
+
+<h3 class="subsection-title">Weekly Looker Studio Dashboard</h3>
+
+<p>Метрики на дашборде:</p>
+<ul class="content-list">
+<li>Daily Googlebot visits (line chart)</li>
+<li>Status code distribution (stacked bar)</li>
+<li>Top 20 crawled URLs (table)</li>
+<li>Crawl Budget distribution (pie)</li>
+<li>New URLs discovered this week (count)</li>
+<li>Orphan pages count (trend)</li>
+
+</ul>
+<h3 class="subsection-title">Monthly retrospective</h3>
+
+<p>Раз в месяц:</p>
+<ol class="content-list numbered-list">
+<li>Сравнить Crawl Budget Distribution с предыдущим месяцем</li>
+<li>Identify любые сдвиги &gt;5 п.п.</li>
+<li>Cross-reference с GSC Performance: что изменилось в трафике?</li>
+<li>Сделать actionable выводы</li>
+
+</ol>
+<hr class="section-divider">
+
+<h2 id="section-10" class="section-title"><span class="section-number">10.</span> Антипаттерны</h2>
+
+<h3 class="subsection-title">❌ 1. Анализировать без верификации Googlebot</h3>
+
+<p>Проблема: 10-15% запросов с User-Agent "Googlebot" — fake (краулеры конкурентов под видом Google).</p>
+<p>Решение: всегда верифицировать через reverse+forward DNS.</p>
+
+<h3 class="subsection-title">❌ 2. Только GET-запросы</h3>
+
+<p>Проблема: пропускаете POST-запросы (важно для error tracking, форм).</p>
+<p>Решение: анализировать все методы.</p>
+
+<h3 class="subsection-title">❌ 3. Игнорировать CDN-логи</h3>
+
+<p>Проблема: если у вас Cloudflare/Fastly, server-логи показывают только cache misses.</p>
+<p>Решение: получать логи на уровне CDN.</p>
+
+<h3 class="subsection-title">❌ 4. Не вычищать сторонние боты (Bingbot, AhrefsBot, SemrushBot и др.)</h3>
+
+<p>Проблема: смешивая Googlebot и других ботов, искажаете метрики Crawl Budget.</p>
+<p>Решение: четкая сегментация по User-Agent.</p>
+
+<h3 class="subsection-title">❌ 5. Анализ &lt; 30 дней</h3>
+
+<p>Проблема: weekly volatility создаёт ложные insights.</p>
+<p>Решение: минимум 30 дней, идеально 90+.</p>
+
+<h3 class="subsection-title">❌ 6. Не учитывать timezone</h3>
+
+<p>Проблема: лог в UTC, GSC в локальной TZ → сравнения некорректны.</p>
+<p>Решение: всё приводить к одной TZ.</p>
+
+<h3 class="subsection-title">❌ 7. Action на основе одной аномалии</h3>
+
+<p>Проблема: один день с странным паттерном → большие действия → потеря трафика.</p>
+<p>Решение: подтверждать тренд минимум 7 дней.</p>
+
+<hr class="section-divider">
+
+<h2 id="glossary" class="section-title glossary-title"><span class="section-icon">📚</span> Ключевые понятия (Глоссарий)</h2>
+
+<ul class="content-list">
+<li><strong>Server Log / Access Log</strong> — построчная запись HTTP-запросов к серверу.</li>
+<li><strong>Common Log Format (CLF)</strong> — старый стандарт логов.</li>
+<li><strong>Combined Log Format</strong> — расширенный CLF с referer и user-agent. Стандарт для nginx/Apache.</li>
+<li><strong>User-Agent (UA)</strong> — строка-идентификатор клиента (браузер, бот).</li>
+<li><strong>Reverse DNS</strong> — определение hostname по IP. Используется для верификации Googlebot.</li>
+<li><strong>Crawl Budget</strong> — количество URL, которые Google готов сканировать на сайте за период.</li>
+<li><strong>Crawl Frequency</strong> — как часто Google посещает конкретный URL.</li>
+<li><strong>Crawl Distribution</strong> — процентное распределение крaвлов по типам страниц.</li>
+<li><strong>Wasted Crawls</strong> — Googlebot-визиты на бесполезные URL (404, дубли, фасеты).</li>
+<li><strong>Orphan Pages</strong> — страницы, которые Googlebot посещает, но которых нет в вашем crawl/sitemap.</li>
+<li><strong>Crawl Trap</strong> — паттерн URL, создающий бесконечное количество комбинаций.</li>
+<li><strong>304 Not Modified</strong> — экономный статус-код: «страница не изменилась».</li>
+<li><strong>Index Bloat</strong> — раздувание индекса бесполезными URL.</li>
+<li><strong>Time-to-Discovery</strong> — время от публикации до первого Googlebot-визита.</li>
+<li><strong>Mobile-First Indexing</strong> — преимущественное использование mobile-бота для индексации.</li>
+<li><strong>GoAccess / Screaming Frog Log Analyser / JetOctopus / Botify</strong> — инструменты анализа логов.</li>
+<li><strong>Logpush</strong> — сервис Cloudflare для real-time доставки логов.</li>
+<li><strong>BigQuery</strong> — Google-сервис для SQL-анализа больших объёмов данных.</li>
+<li><strong>Partitioning</strong> — разбиение таблицы по полю (обычно дате) для ускорения SQL.</li>
+<li><strong>Combined Log Format Parser</strong> — парсер строки лога в структурированный формат.</li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="checklist" class="section-title checklist-title"><span class="section-icon">✓</span> Чек-лист знаний модуля</h2>
+
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-14-63277" class="checklist-checkbox" > <span class="checklist-text">Я понимаю, что показывают и не показывают логи (vs GSC, GA4, crawler).</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-14-39767" class="checklist-checkbox" > <span class="checklist-text">Я могу распарсить Combined Log Format вручную и через Python.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-14-19052" class="checklist-checkbox" > <span class="checklist-text">Я знаю, как верифицировать Googlebot через reverse+forward DNS.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-14-60519" class="checklist-checkbox" > <span class="checklist-text">Я могу запросить у DevOps правильно структурированные логи.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-14-33166" class="checklist-checkbox" > <span class="checklist-text">Я знаю минимум 3 инструмента анализа логов и когда какой выбрать.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-14-62154" class="checklist-checkbox" > <span class="checklist-text">Я могу настроить Screaming Frog Log Analyser end-to-end.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-14-28893" class="checklist-checkbox" > <span class="checklist-text">Я могу написать Python-скрипт для парсинга и базового анализа.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-14-77625" class="checklist-checkbox" > <span class="checklist-text">Я могу написать SQL для анализа логов в BigQuery.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-14-58474" class="checklist-checkbox" > <span class="checklist-text">Я понимаю Crawl Budget Distribution и нормы для разных типов сайтов.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-14-82802" class="checklist-checkbox" > <span class="checklist-text">Я могу выявить orphan pages через cross-analysis.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-14-64792" class="checklist-checkbox" > <span class="checklist-text">Я могу найти и приоритизировать wasted crawls (404, 5xx).</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-14-27121" class="checklist-checkbox" > <span class="checklist-text">Я могу замерить Time-to-Discovery для новых URL.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-14-29498" class="checklist-checkbox" > <span class="checklist-text">Я знаю 7 антипаттернов log analysis.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-14-72165" class="checklist-checkbox" > <span class="checklist-text">Я могу настроить регулярный мониторинг (daily/weekly/monthly).</span></label></li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="questions" class="section-title questions-title"><span class="section-icon">❓</span> Контрольные вопросы</h2>
+
+<ol class="content-list numbered-list">
+<li>Чем server logs отличаются от данных GSC Crawl Stats? Что показывает только лог?</li>
+<li>Как верифицировать, что запрос действительно от Googlebot, а не fake UA?</li>
+<li>Перечислите 5 типов Googlebot и для чего каждый.</li>
+<li>Что такое 304 Not Modified и почему его много — это хорошо?</li>
+<li>Что такое crawl trap? Приведите 3 примера.</li>
+<li>Опишите алгоритм выявления orphan pages через cross-analysis с crawl.</li>
+<li>Какие 6 ключевых метрик нужно отслеживать в log analysis?</li>
+<li>Какие нормы Crawl Budget Distribution для e-commerce с 10K товаров?</li>
+<li>Чем отличается анализ через Screaming Frog Log Analyser от JetOctopus?</li>
+<li>Когда переходить с pandas на BigQuery для логов?</li>
+<li>Как замерить Time-to-Discovery для нового URL?</li>
+<li>Что делать, если 38% Crawl Budget уходит на фильтры/фасеты?</li>
+<li>Какие данные нужно запросить у DevOps для SEO-анализа?</li>
+<li>Опишите кейс: вы видите внезапное падение Googlebot-visits на 70% за 3 дня. Действия?</li>
+<li>Как обработать ситуацию, когда логи доступны только частично (CDN cache misses)?</li>
+<li>Какие 7 антипаттернов в log analysis вы знаете?</li>
+<li>Какие алерты настроить для daily мониторинга?</li>
+<li>Как BigQuery partitioning экономит cost?</li>
+<li>Как анализировать логи multi-language сайта (отдельные региональные боты)?</li>
+<li>Какие insights можно получить из логов, которые невозможно получить никак иначе?</li>
+
+</ol>
+<hr class="section-divider">
+
+<h2 id="section-11" class="section-title"><span class="section-number">11.</span> Практические задания</h2>
+
+<h3 class="subsection-title">Задание M14.1 — Setup Screaming Frog Log Analyser</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Получите логи реального сайта (свой / клиента / тестовый) за минимум 30 дней.</li>
+<li>Импортируйте в Log Analyser.</li>
+<li>Верифицируйте Googlebot.</li>
+<li>Crossanalyse с crawl от SEO Spider.</li>
+<li>Составьте отчёт с топ-5 insights.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Log Analysis Report (PDF/Google Docs).</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание M14.2 — Python-скрипт парсера</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Напишите Python-скрипт для парсинга Combined Log Format.</li>
+<li>Реализуйте:</li>
+</ol>
+<ul class="content-list">
+<li>Парсинг файла → DataFrame</li>
+<li>Верификация Googlebot</li>
+<li>Базовые метрики (Crawl Budget Distribution, Status codes)</li>
+<li>Экспорт отчёта CSV</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Протестируйте на реальных логах.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> log_parser.py + сэмпл отчёта.</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание M14.3 — Orphan Pages Analysis</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Возьмите crawl от Screaming Frog (URLs.xlsx).</li>
+<li>Возьмите логи за 30+ дней.</li>
+<li>Найдите orphan pages (есть в логах, нет в crawl).</li>
+<li>Классифицируйте: важные / устаревшие / бесполезные.</li>
+<li>План действий по каждой категории.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Orphan Pages Report.</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание M14.4 — BigQuery setup для enterprise</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Загрузите тестовые логи (1+ GB) в Cloud Storage.</li>
+<li>Создайте partitioned table в BigQuery.</li>
+<li>Напишите 5 SQL-запросов:</li>
+</ol>
+<ul class="content-list">
+<li>Crawl Budget Distribution</li>
+<li>Top wasted crawls</li>
+<li>Orphan pages detection</li>
+<li>Time-to-Discovery</li>
+<li>Daily Googlebot trend</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Создайте Looker Studio dashboard.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> ссылка на дашборд + SQL-файлы.</p>
+
+<hr class="section-divider">
+
+<h2 id="result" class="section-title result-title"><span class="section-icon">🏆</span> Результат модуля</h2>
+
+<p>Вы умеете работать с любыми объёмами логов: от 100 MB через pandas до петабайтов через BigQuery. Вы можете извлекать инсайты, недоступные ни из одного другого источника: реальный Crawl Budget, orphan pages, crawl traps, time-to-discovery. Вы знаете 4+ инструмента и понимаете, когда какой выбрать. Этот навык переводит вас из «SEO без доступа к логам» в категорию специалистов, которые видят сайт «глазами Googlebot». Особенно критично для enterprise (100K+ URL), e-commerce и после миграций.</p>
+
+                    </article>
+                    <footer class="content-footer">
+                        
+        <div class="next-module-card">
+            <span class="next-label">СЛЕДУЮЩИЙ МОДУЛЬ</span>
+            <h3 class="next-title">M-15: Серверная часть и hosting</h3>
+            <a href="M-15_Server_Hosting.html" class="btn-primary btn-next-module">Начать модуль &rarr;</a>
+        </div>
+        
+                    </footer>
+                </main>
+                <aside class="toc-pane">
+                    <div class="toc-container">
+                        <h4 class="toc-header">Содержание модуля</h4>
+                        <ul class="toc-list" id="toc-list"></ul>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </div>
+    <script src="../assets/app.js"></script>
+</body>
+</html>

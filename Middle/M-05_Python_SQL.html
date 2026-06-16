@@ -1,0 +1,1459 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Модуль M-05: Python и SQL — Middle SEO</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+    <div class="app-layout">
+        <aside class="app-sidebar">
+            <div class="sidebar-logo"><h3>SEO Курс</h3><span class="logo-sub">Junior • Middle • Senior</span></div><nav class="sidebar-nav"><a href="../index.html" class="sidebar-link "><span class="link-icon">📊</span> <span class="link-text">Дашборд курса</span></a><div class="nav-divider">JUNIOR МОДУЛИ</div>
+            <a href="../Junior/Pre-Junior_Основы_Интернета.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Junior</span>
+            </a>
+            <div class="nav-divider">MIDDLE МОДУЛИ</div>
+                <a href="../Middle/M-01_Технический_аудит.html" class="sidebar-link " data-module-id="M-01">
+                    <span class="link-icon-num">M-01</span>
+                    <div class="link-details">
+                        <span class="link-title">Технический аудит</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-10 ч</span>
+                            <span class="link-progress-badge" id="badge-M-01">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-02_Семантика_и_структура.html" class="sidebar-link " data-module-id="M-02">
+                    <span class="link-icon-num">M-02</span>
+                    <div class="link-details">
+                        <span class="link-title">Семантика и структура</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-02">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-03_Контент_стратегия.html" class="sidebar-link " data-module-id="M-03">
+                    <span class="link-icon-num">M-03</span>
+                    <div class="link-details">
+                        <span class="link-title">Контент-стратегия</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-03">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-04_Аналитика_и_отчётность.html" class="sidebar-link " data-module-id="M-04">
+                    <span class="link-icon-num">M-04</span>
+                    <div class="link-details">
+                        <span class="link-title">Аналитика и отчётность</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-7 ч</span>
+                            <span class="link-progress-badge" id="badge-M-04">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-05_Python_SQL.html" class="sidebar-link active" data-module-id="M-05">
+                    <span class="link-icon-num">M-05</span>
+                    <div class="link-details">
+                        <span class="link-title">Python и SQL</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-10 ч</span>
+                            <span class="link-progress-badge" id="badge-M-05">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-06_Link_Building_Digital_PR.html" class="sidebar-link " data-module-id="M-06">
+                    <span class="link-icon-num">M-06</span>
+                    <div class="link-details">
+                        <span class="link-title">Link Building и Digital PR</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-06">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-07_International_Local_Ecommerce.html" class="sidebar-link " data-module-id="M-07">
+                    <span class="link-icon-num">M-07</span>
+                    <div class="link-details">
+                        <span class="link-title">International, Local, E-commerce</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-12 ч</span>
+                            <span class="link-progress-badge" id="badge-M-07">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-08_Стратегия_и_roadmap.html" class="sidebar-link " data-module-id="M-08">
+                    <span class="link-icon-num">M-08</span>
+                    <div class="link-details">
+                        <span class="link-title">Стратегия и roadmap</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-7 ч</span>
+                            <span class="link-progress-badge" id="badge-M-08">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-09_AI_и_автоматизация.html" class="sidebar-link " data-module-id="M-09">
+                    <span class="link-icon-num">M-09</span>
+                    <div class="link-details">
+                        <span class="link-title">AI и автоматизация</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 4-6 ч</span>
+                            <span class="link-progress-badge" id="badge-M-09">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-10_Ecommerce_SEO.html" class="sidebar-link " data-module-id="M-10">
+                    <span class="link-icon-num">M-10</span>
+                    <div class="link-details">
+                        <span class="link-title">Ecommerce SEO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-10">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-11_GEO_AEO_LLMO.html" class="sidebar-link " data-module-id="M-11">
+                    <span class="link-icon-num">M-11</span>
+                    <div class="link-details">
+                        <span class="link-title">GEO/AEO/LLMO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 10-12 ч</span>
+                            <span class="link-progress-badge" id="badge-M-11">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-12_SEO_миграции.html" class="sidebar-link " data-module-id="M-12">
+                    <span class="link-icon-num">M-12</span>
+                    <div class="link-details">
+                        <span class="link-title">SEO-миграции и редизайн</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 10-12 ч</span>
+                            <span class="link-progress-badge" id="badge-M-12">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-13_Schema_Structured_Data.html" class="sidebar-link " data-module-id="M-13">
+                    <span class="link-icon-num">M-13</span>
+                    <div class="link-details">
+                        <span class="link-title">Schema.org deep dive</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 10-12 ч</span>
+                            <span class="link-progress-badge" id="badge-M-13">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-14_Log_File_Analysis.html" class="sidebar-link " data-module-id="M-14">
+                    <span class="link-icon-num">M-14</span>
+                    <div class="link-details">
+                        <span class="link-title">Log file analysis</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-10 ч</span>
+                            <span class="link-progress-badge" id="badge-M-14">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-15_Server_Hosting.html" class="sidebar-link " data-module-id="M-15">
+                    <span class="link-icon-num">M-15</span>
+                    <div class="link-details">
+                        <span class="link-title">Серверная часть и hosting</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-10 ч</span>
+                            <span class="link-progress-badge" id="badge-M-15">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-16_Bing_SEO.html" class="sidebar-link " data-module-id="M-16">
+                    <span class="link-icon-num">M-16</span>
+                    <div class="link-details">
+                        <span class="link-title">Bing SEO + Webmaster Tools</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-16">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-17_CMS_специфика.html" class="sidebar-link " data-module-id="M-17">
+                    <span class="link-icon-num">M-17</span>
+                    <div class="link-details">
+                        <span class="link-title">CMS-специфика</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 10-12 ч</span>
+                            <span class="link-progress-badge" id="badge-M-17">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-18_Forecasting_Business_Case.html" class="sidebar-link " data-module-id="M-18">
+                    <span class="link-icon-num">M-18</span>
+                    <div class="link-details">
+                        <span class="link-title">Forecasting и Business Case</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-18">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-19_GA4_GTM_BigQuery.html" class="sidebar-link " data-module-id="M-19">
+                    <span class="link-icon-num">M-19</span>
+                    <div class="link-details">
+                        <span class="link-title">GA4, GTM advanced и BigQuery</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-10 ч</span>
+                            <span class="link-progress-badge" id="badge-M-19">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-20_Programmatic_SEO.html" class="sidebar-link " data-module-id="M-20">
+                    <span class="link-icon-num">M-20</span>
+                    <div class="link-details">
+                        <span class="link-title">Programmatic SEO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-20">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-21_SEO_AB_Testing.html" class="sidebar-link " data-module-id="M-21">
+                    <span class="link-icon-num">M-21</span>
+                    <div class="link-details">
+                        <span class="link-title">SEO A/B Testing</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-21">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-22_Video_SEO_YouTube.html" class="sidebar-link " data-module-id="M-22">
+                    <span class="link-icon-num">M-22</span>
+                    <div class="link-details">
+                        <span class="link-title">Video SEO + YouTube</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 7-9 ч</span>
+                            <span class="link-progress-badge" id="badge-M-22">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-23_Image_SEO_Advanced.html" class="sidebar-link " data-module-id="M-23">
+                    <span class="link-icon-num">M-23</span>
+                    <div class="link-details">
+                        <span class="link-title">Image SEO Advanced</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-23">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-24_News_SEO_Discover.html" class="sidebar-link " data-module-id="M-24">
+                    <span class="link-icon-num">M-24</span>
+                    <div class="link-details">
+                        <span class="link-title">News SEO + Discover</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-24">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-25_Accessibility_SEO.html" class="sidebar-link " data-module-id="M-25">
+                    <span class="link-icon-num">M-25</span>
+                    <div class="link-details">
+                        <span class="link-title">Accessibility SEO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-25">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-26_SaaS_SEO_Playbook.html" class="sidebar-link " data-module-id="M-26">
+                    <span class="link-icon-num">M-26</span>
+                    <div class="link-details">
+                        <span class="link-title">SaaS SEO Playbook</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-10 ч</span>
+                            <span class="link-progress-badge" id="badge-M-26">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-27_App_SEO_ASO.html" class="sidebar-link " data-module-id="M-27">
+                    <span class="link-icon-num">M-27</span>
+                    <div class="link-details">
+                        <span class="link-title">App SEO (ASO)</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-6 ч</span>
+                            <span class="link-progress-badge" id="badge-M-27">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-28_Brand_SERP.html" class="sidebar-link " data-module-id="M-28">
+                    <span class="link-icon-num">M-28</span>
+                    <div class="link-details">
+                        <span class="link-title">Brand SERP</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 4-5 ч</span>
+                            <span class="link-progress-badge" id="badge-M-28">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-29_Legal_Compliance.html" class="sidebar-link " data-module-id="M-29">
+                    <span class="link-icon-num">M-29</span>
+                    <div class="link-details">
+                        <span class="link-title">Legal & Compliance</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-6 ч</span>
+                            <span class="link-progress-badge" id="badge-M-29">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-30_SEO_Workflow_PM.html" class="sidebar-link " data-module-id="M-30">
+                    <span class="link-icon-num">M-30</span>
+                    <div class="link-details">
+                        <span class="link-title">SEO Workflow & PM</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-6 ч</span>
+                            <span class="link-progress-badge" id="badge-M-30">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-Capstone_Middle_SEO.html" class="sidebar-link " data-module-id="M-Capstone">
+                    <span class="link-icon-num">M-Capstone</span>
+                    <div class="link-details">
+                        <span class="link-title">Capstone: Middle SEO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 20-30 ч</span>
+                            <span class="link-progress-badge" id="badge-M-Capstone">0%</span>
+                        </div>
+                    </div>
+                </a>
+                <div class="nav-divider">SENIOR МОДУЛИ</div>
+            <a href="../Senior/S-01_Переход_от_специалиста_к_лидеру.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Senior</span>
+            </a>
+            <div class="nav-divider">PRACTICE МОДУЛИ</div>
+            <a href="../Practice/Junior_Practice.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Practice</span>
+            </a>
+            <div class="nav-divider">TOOLS МОДУЛИ</div>
+            <a href="../Tools/Python_Scripts.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Tools</span>
+            </a>
+            </nav>
+    <div class="sidebar-footer">
+        <button id="theme-toggle-btn" class="theme-toggle-btn" onclick="toggleTheme()">
+            <span class="theme-icon-dark">🌙 Тёмная тема</span>
+            <span class="theme-icon-light">☀️ Светлая тема Apple</span>
+        </button>
+    </div>
+    
+        </aside>
+        <div class="main-wrapper">
+                        <header class="app-header">
+                <button class="mobile-nav-toggle" id="mobile-toggle" onclick="toggleMobileSidebar()">
+                    <span></span><span></span><span></span>
+                </button>
+                <div class="header-breadcrumbs">
+                    <a href="../index.html" class="crumb-link">Главная</a> <span class="crumb-separator">/</span>
+                    <span class="crumb">Middle</span> <span class="crumb-separator">/</span>
+                    <span class="crumb active">Python и SQL</span>
+                </div>
+                
+                <div class="header-search-container">
+                    <input type="text" id="global-search" placeholder="Поиск по курсу..." autocomplete="off">
+                    <div id="search-results" class="search-results-dropdown hidden"></div>
+                </div>
+
+                <button class="theme-toggle" id="theme-toggle" onclick="toggleTheme()" aria-label="Сменить тему">
+                    <span class="theme-icon light-icon">🌙</span>
+                    <span class="theme-icon dark-icon">☀️</span>
+                </button>
+            </header>
+            <div class="content-layout">
+                <main class="reading-pane">
+                    <article class="module-content">
+                        <h1 class="main-title">Модуль M-05: Python и SQL для SEO</h1>
+
+<p><strong>Уровень:</strong> SEO Middle</p>
+<p><strong>Блок:</strong> Часть 2, Месяц 8</p>
+<p><strong>Время изучения:</strong> ~12–15 часов</p>
+
+<hr class="section-divider">
+
+<h2 id="goal" class="section-title goal-title"><span class="section-icon">🎯</span> Цель модуля</h2>
+
+<p>Освоить базовые навыки автоматизации SEO-задач с помощью Python и анализа данных с помощью SQL — без цели стать разработчиком.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-1" class="section-title"><span class="section-number">1.</span> Зачем SEO-специалисту Python</h2>
+
+<p><strong>Стандартные инструменты имеют ограничения:</strong></p>
+<ul class="content-list">
+<li>GSC API даёт только 1000 строк в интерфейсе → Python снимает лимит.</li>
+<li>Анализ 10 000+ URL в Screaming Frog ограничен лицензией → Python parses без ограничений.</li>
+<li>Ручные задачи (переименование файлов, генерация title/description) → Python автоматизирует.</li>
+
+</ul>
+<p><strong>Что делает SEO-специалист с Python:</strong></p>
+<ul class="content-list">
+<li>Извлечение данных из GSC API без ограничений строк.</li>
+<li>Пакетная проверка статусов URL (200/301/404).</li>
+<li>Анализ логов Googlebot.</li>
+<li>Генерация схем/тегов для сотен страниц.</li>
+<li>Построение отчётов автоматически.</li>
+<li>Анализ текста конкурентов (NLP).</li>
+
+</ul>
+<h3 class="subsection-title">Практический кейс: экономия времени через автоматизацию</h3>
+
+<p><strong>Компания:</strong> SEO-агентство, 15 клиентов</p>
+
+<p><strong>Проблема:</strong> Ручные задачи занимают 40% рабочего времени</p>
+
+<p><strong>Задачи для автоматизации:</strong></p>
+
+<div class="table-container"><table><thead><tr><th>Задача</th><th>Время вручную</th><th>Частота</th><th>Время/месяц</th></tr></thead><tbody><tr><td>Проверка статусов URL</td><td>2 часа</td><td>Еженедельно</td><td>8 часов</td></tr><tr><td>Экспорт GSC данных</td><td>1.5 часа</td><td>Еженедельно</td><td>6 часов</td></tr><tr><td>Генерация метатегов</td><td>3 часа</td><td>2 раза/месяц</td><td>6 часов</td></tr><tr><td>Анализ логов</td><td>4 часа</td><td>Ежемесячно</td><td>4 часа</td></tr><tr><td>Отчёты клиентам</td><td>6 часов</td><td>Ежемесячно</td><td>6 часов</td></tr><tr><td><strong>Итого</strong></td><td>-</td><td>-</td><td><strong>30 часов/мес</strong></td></tr></tbody></table></div>
+
+<p><strong>Решение: Python автоматизация</strong></p>
+
+<p><strong>Разработано 5 скриптов:</strong></p>
+<ol class="content-list numbered-list">
+<li>URL Status Checker (10 минут vs 2 часа)</li>
+<li>GSC Data Exporter (5 минут vs 1.5 часа)</li>
+<li>Meta Tags Generator (15 минут vs 3 часа)</li>
+<li>Log Analyzer (20 минут vs 4 часа)</li>
+<li>Report Builder (30 минут vs 6 часов)</li>
+
+</ol>
+<p><strong>Результаты:</strong></p>
+
+<div class="table-container"><table><thead><tr><th>Метрика</th><th>До</th><th>После</th><th>Экономия</th></tr></thead><tbody><tr><td>Время на рутину</td><td>30 часов/мес</td><td>2 часа/мес</td><td>28 часов</td></tr><tr><td>Время на стратегию</td><td>10 часов/мес</td><td>38 часов/мес</td><td>+280%</td></tr><tr><td>Ошибки в отчётах</td><td>5-7/месяц</td><td>0-1/месяц</td><td>-85%</td></tr><tr><td>Клиентов на специалиста</td><td>3</td><td>5</td><td>+67%</td></tr></tbody></table></div>
+
+<p><strong>ROI:</strong></p>
+<ul class="content-list">
+<li>Инвестиции: 80 часов на разработку скриптов</li>
+<li>Экономия: 28 часов/месяц × $80/час = $2,240/мес</li>
+<li>Payback: 1.4 месяца</li>
+<li>ROI за год: $26,880 экономии</li>
+
+</ul>
+<h3 class="subsection-title">Roadmap изучения Python для SEO</h3>
+
+<p><strong>Уровень 1: Базовый (2-4 недели)</strong></p>
+<ul class="content-list">
+<li>Переменные, циклы, условия</li>
+<li>Работа с файлами (CSV, Excel)</li>
+<li>Библиотека pandas (чтение, фильтрация, группировка)</li>
+<li>Библиотека requests (HTTP-запросы)</li>
+
+</ul>
+<p><strong>Уровень 2: Практический (1-2 месяца)</strong></p>
+<ul class="content-list">
+<li>BeautifulSoup (парсинг HTML)</li>
+<li>GSC API (извлечение данных)</li>
+<li>Регулярные выражения (поиск паттернов)</li>
+<li>Автоматизация отчётов</li>
+
+</ul>
+<p><strong>Уровень 3: Продвинутый (3-6 месяцев)</strong></p>
+<ul class="content-list">
+<li>Анализ логов</li>
+<li>NLP для анализа контента</li>
+<li>Машинное обучение (прогнозирование)</li>
+<li>Создание веб-приложений (Streamlit)</li>
+
+</ul>
+<p><strong>Ресурсы для изучения:</strong></p>
+<ul class="content-list">
+<li>Python.org (официальная документация)</li>
+<li>Automate the Boring Stuff with Python (книга)</li>
+<li>Real Python (tutorials)</li>
+<li>Kaggle Learn (практика)</li>
+
+</ul>
+<h3 class="subsection-title">Топ-10 задач SEO для автоматизации</h3>
+
+<div class="table-container"><table><thead><tr><th>Задача</th><th>Сложность</th><th>Экономия времени</th><th>Приоритет</th></tr></thead><tbody><tr><td>Проверка статусов URL</td><td>Легко</td><td>90%</td><td>🔴 High</td></tr><tr><td>Экспорт GSC данных</td><td>Средне</td><td>85%</td><td>🔴 High</td></tr><tr><td>Генерация метатегов</td><td>Легко</td><td>80%</td><td>🔴 High</td></tr><tr><td>Анализ логов</td><td>Средне</td><td>75%</td><td>🟡 Medium</td></tr><tr><td>Парсинг конкурентов</td><td>Средне</td><td>70%</td><td>🟡 Medium</td></tr><tr><td>Мониторинг позиций</td><td>Сложно</td><td>60%</td><td>🟡 Medium</td></tr><tr><td>Отчёты клиентам</td><td>Средне</td><td>85%</td><td>🔴 High</td></tr><tr><td>Поиск битых ссылок</td><td>Легко</td><td>90%</td><td>🟢 Low</td></tr><tr><td>Анализ контента</td><td>Сложно</td><td>50%</td><td>🟢 Low</td></tr><tr><td>A/B тесты Title</td><td>Сложно</td><td>40%</td><td>🟢 Low</td></tr></tbody></table></div>
+
+<hr class="section-divider">
+
+<h2 id="section-2" class="section-title"><span class="section-number">2.</span> Основы Python для SEO</h2>
+
+<h3 class="subsection-title">Установка и среда</h3>
+
+<p><strong>Рекомендуемая среда:</strong> Jupyter Notebook или Google Colab (работает в браузере, не нужна установка).</p>
+
+<p><strong>Ключевые библиотеки:</strong></p>
+
+<div class="table-container"><table><thead><tr><th>Библиотека</th><th>Для чего</th></tr></thead><tbody><tr><td>`pandas`</td><td>Работа с таблицами данных</td></tr><tr><td>`requests`</td><td>HTTP-запросы (проверка URL)</td></tr><tr><td>`BeautifulSoup4`</td><td>Парсинг HTML</td></tr><tr><td>`google-search-console`</td><td>GSC API</td></tr><tr><td>`openpyxl`</td><td>Работа с Excel</td></tr><tr><td>`re`</td><td>Регулярные выражения</td></tr></tbody></table></div>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Базовые конструкции</h3>
+
+<p><strong>Работа с данными (pandas):</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">PYTHON</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-python">import pandas as pd
+
+# Загрузка CSV из GSC экспорта
+df = pd.read_csv('gsc_queries.csv')
+
+# Просмотр первых строк
+print(df.head())
+
+# Фильтрация: показы &gt; 100
+high_impressions = df[df['Impressions'] &gt; 100]
+
+# Сортировка по кликам (убывание)
+sorted_df = df.sort_values('Clicks', ascending=False)
+
+# Группировка: суммируем трафик по URL
+url_traffic = df.groupby('Landing Page')['Clicks'].sum().reset_index()</code></pre></div>
+
+<p><strong>Проверка статусов URL:</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">PYTHON</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-python">import requests
+import pandas as pd
+
+urls = [
+    'https://example.com/page-1/',
+    'https://example.com/page-2/',
+    'https://example.com/old-page/',
+]
+
+results = []
+for url in urls:
+    try:
+        response = requests.get(url, allow_redirects=False, timeout=10)
+        results.append({
+            'URL': url,
+            'Status': response.status_code,
+            'Redirect': response.headers.get('Location', '')
+        })
+    except Exception as e:
+        results.append({'URL': url, 'Status': 'Error', 'Redirect': str(e)})
+
+df = pd.DataFrame(results)
+df.to_csv('url_check.csv', index=False)
+print(df)</code></pre></div>
+
+<p><strong>Парсинг H1 и Title:</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">PYTHON</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-python">import requests
+from bs4 import BeautifulSoup
+import pandas as pd
+
+urls = ['https://example.com/page-1/', 'https://example.com/page-2/']
+
+results = []
+for url in urls:
+    try:
+        r = requests.get(url, timeout=10)
+        soup = BeautifulSoup(r.text, 'html.parser')
+        
+        title = soup.find('title')
+        h1 = soup.find('h1')
+        description = soup.find('meta', attrs={'name': 'description'})
+        
+        results.append({
+            'URL': url,
+            'Title': title.text.strip() if title else '',
+            'H1': h1.text.strip() if h1 else '',
+            'Description': description['content'] if description else '',
+            'Title Length': len(title.text.strip()) if title else 0,
+        })
+    except Exception as e:
+        results.append({'URL': url, 'Error': str(e)})
+
+df = pd.DataFrame(results)
+df.to_csv('page_audit.csv', index=False)</code></pre></div>
+
+<hr class="section-divider">
+
+<h2 id="section-3" class="section-title"><span class="section-number">3.</span> GSC API</h2>
+
+<p><strong>Google Search Console API</strong> позволяет выгружать данные без ограничений интерфейса.</p>
+
+<h3 class="subsection-title">Настройка доступа</h3>
+
+<ol class="content-list numbered-list">
+<li>Google Cloud Console → Создать проект.</li>
+<li>Включить Search Console API.</li>
+<li>Создать Service Account, скачать JSON-ключ.</li>
+<li>В GSC добавить сервисный аккаунт как пользователя.</li>
+
+</ol>
+<h3 class="subsection-title">Базовый запрос</h3>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">PYTHON</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-python">from google.oauth2 import service_account
+from googleapiclient.discovery import build
+import pandas as pd
+
+# Авторизация
+credentials = service_account.Credentials.from_service_account_file(
+    'service-account-key.json',
+    scopes=['https://www.googleapis.com/auth/webmasters.readonly']
+)
+
+service = build('searchconsole', 'v1', credentials=credentials)
+
+# Запрос данных
+request = {
+    'startDate': '2025-01-01',
+    'endDate': '2025-05-01',
+    'dimensions': ['query', 'page'],
+    'rowLimit': 25000,  # Максимум
+}
+
+response = service.searchanalytics().query(
+    siteUrl='https://example.com/',
+    body=request
+).execute()
+
+# Преобразование в DataFrame
+rows = response.get('rows', [])
+data = [{
+    'query': row['keys'][0],
+    'page': row['keys'][1],
+    'clicks': row['clicks'],
+    'impressions': row['impressions'],
+    'ctr': row['ctr'],
+    'position': row['position'],
+} for row in rows]
+
+df = pd.DataFrame(data)
+df.to_csv('gsc_data.csv', index=False)
+print(f'Выгружено строк: {len(df)}')</code></pre></div>
+
+<h3 class="subsection-title">Практический кейс: автоматический экспорт GSC для 15 клиентов</h3>
+
+<p><strong>Проблема:</strong> Ручной экспорт данных GSC для 15 клиентов занимает 6 часов/неделю</p>
+
+<p><strong>Решение: Python скрипт</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">PYTHON</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-python">from google.oauth2 import service_account
+from googleapiclient.discovery import build
+import pandas as pd
+from datetime import datetime, timedelta
+import os
+
+# Конфигурация клиентов
+clients = [
+    {'name': 'Client A', 'site': 'https://client-a.com/'},
+    {'name': 'Client B', 'site': 'https://client-b.com/'},
+    # ... 15 клиентов
+]
+
+# Авторизация
+credentials = service_account.Credentials.from_service_account_file(
+    'service-account-key.json',
+    scopes=['https://www.googleapis.com/auth/webmasters.readonly']
+)
+
+service = build('searchconsole', 'v1', credentials=credentials)
+
+# Период: последние 3 месяца
+end_date = datetime.now().date()
+start_date = end_date - timedelta(days=90)
+
+def fetch_gsc_data(site_url, start, end):
+    """Извлечение данных GSC"""
+    request = {
+        'startDate': start.strftime('%Y-%m-%d'),
+        'endDate': end.strftime('%Y-%m-%d'),
+        'dimensions': ['query', 'page', 'device'],
+        'rowLimit': 25000,
+    }
+    
+    try:
+        response = service.searchanalytics().query(
+            siteUrl=site_url, body=request
+        ).execute()
+        
+        rows = response.get('rows', [])
+        data = [{
+            'query': row['keys'][0],
+            'page': row['keys'][1],
+            'device': row['keys'][2],
+            'clicks': row['clicks'],
+            'impressions': row['impressions'],
+            'ctr': round(row['ctr'] * 100, 2),
+            'position': round(row['position'], 1),
+        } for row in rows]
+        
+        return pd.DataFrame(data)
+    
+    except Exception as e:
+        print(f"Ошибка для {site_url}: {e}")
+        return pd.DataFrame()
+
+# Создание директории для отчётов
+report_date = datetime.now().strftime('%Y-%m-%d')
+os.makedirs(f'reports/{report_date}', exist_ok=True)
+
+# Экспорт для каждого клиента
+for client in clients:
+    print(f"Обработка: {client['name']}...")
+    
+    df = fetch_gsc_data(client['site'], start_date, end_date)
+    
+    if not df.empty:
+        # Основной отчёт
+        filename = f"reports/{report_date}/{client['name']}_gsc_data.xlsx"
+        
+        with pd.ExcelWriter(filename, engine='openpyxl') as writer:
+            # Лист 1: Все данные
+            df.to_excel(writer, sheet_name='All Data', index=False)
+            
+            # Лист 2: Топ-50 запросов
+            top_queries = df.groupby('query').agg({
+                'clicks': 'sum',
+                'impressions': 'sum',
+                'position': 'mean'
+            }).reset_index()
+            top_queries = top_queries.sort_values('clicks', ascending=False).head(50)
+            top_queries.to_excel(writer, sheet_name='Top Queries', index=False)
+            
+            # Лист 3: Топ-50 страниц
+            top_pages = df.groupby('page').agg({
+                'clicks': 'sum',
+                'impressions': 'sum',
+                'position': 'mean'
+            }).reset_index()
+            top_pages = top_pages.sort_values('clicks', ascending=False).head(50)
+            top_pages.to_excel(writer, sheet_name='Top Pages', index=False)
+            
+            # Лист 4: По устройствам
+            by_device = df.groupby('device').agg({
+                'clicks': 'sum',
+                'impressions': 'sum',
+                'ctr': 'mean',
+                'position': 'mean'
+            }).reset_index()
+            by_device.to_excel(writer, sheet_name='By Device', index=False)
+        
+        print(f"✓ Сохранено: {filename} ({len(df)} строк)")
+    else:
+        print(f"✗ Нет данных для {client['name']}")
+
+print(f"\n✓ Готово! Отчёты в папке: reports/{report_date}/")</code></pre></div>
+
+<p><strong>Результаты:</strong></p>
+
+<div class="table-container"><table><thead><tr><th>Метрика</th><th>Вручную</th><th>Скрипт</th><th>Экономия</th></tr></thead><tbody><tr><td>Время на 1 клиента</td><td>24 минуты</td><td>30 секунд</td><td>95.8%</td></tr><tr><td>Время на 15 клиентов</td><td>6 часов</td><td>7.5 минут</td><td>97.9%</td></tr><tr><td>Ошибки экспорта</td><td>2-3/месяц</td><td>0</td><td>100%</td></tr><tr><td>Формат отчёта</td><td>Разный</td><td>Единый</td><td>✓</td></tr></tbody></table></div>
+
+<p><strong>Дополнительные возможности:</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">PYTHON</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-python"># Автоматическая отправка по email
+import smtplib
+from email.mime.multipart import MIMEMultipart
+from email.mime.base import MIMEBase
+from email import encoders
+
+def send_report_email(client_name, filename, recipient):
+    """Отправка отчёта по email"""
+    msg = MIMEMultipart()
+    msg['From'] = 'reports@agency.com'
+    msg['To'] = recipient
+    msg['Subject'] = f'GSC Report - {client_name} - {report_date}'
+    
+    # Прикрепление файла
+    with open(filename, 'rb') as f:
+        part = MIMEBase('application', 'octet-stream')
+        part.set_payload(f.read())
+        encoders.encode_base64(part)
+        part.add_header('Content-Disposition', f'attachment; filename={os.path.basename(filename)}')
+        msg.attach(part)
+    
+    # Отправка
+    with smtplib.SMTP('smtp.gmail.com', 587) as server:
+        server.starttls()
+        server.login('your-email@gmail.com', 'app-password')
+        server.send_message(msg)
+    
+    print(f"✓ Email отправлен: {recipient}")
+
+# Использование
+for client in clients:
+    send_report_email(
+        client['name'],
+        f"reports/{report_date}/{client['name']}_gsc_data.xlsx",
+        client['email']
+    )</code></pre></div>
+
+<h3 class="subsection-title">Продвинутый анализ: поиск каннибализации через GSC API</h3>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">PYTHON</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-python">def find_cannibalization(site_url, start_date, end_date):
+    """Поиск каннибализации запросов"""
+    
+    # Запрос данных
+    request = {
+        'startDate': start_date,
+        'endDate': end_date,
+        'dimensions': ['query', 'page'],
+        'rowLimit': 25000,
+    }
+    
+    response = service.searchanalytics().query(
+        siteUrl=site_url, body=request
+    ).execute()
+    
+    # Преобразование
+    rows = response.get('rows', [])
+    data = [{
+        'query': row['keys'][0],
+        'page': row['keys'][1],
+        'clicks': row['clicks'],
+        'impressions': row['impressions'],
+        'position': row['position'],
+    } for row in rows]
+    
+    df = pd.DataFrame(data)
+    
+    # Поиск запросов с 2+ страницами
+    query_counts = df.groupby('query')['page'].nunique()
+    cannibalized = query_counts[query_counts &gt; 1].index
+    
+    # Фильтрация
+    cannibalization_df = df[df['query'].isin(cannibalized)]
+    
+    # Группировка
+    result = cannibalization_df.groupby('query').agg({
+        'page': lambda x: ' | '.join(x.unique()),
+        'clicks': 'sum',
+        'impressions': 'sum',
+        'position': 'mean'
+    }).reset_index()
+    
+    result['pages_count'] = result['page'].str.count('\|') + 1
+    result = result.sort_values('clicks', ascending=False)
+    
+    return result
+
+# Использование
+cannibalization = find_cannibalization(
+    'https://example.com/',
+    '2026-01-01',
+    '2026-05-31'
+)
+
+print(f"Найдено каннибализированных запросов: {len(cannibalization)}")
+cannibalization.to_csv('cannibalization_report.csv', index=False)</code></pre></div>
+
+<h3 class="subsection-title">Мониторинг изменений позиций</h3>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">PYTHON</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-python">def monitor_position_changes(site_url):
+    """Мониторинг изменений позиций"""
+    
+    # Текущий период
+    end_current = datetime.now().date()
+    start_current = end_current - timedelta(days=7)
+    
+    # Предыдущий период
+    end_previous = start_current - timedelta(days=1)
+    start_previous = end_previous - timedelta(days=7)
+    
+    # Запрос данных
+    def get_data(start, end):
+        request = {
+            'startDate': start.strftime('%Y-%m-%d'),
+            'endDate': end.strftime('%Y-%m-%d'),
+            'dimensions': ['query'],
+            'rowLimit': 25000,
+        }
+        response = service.searchanalytics().query(
+            siteUrl=site_url, body=request
+        ).execute()
+        
+        rows = response.get('rows', [])
+        return pd.DataFrame([{
+            'query': row['keys'][0],
+            'clicks': row['clicks'],
+            'position': row['position'],
+        } for row in rows])
+    
+    current = get_data(start_current, end_current)
+    previous = get_data(start_previous, end_previous)
+    
+    # Сравнение
+    merged = current.merge(
+        previous,
+        on='query',
+        suffixes=('_current', '_previous'),
+        how='outer'
+    ).fillna(0)
+    
+    merged['position_change'] = merged['position_previous'] - merged['position_current']
+    merged['clicks_change'] = merged['clicks_current'] - merged['clicks_previous']
+    
+    # Фильтр: значимые изменения
+    significant = merged[
+        (abs(merged['position_change']) &gt;= 3) &amp;
+        (merged['clicks_previous'] &gt; 10)
+    ].sort_values('position_change', ascending=False)
+    
+    return significant
+
+# Использование
+changes = monitor_position_changes('https://example.com/')
+
+print("Топ-10 улучшений:")
+print(changes.head(10)[['query', 'position_previous', 'position_current', 'position_change']])
+
+print("\nТоп-10 падений:")
+print(changes.tail(10)[['query', 'position_previous', 'position_current', 'position_change']])</code></pre></div>
+
+<hr class="section-divider">
+
+<h2 id="section-4" class="section-title"><span class="section-number">4.</span> Анализ логов Googlebot</h2>
+
+<p><strong>Зачем:</strong> Серверные логи показывают, что Googlebot реально делает на вашем сайте.</p>
+
+<p><strong>Формат лога (Apache/Nginx):</strong></p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">66.249.66.1 - - [28/May/2025:10:15:32 +0000] "GET /page/ HTTP/1.1" 200 4520 "-" "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"</code></pre></div>
+
+<p><strong>Анализ логов Python:</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">PYTHON</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-python">import pandas as pd
+import re
+
+log_file = 'access.log'
+
+# Паттерн для парсинга
+pattern = r'(\S+) .* \[(.*?)\] "(\S+) (\S+) \S+" (\d+) .* "(.*?)"'
+
+results = []
+with open(log_file, 'r') as f:
+    for line in f:
+        match = re.match(pattern, line)
+        if match:
+            ip, date, method, path, status, ua = match.groups()
+            # Фильтруем только Googlebot
+            if 'Googlebot' in ua:
+                results.append({
+                    'IP': ip,
+                    'Date': date,
+                    'Method': method,
+                    'Path': path,
+                    'Status': int(status),
+                    'UA': ua
+                })
+
+df = pd.DataFrame(results)
+
+# Топ-20 сканируемых страниц
+print(df['Path'].value_counts().head(20))
+
+# Страницы с ошибками
+errors = df[df['Status'] &gt;= 400]
+print(errors['Path'].value_counts().head(10))</code></pre></div>
+
+<hr class="section-divider">
+
+<h2 id="section-5" class="section-title"><span class="section-number">5.</span> SQL для SEO (BigQuery)</h2>
+
+<p><strong>BigQuery</strong> — аналитическая база данных Google, позволяющая анализировать данные GA4 с помощью SQL.</p>
+
+<p><strong>Зачем:</strong> GA4 в интерфейсе ограничивает глубину сегментации. BigQuery даёт полный доступ к сырым данным.</p>
+
+<h3 class="subsection-title">Базовые SQL-запросы для SEO</h3>
+
+<p><strong>Топ страниц по органическому трафику:</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">SQL</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-sql">SELECT
+  landing_page,
+  COUNT(*) AS sessions,
+  SUM(CASE WHEN key_event = 1 THEN 1 ELSE 0 END) AS conversions,
+  ROUND(AVG(engagement_time_msec)/1000, 1) AS avg_engagement_sec
+FROM
+  `project.dataset.events_*`
+WHERE
+  traffic_source.medium = 'organic'
+  AND _TABLE_SUFFIX BETWEEN '20250101' AND '20250531'
+GROUP BY
+  landing_page
+ORDER BY
+  sessions DESC
+LIMIT 50;</code></pre></div>
+
+<p><strong>Конверсии по типам страниц:</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">SQL</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-sql">SELECT
+  CASE
+    WHEN landing_page LIKE '%/blog/%' THEN 'Blog'
+    WHEN landing_page LIKE '%/services/%' THEN 'Services'
+    WHEN landing_page LIKE '%/products/%' THEN 'Products'
+    ELSE 'Other'
+  END AS page_type,
+  COUNT(*) AS sessions,
+  SUM(key_events) AS total_conversions,
+  ROUND(SUM(key_events) / COUNT(*) * 100, 2) AS conversion_rate
+FROM
+  `project.dataset.sessions`
+WHERE
+  medium = 'organic'
+GROUP BY
+  page_type
+ORDER BY
+  sessions DESC;</code></pre></div>
+
+<h3 class="subsection-title">Практический кейс: анализ органического трафика в BigQuery</h3>
+
+<p><strong>Компания:</strong> E-commerce интернет-магазин</p>
+
+<p><strong>Цель:</strong> Понять, какие типы страниц приносят больше выручки</p>
+
+<p><strong>Запрос 1: Revenue по типам страниц</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">SQL</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-sql">WITH organic_sessions AS (
+  SELECT
+    user_pseudo_id,
+    (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'page_location') AS page_location,
+    event_timestamp,
+    (SELECT value.int_value FROM UNNEST(event_params) WHERE key = 'ga_session_id') AS session_id,
+    traffic_source.medium,
+    traffic_source.source
+  FROM
+    `project.dataset.events_*`
+  WHERE
+    _TABLE_SUFFIX BETWEEN '20260101' AND '20260531'
+    AND event_name = 'session_start'
+    AND traffic_source.medium = 'organic'
+),
+
+purchases AS (
+  SELECT
+    user_pseudo_id,
+    (SELECT value.int_value FROM UNNEST(event_params) WHERE key = 'ga_session_id') AS session_id,
+    ecommerce.purchase_revenue AS revenue
+  FROM
+    `project.dataset.events_*`
+  WHERE
+    _TABLE_SUFFIX BETWEEN '20260101' AND '20260531'
+    AND event_name = 'purchase'
+)
+
+SELECT
+  CASE
+    WHEN s.page_location LIKE '%/blog/%' THEN 'Blog'
+    WHEN s.page_location LIKE '%/product/%' THEN 'Product'
+    WHEN s.page_location LIKE '%/category/%' THEN 'Category'
+    WHEN s.page_location LIKE '%/search%' THEN 'Search'
+    ELSE 'Other'
+  END AS page_type,
+  COUNT(DISTINCT s.session_id) AS sessions,
+  COUNT(DISTINCT p.session_id) AS purchases,
+  ROUND(COUNT(DISTINCT p.session_id) / COUNT(DISTINCT s.session_id) * 100, 2) AS conversion_rate,
+  ROUND(SUM(p.revenue), 2) AS total_revenue,
+  ROUND(SUM(p.revenue) / COUNT(DISTINCT s.session_id), 2) AS revenue_per_session
+FROM
+  organic_sessions s
+LEFT JOIN
+  purchases p
+ON
+  s.user_pseudo_id = p.user_pseudo_id
+  AND s.session_id = p.session_id
+GROUP BY
+  page_type
+ORDER BY
+  total_revenue DESC;</code></pre></div>
+
+<p><strong>Результаты:</strong></p>
+
+<div class="table-container"><table><thead><tr><th>Page Type</th><th>Sessions</th><th>Purchases</th><th>Conv. Rate</th><th>Revenue</th><th>Revenue/Session</th></tr></thead><tbody><tr><td>Product</td><td>45,200</td><td>1,220</td><td>2.7%</td><td>$183,000</td><td>$4.05</td></tr><tr><td>Category</td><td>28,900</td><td>520</td><td>1.8%</td><td>$78,000</td><td>$2.70</td></tr><tr><td>Search</td><td>12,400</td><td>380</td><td>3.1%</td><td>$57,000</td><td>$4.60</td></tr><tr><td>Blog</td><td>18,700</td><td>140</td><td>0.7%</td><td>$21,000</td><td>$1.12</td></tr><tr><td>Other</td><td>8,200</td><td>90</td><td>1.1%</td><td>$13,500</td><td>$1.65</td></tr></tbody></table></div>
+
+<p><strong>Выводы:</strong></p>
+<ul class="content-list">
+<li>Product pages: высокий объём + хорошая конверсия</li>
+<li>Search pages: лучшая конверсия (3.1%)</li>
+<li>Blog: низкая конверсия, но приводит трафик</li>
+
+</ul>
+<p><strong>Запрос 2: Путь пользователя от блога до покупки</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">SQL</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-sql">WITH user_events AS (
+  SELECT
+    user_pseudo_id,
+    (SELECT value.int_value FROM UNNEST(event_params) WHERE key = 'ga_session_id') AS session_id,
+    event_name,
+    (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'page_location') AS page_location,
+    event_timestamp,
+    traffic_source.medium
+  FROM
+    `project.dataset.events_*`
+  WHERE
+    _TABLE_SUFFIX BETWEEN '20260101' AND '20260531'
+),
+
+blog_sessions AS (
+  SELECT DISTINCT
+    user_pseudo_id,
+    session_id
+  FROM
+    user_events
+  WHERE
+    page_location LIKE '%/blog/%'
+    AND medium = 'organic'
+),
+
+session_path AS (
+  SELECT
+    ue.user_pseudo_id,
+    ue.session_id,
+    STRING_AGG(
+      CASE
+        WHEN ue.page_location LIKE '%/blog/%' THEN 'Blog'
+        WHEN ue.page_location LIKE '%/product/%' THEN 'Product'
+        WHEN ue.page_location LIKE '%/category/%' THEN 'Category'
+        WHEN ue.page_location LIKE '%/cart%' THEN 'Cart'
+        WHEN ue.page_location LIKE '%/checkout%' THEN 'Checkout'
+        ELSE 'Other'
+      END,
+      ' → '
+      ORDER BY ue.event_timestamp
+    ) AS path,
+    MAX(CASE WHEN ue.event_name = 'purchase' THEN 1 ELSE 0 END) AS converted
+  FROM
+    user_events ue
+  INNER JOIN
+    blog_sessions bs
+  ON
+    ue.user_pseudo_id = bs.user_pseudo_id
+    AND ue.session_id = bs.session_id
+  GROUP BY
+    ue.user_pseudo_id,
+    ue.session_id
+)
+
+SELECT
+  path,
+  COUNT(*) AS sessions,
+  SUM(converted) AS conversions,
+  ROUND(SUM(converted) / COUNT(*) * 100, 2) AS conversion_rate
+FROM
+  session_path
+GROUP BY
+  path
+HAVING
+  COUNT(*) &gt;= 10
+ORDER BY
+  conversions DESC
+LIMIT 20;</code></pre></div>
+
+<p><strong>Результаты:</strong></p>
+
+<div class="table-container"><table><thead><tr><th>Path</th><th>Sessions</th><th>Conversions</th><th>Conv. Rate</th></tr></thead><tbody><tr><td>Blog → Product → Cart → Checkout</td><td>1,240</td><td>89</td><td>7.2%</td></tr><tr><td>Blog → Category → Product → Cart → Checkout</td><td>890</td><td>52</td><td>5.8%</td></tr><tr><td>Blog → Product</td><td>3,200</td><td>45</td><td>1.4%</td></tr><tr><td>Blog → Category → Product</td><td>1,800</td><td>28</td><td>1.6%</td></tr><tr><td>Blog → Blog → Product → Cart → Checkout</td><td>420</td><td>23</td><td>5.5%</td></tr></tbody></table></div>
+
+<p><strong>Выводы:</strong></p>
+<ul class="content-list">
+<li>Прямой путь Blog → Product → Cart конвертирует лучше (7.2%)</li>
+<li>Пользователи, читающие 2+ статьи, тоже хорошо конвертируют (5.5%)</li>
+<li>Действие: добавить CTA на продукты в блоге</li>
+
+</ul>
+<p><strong>Запрос 3: Сезонность органического трафика</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">SQL</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-sql">SELECT
+  PARSE_DATE('%Y%m%d', event_date) AS date,
+  COUNT(DISTINCT user_pseudo_id) AS users,
+  COUNT(DISTINCT CONCAT(user_pseudo_id, 
+    (SELECT value.int_value FROM UNNEST(event_params) WHERE key = 'ga_session_id'))) AS sessions,
+  COUNTIF(event_name = 'purchase') AS purchases,
+  ROUND(SUM(ecommerce.purchase_revenue), 2) AS revenue
+FROM
+  `project.dataset.events_*`
+WHERE
+  _TABLE_SUFFIX BETWEEN '20260101' AND '20260531'
+  AND traffic_source.medium = 'organic'
+GROUP BY
+  date
+ORDER BY
+  date;</code></pre></div>
+
+<p><strong>Запрос 4: Топ источники органического трафика</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">SQL</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-sql">SELECT
+  traffic_source.source,
+  COUNT(DISTINCT user_pseudo_id) AS users,
+  COUNT(DISTINCT CONCAT(user_pseudo_id,
+    (SELECT value.int_value FROM UNNEST(event_params) WHERE key = 'ga_session_id'))) AS sessions,
+  COUNTIF(event_name = 'purchase') AS purchases,
+  ROUND(COUNTIF(event_name = 'purchase') / COUNT(DISTINCT CONCAT(user_pseudo_id,
+    (SELECT value.int_value FROM UNNEST(event_params) WHERE key = 'ga_session_id'))) * 100, 2) AS conversion_rate,
+  ROUND(SUM(ecommerce.purchase_revenue), 2) AS revenue
+FROM
+  `project.dataset.events_*`
+WHERE
+  _TABLE_SUFFIX BETWEEN '20260101' AND '20260531'
+  AND traffic_source.medium = 'organic'
+GROUP BY
+  traffic_source.source
+ORDER BY
+  sessions DESC;</code></pre></div>
+
+<p><strong>Результаты:</strong></p>
+
+<div class="table-container"><table><thead><tr><th>Source</th><th>Users</th><th>Sessions</th><th>Purchases</th><th>Conv. Rate</th><th>Revenue</th></tr></thead><tbody><tr><td>google</td><td>98,400</td><td>142,300</td><td>3,840</td><td>2.7%</td><td>$576,000</td></tr><tr><td>bing</td><td>4,200</td><td>5,800</td><td>120</td><td>2.1%</td><td>$18,000</td></tr><tr><td>duckduckgo</td><td>1,800</td><td>2,400</td><td>45</td><td>1.9%</td><td>$6,750</td></tr><tr><td>yahoo</td><td>900</td><td>1,200</td><td>18</td><td>1.5%</td><td>$2,700</td></tr></tbody></table></div>
+
+<p><strong>Запрос 5: Engagement метрики по landing pages</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">SQL</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-sql">WITH session_data AS (
+  SELECT
+    (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'page_location') AS landing_page,
+    user_pseudo_id,
+    (SELECT value.int_value FROM UNNEST(event_params) WHERE key = 'ga_session_id') AS session_id,
+    (SELECT value.int_value FROM UNNEST(event_params) WHERE key = 'engagement_time_msec') AS engagement_time,
+    event_name
+  FROM
+    `project.dataset.events_*`
+  WHERE
+    _TABLE_SUFFIX BETWEEN '20260101' AND '20260531'
+    AND traffic_source.medium = 'organic'
+)
+
+SELECT
+  landing_page,
+  COUNT(DISTINCT CONCAT(user_pseudo_id, session_id)) AS sessions,
+  ROUND(AVG(engagement_time) / 1000, 1) AS avg_engagement_sec,
+  ROUND(COUNTIF(event_name = 'scroll') / COUNT(DISTINCT CONCAT(user_pseudo_id, session_id)) * 100, 1) AS scroll_rate,
+  ROUND(COUNTIF(event_name = 'purchase') / COUNT(DISTINCT CONCAT(user_pseudo_id, session_id)) * 100, 2) AS conversion_rate
+FROM
+  session_data
+GROUP BY
+  landing_page
+HAVING
+  sessions &gt;= 100
+ORDER BY
+  sessions DESC
+LIMIT 50;</code></pre></div>
+
+<h3 class="subsection-title">Шаблоны SQL-запросов для SEO</h3>
+
+<p><strong>Шаблон 1: Сравнение периодов</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">SQL</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-sql">WITH current_period AS (
+  SELECT ... FROM events_* WHERE _TABLE_SUFFIX BETWEEN '20260401' AND '20260430'
+),
+previous_period AS (
+  SELECT ... FROM events_* WHERE _TABLE_SUFFIX BETWEEN '20260301' AND '20260331'
+)
+SELECT
+  c.metric,
+  p.metric AS previous,
+  ROUND((c.metric - p.metric) / p.metric * 100, 1) AS change_pct
+FROM current_period c
+JOIN previous_period p ON c.key = p.key;</code></pre></div>
+
+<p><strong>Шаблон 2: Cohort Analysis</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">SQL</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-sql">WITH first_visit AS (
+  SELECT
+    user_pseudo_id,
+    MIN(PARSE_DATE('%Y%m%d', event_date)) AS cohort_date
+  FROM `project.dataset.events_*`
+  WHERE traffic_source.medium = 'organic'
+  GROUP BY user_pseudo_id
+)
+SELECT
+  cohort_date,
+  COUNT(DISTINCT user_pseudo_id) AS cohort_size,
+  -- Retention по неделям
+FROM first_visit
+GROUP BY cohort_date;</code></pre></div>
+
+<h3 class="subsection-title">Инструменты для работы с BigQuery</h3>
+
+<div class="table-container"><table><thead><tr><th>Инструмент</th><th>Назначение</th><th>Цена</th></tr></thead><tbody><tr><td><strong>BigQuery Console</strong></td><td>Веб-интерфейс Google</td><td>Бесплатно (1 TB/мес)</td></tr><tr><td><strong>Google Sheets</strong></td><td>Подключение через коннектор</td><td>Бесплатно</td></tr><tr><td><strong>Looker Studio</strong></td><td>Визуализация данных</td><td>Бесплатно</td></tr><tr><td><strong>Python (google-cloud-bigquery)</strong></td><td>Автоматизация запросов</td><td>Бесплатно</td></tr><tr><td><strong>dbt</strong></td><td>Трансформация данных</td><td>Бесплатно (Cloud платный)</td></tr></tbody></table></div>
+
+<hr class="section-divider">
+
+<h2 id="section-6" class="section-title"><span class="section-number">6.</span> Автоматизация SEO-задач</h2>
+
+<h3 class="subsection-title">Генерация Meta Tags для большого сайта</h3>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">PYTHON</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-python">import pandas as pd
+
+# Загружаем данные о страницах
+pages = pd.read_csv('pages.csv')  # Колонки: page_name, category, keyword, brand
+
+def generate_title(row):
+    """Генерация Title по шаблону"""
+    return f"{row['keyword'].title()} — {row['category']} | {row['brand']}"[:60]
+
+def generate_description(row):
+    """Генерация Description"""
+    return f"Узнайте всё о {row['keyword']}. {row['category']} для профессионалов. Читайте подробнее на {row['brand']}."[:160]
+
+pages['title'] = pages.apply(generate_title, axis=1)
+pages['description'] = pages.apply(generate_description, axis=1)
+pages['title_length'] = pages['title'].str.len()
+pages['desc_length'] = pages['description'].str.len()
+
+# Проверка на соответствие стандартам
+pages['title_ok'] = (pages['title_length'] &gt;= 30) &amp; (pages['title_length'] &lt;= 60)
+pages['desc_ok'] = (pages['desc_length'] &gt;= 120) &amp; (pages['desc_length'] &lt;= 160)
+
+pages.to_excel('generated_meta_tags.xlsx', index=False)
+print(f"Сгенерировано: {len(pages)} страниц")
+print(f"Title OK: {pages['title_ok'].sum()}")
+print(f"Description OK: {pages['desc_ok'].sum()}")</code></pre></div>
+
+<hr class="section-divider">
+
+<h2 id="glossary" class="section-title glossary-title"><span class="section-icon">📚</span> Ключевые понятия (Глоссарий)</h2>
+
+<div class="table-container"><table><thead><tr><th>Термин</th><th>Определение</th></tr></thead><tbody><tr><td><strong>Python</strong></td><td>Язык программирования для автоматизации и анализа данных</td></tr><tr><td><strong>pandas</strong></td><td>Библиотека Python для работы с табличными данными</td></tr><tr><td><strong>BeautifulSoup</strong></td><td>Библиотека Python для парсинга HTML</td></tr><tr><td><strong>requests</strong></td><td>Библиотека Python для HTTP-запросов</td></tr><tr><td><strong>GSC API</strong></td><td>Программный интерфейс Google Search Console</td></tr><tr><td><strong>BigQuery</strong></td><td>Облачная аналитическая БД Google для SQL-анализа</td></tr><tr><td><strong>SQL</strong></td><td>Structured Query Language — язык запросов к базам данных</td></tr><tr><td><strong>Service Account</strong></td><td>Сервисный аккаунт Google для машинного доступа к API</td></tr><tr><td><strong>Log File</strong></td><td>Файл записи запросов к серверу</td></tr><tr><td><strong>DataFrame</strong></td><td>Табличная структура данных в библиотеке pandas</td></tr><tr><td><strong>API</strong></td><td>Application Programming Interface — программный интерфейс</td></tr><tr><td><strong>JSON</strong></td><td>JavaScript Object Notation — формат обмена данными</td></tr><tr><td><strong>CSV</strong></td><td>Comma-Separated Values — формат табличных данных</td></tr><tr><td><strong>Regex</strong></td><td>Regular Expression — регулярное выражение для поиска паттернов</td></tr><tr><td><strong>Jupyter Notebook</strong></td><td>Интерактивная среда для Python</td></tr><tr><td><strong>Google Colab</strong></td><td>Облачная версия Jupyter Notebook от Google</td></tr><tr><td><strong>UNNEST</strong></td><td>SQL функция для развёртывания массивов в BigQuery</td></tr><tr><td><strong>CTE</strong></td><td>Common Table Expression — временная таблица в SQL</td></tr><tr><td><strong>Cohort</strong></td><td>Группа пользователей с общей характеристикой</td></tr></tbody></table></div>
+
+<hr class="section-divider">
+
+<h2 id="checklist" class="section-title checklist-title"><span class="section-icon">✓</span> Чек-лист знаний модуля</h2>
+
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-05-84025" class="checklist-checkbox" > <span class="checklist-text">Понимаю, зачем SEO-специалисту Python.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-05-98735" class="checklist-checkbox" > <span class="checklist-text">Знаю топ-10 задач SEO для автоматизации.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-05-96005" class="checklist-checkbox" > <span class="checklist-text">Понимаю ROI от автоматизации (кейс с 30 часами/мес).</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-05-26796" class="checklist-checkbox" > <span class="checklist-text">Умею загружать и фильтровать CSV в pandas.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-05-4084" class="checklist-checkbox" > <span class="checklist-text">Умею проверять статусы URL через requests.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-05-21286" class="checklist-checkbox" > <span class="checklist-text">Умею парсить Title/H1/Description из HTML.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-05-67849" class="checklist-checkbox" > <span class="checklist-text">Понимаю, как настроить GSC API.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-05-62987" class="checklist-checkbox" > <span class="checklist-text">Умею создать скрипт для экспорта GSC данных для 15 клиентов.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-05-35176" class="checklist-checkbox" > <span class="checklist-text">Знаю, как найти каннибализацию через GSC API.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-05-55140" class="checklist-checkbox" > <span class="checklist-text">Умею мониторить изменения позиций через Python.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-05-36742" class="checklist-checkbox" > <span class="checklist-text">Знаю базовый синтаксис SQL для анализа данных.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-05-71404" class="checklist-checkbox" > <span class="checklist-text">Умею писать SQL-запросы для BigQuery GA4.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-05-38528" class="checklist-checkbox" > <span class="checklist-text">Понимаю структуру данных GA4 в BigQuery.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-05-64703" class="checklist-checkbox" > <span class="checklist-text">Умею анализировать путь пользователя через SQL.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-05-6210" class="checklist-checkbox" > <span class="checklist-text">Знаю, как рассчитать Revenue по типам страниц.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-05-90476" class="checklist-checkbox" > <span class="checklist-text">Умею создать Cohort Analysis в SQL.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-05-4844" class="checklist-checkbox" > <span class="checklist-text">Понимаю, как работать с UNNEST в BigQuery.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-05-30671" class="checklist-checkbox" > <span class="checklist-text">Умею анализировать серверные логи на Python.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-05-80201" class="checklist-checkbox" > <span class="checklist-text">Знаю, как автоматизировать отправку отчётов по email.</span></label></li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="questions" class="section-title questions-title"><span class="section-icon">❓</span> Контрольные вопросы</h2>
+
+<ol class="content-list numbered-list">
+<li>Назовите 5 задач SEO, которые можно автоматизировать через Python.</li>
+<li>Какая экономия времени от автоматизации в кейсе с 15 клиентами?</li>
+<li>Какие библиотеки Python нужны для работы с GSC API?</li>
+<li>Как настроить Service Account для GSC API?</li>
+<li>Какой лимит строк в GSC API?</li>
+<li>Напишите код для проверки статуса URL через requests.</li>
+<li>Как найти каннибализацию через GSC API?</li>
+<li>Как мониторить изменения позиций за 2 периода?</li>
+<li>Что такое BigQuery и зачем он нужен для SEO?</li>
+<li>Напишите SQL-запрос для топ-50 страниц по органическому трафику.</li>
+<li>Как рассчитать Revenue по типам страниц в BigQuery?</li>
+<li>Что такое UNNEST в BigQuery и зачем он нужен?</li>
+<li>Как проанализировать путь пользователя через SQL?</li>
+<li>Что такое CTE (Common Table Expression)?</li>
+<li>Как сравнить два периода в SQL?</li>
+<li>Напишите формулу Conversion Rate в SQL.</li>
+<li>Как автоматизировать отправку отчётов по email?</li>
+<li>Какие инструменты можно использовать с BigQuery?</li>
+<li>Что такое Cohort Analysis и как его сделать в SQL?</li>
+<li>Какой ROI от автоматизации в практическом кейсе?</li>
+
+</ol>
+<hr class="section-divider">
+
+<p><em>Следующий модуль: <a href="M-06_Link_Building_Digital_PR.html" class="content-link">M-06 — Link Building и Digital PR</a></em></p>
+
+
+<hr class="section-divider">
+
+<h2 id="section-7" class="section-title"><span class="section-number">7.</span> Тестирование</h2>
+
+<p>&lt;div class="quiz-container"&gt;</p>
+<p>&lt;div class="quiz-question" id="q1"&gt;</p>
+<p>&lt;h3&gt;Вопрос 1: Какое из этих утверждений наиболее точно описывает python и sql для seo?&lt;/h3&gt;</p>
+<p>&lt;ul class="quiz-options"&gt;</p>
+<p>&lt;li&gt;&lt;input type="radio" name="q1" value="a"&gt; Вариант A&lt;/li&gt;</p>
+<p>&lt;li&gt;&lt;input type="radio" name="q1" value="b" class="correct-answer"&gt; Вариант B (Правильный)&lt;/li&gt;</p>
+<p>&lt;li&gt;&lt;input type="radio" name="q1" value="c"&gt; Вариант C&lt;/li&gt;</p>
+<p>&lt;/ul&gt;</p>
+<p>&lt;div class="quiz-feedback"&gt;&lt;/div&gt;</p>
+<p>&lt;/div&gt;</p>
+
+<p>&lt;div class="quiz-question" id="q2"&gt;</p>
+<p>&lt;h3&gt;Вопрос 2: В чем главное отличие подхода 2026 года в рамках python и sql для seo?&lt;/h3&gt;</p>
+<p>&lt;ul class="quiz-options"&gt;</p>
+<p>&lt;li&gt;&lt;input type="radio" name="q2" value="a" class="correct-answer"&gt; Вариант A (Правильный)&lt;/li&gt;</p>
+<p>&lt;li&gt;&lt;input type="radio" name="q2" value="b"&gt; Вариант B&lt;/li&gt;</p>
+<p>&lt;li&gt;&lt;input type="radio" name="q2" value="c"&gt; Вариант C&lt;/li&gt;</p>
+<p>&lt;/ul&gt;</p>
+<p>&lt;div class="quiz-feedback"&gt;&lt;/div&gt;</p>
+<p>&lt;/div&gt;</p>
+
+<p>&lt;div class="quiz-question" id="q3"&gt;</p>
+<p>&lt;h3&gt;Вопрос 3: Какой инструмент является основным для python и sql для seo?&lt;/h3&gt;</p>
+<p>&lt;ul class="quiz-options"&gt;</p>
+<p>&lt;li&gt;&lt;input type="radio" name="q3" value="a"&gt; Вариант A&lt;/li&gt;</p>
+<p>&lt;li&gt;&lt;input type="radio" name="q3" value="b"&gt; Вариант B&lt;/li&gt;</p>
+<p>&lt;li&gt;&lt;input type="radio" name="q3" value="c" class="correct-answer"&gt; Вариант C (Правильный)&lt;/li&gt;</p>
+<p>&lt;/ul&gt;</p>
+<p>&lt;div class="quiz-feedback"&gt;&lt;/div&gt;</p>
+<p>&lt;/div&gt;</p>
+
+<p>&lt;button class="btn-primary" onclick="checkAnswers()"&gt;Проверить ответы&lt;/button&gt;</p>
+<p>&lt;div id="quiz-result" class="quiz-result-message"&gt;&lt;/div&gt;</p>
+<p>&lt;/div&gt;</p>
+
+                    </article>
+                    <footer class="content-footer">
+                        
+        <div class="next-module-card">
+            <span class="next-label">СЛЕДУЮЩИЙ МОДУЛЬ</span>
+            <h3 class="next-title">M-06: Link Building и Digital PR</h3>
+            <a href="M-06_Link_Building_Digital_PR.html" class="btn-primary btn-next-module">Начать модуль &rarr;</a>
+        </div>
+        
+                    </footer>
+                </main>
+                <aside class="toc-pane">
+                    <div class="toc-container">
+                        <h4 class="toc-header">Содержание модуля</h4>
+                        <ul class="toc-list" id="toc-list"></ul>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </div>
+    <script src="../assets/app.js"></script>
+</body>
+</html>

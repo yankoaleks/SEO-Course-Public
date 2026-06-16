@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Панель обучения SEO Junior — Интерактивный Справочник</title>
+    <meta name="description" content="Главная панель обучения курса SEO Junior. Начните обучение прямо сейчас: 8 подробных модулей теории с интерактивным отслеживанием прогресса.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-layout">
+        <aside class="app-sidebar">
+            <div class="sidebar-logo"><h3>Junior SEO Курс</h3><span class="logo-sub">8 Модулей теории</span></div><nav class="sidebar-nav"><a href="index.html" class="sidebar-link active"><span class="link-icon">📊</span> <span class="link-text">Дашборд курса</span></a><div class="nav-divider">МОДУЛИ</div>
+        <a href="J-01_Как_работает_поиск.html" class="sidebar-link " data-module-id="J-01">
+            <span class="link-icon-num">J-01</span>
+            <div class="link-details">
+                <span class="link-title">Как работает поиск</span>
+                <div class="link-meta">
+                    <span class="link-time">⏱️ 6-8 ч</span>
+                    <span class="link-progress-badge" id="badge-J-01">0%</span>
+                </div>
+            </div>
+        </a>
+        
+        <a href="J-02_Базовая_терминология.html" class="sidebar-link " data-module-id="J-02">
+            <span class="link-icon-num">J-02</span>
+            <div class="link-details">
+                <span class="link-title">Базовая терминология</span>
+                <div class="link-meta">
+                    <span class="link-time">⏱️ 4-5 ч</span>
+                    <span class="link-progress-badge" id="badge-J-02">0%</span>
+                </div>
+            </div>
+        </a>
+        
+        <a href="J-03_Search_Intent.html" class="sidebar-link " data-module-id="J-03">
+            <span class="link-icon-num">J-03</span>
+            <div class="link-details">
+                <span class="link-title">Search Intent</span>
+                <div class="link-meta">
+                    <span class="link-time">⏱️ 4-5 ч</span>
+                    <span class="link-progress-badge" id="badge-J-03">0%</span>
+                </div>
+            </div>
+        </a>
+        
+        <a href="J-04_EEAT.html" class="sidebar-link " data-module-id="J-04">
+            <span class="link-icon-num">J-04</span>
+            <div class="link-details">
+                <span class="link-title">E-E-A-T базово</span>
+                <div class="link-meta">
+                    <span class="link-time">⏱️ 4-5 ч</span>
+                    <span class="link-progress-badge" id="badge-J-04">0%</span>
+                </div>
+            </div>
+        </a>
+        
+        <a href="J-05_On_Page_SEO.html" class="sidebar-link " data-module-id="J-05">
+            <span class="link-icon-num">J-05</span>
+            <div class="link-details">
+                <span class="link-title">On-Page SEO</span>
+                <div class="link-meta">
+                    <span class="link-time">⏱️ 5-6 ч</span>
+                    <span class="link-progress-badge" id="badge-J-05">0%</span>
+                </div>
+            </div>
+        </a>
+        
+        <a href="J-06_HTML_CSS_для_SEO.html" class="sidebar-link " data-module-id="J-06">
+            <span class="link-icon-num">J-06</span>
+            <div class="link-details">
+                <span class="link-title">HTML/CSS для SEO</span>
+                <div class="link-meta">
+                    <span class="link-time">⏱️ 6-8 ч</span>
+                    <span class="link-progress-badge" id="badge-J-06">0%</span>
+                </div>
+            </div>
+        </a>
+        
+        <a href="J-07_Аналитика_SEO.html" class="sidebar-link " data-module-id="J-07">
+            <span class="link-icon-num">J-07</span>
+            <div class="link-details">
+                <span class="link-title">Аналитика SEO</span>
+                <div class="link-meta">
+                    <span class="link-time">⏱️ 5-6 ч</span>
+                    <span class="link-progress-badge" id="badge-J-07">0%</span>
+                </div>
+            </div>
+        </a>
+        
+        <a href="J-08_Link_Building.html" class="sidebar-link " data-module-id="J-08">
+            <span class="link-icon-num">J-08</span>
+            <div class="link-details">
+                <span class="link-title">Базовый Link Building</span>
+                <div class="link-meta">
+                    <span class="link-time">⏱️ 5-6 ч</span>
+                    <span class="link-progress-badge" id="badge-J-08">0%</span>
+                </div>
+            </div>
+        </a>
+        </nav>
+    <div class="sidebar-footer">
+        <button id="theme-toggle-btn" class="theme-toggle-btn" onclick="toggleTheme()">
+            <span class="theme-icon-dark">🌙 Тёмная Slate</span>
+            <span class="theme-icon-light">☀️ Светлая Sand</span>
+        </button>
+        <div class="course-author">
+            <div class="author-avatar">SEO</div>
+            <div class="author-info">
+                <span class="author-name">Junior SEO</span>
+                <span class="author-role">Справочник</span>
+            </div>
+        </div>
+    </div>
+    
+        </aside>
+
+        <div class="main-wrapper">
+            <header class="app-header">
+                <button class="mobile-nav-toggle" id="mobile-toggle" onclick="toggleMobileSidebar()">
+                    <span></span><span></span><span></span>
+                </button>
+                <div class="header-breadcrumbs">
+                    <span class="crumb">Главная</span>
+                    <span class="crumb-separator">&rarr;</span>
+                    <span class="crumb active">Дашборд курса</span>
+                </div>
+                <div class="header-progress-container index-progress-container">
+                    <span class="progress-label">Общий прогресс курса:</span>
+                    <div class="progress-track">
+                        <div class="progress-fill" id="course-top-progress" style="width: 0%"></div>
+                    </div>
+                    <span class="progress-percent" id="course-top-percent">0%</span>
+                </div>
+            </header>
+
+            <main class="dashboard-scroll-pane">
+                
+    <div class="dashboard-container">
+        <div class="dashboard-hero">
+            <div class="hero-left">
+                <span class="hero-tag">ОБУЧАЮЩИЙ ПОРТАЛ</span>
+                <h1 class="hero-title">SEO Junior: Теоретический фундамент</h1>
+                <p class="hero-subtitle">Систематизированное руководство по технической оптимизации, E-E-A-T, Search Intent и внутренней аналитике. 8 учебных модулей для быстрого погружения в профессию.</p>
+            </div>
+            <div class="hero-right">
+                <div class="overall-progress-circle-container">
+                    <div class="overall-progress-circle">
+                        <svg viewBox="0 0 36 36" class="circular-chart">
+                            <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                            <path class="circle" id="overall-chart-fill" stroke-dasharray="0, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                        </svg>
+                        <div class="circle-text">
+                            <span class="percent" id="overall-chart-percent">0%</span>
+                            <span class="label">Курс пройден</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="dashboard-sections-grid">
+            <div class="dashboard-main-col">
+                <h2 class="dash-section-title">Программа обучения (Junior)</h2>
+                <div class="dashboard-modules-grid">
+                    
+        <div class="module-dashboard-card" data-module-id="J-01">
+            <div class="card-header">
+                <span class="card-mod-num">J-01</span>
+                <span class="card-mod-time">⏱️ 6-8 ч</span>
+            </div>
+            <h3 class="card-mod-title">Как работает поиск</h3>
+            <div class="card-progress-bar-container">
+                <div class="card-progress-bar">
+                    <div class="card-progress-fill" id="card-progress-fill-J-01" style="width: 0%"></div>
+                </div>
+                <span class="card-progress-text" id="card-progress-text-J-01">0% пройдено</span>
+            </div>
+            <a href="J-01_Как_работает_поиск.html" class="btn-secondary btn-card-learn">Изучать модуль</a>
+        </div>
+        
+        <div class="module-dashboard-card" data-module-id="J-02">
+            <div class="card-header">
+                <span class="card-mod-num">J-02</span>
+                <span class="card-mod-time">⏱️ 4-5 ч</span>
+            </div>
+            <h3 class="card-mod-title">Базовая терминология</h3>
+            <div class="card-progress-bar-container">
+                <div class="card-progress-bar">
+                    <div class="card-progress-fill" id="card-progress-fill-J-02" style="width: 0%"></div>
+                </div>
+                <span class="card-progress-text" id="card-progress-text-J-02">0% пройдено</span>
+            </div>
+            <a href="J-02_Базовая_терминология.html" class="btn-secondary btn-card-learn">Изучать модуль</a>
+        </div>
+        
+        <div class="module-dashboard-card" data-module-id="J-03">
+            <div class="card-header">
+                <span class="card-mod-num">J-03</span>
+                <span class="card-mod-time">⏱️ 4-5 ч</span>
+            </div>
+            <h3 class="card-mod-title">Search Intent</h3>
+            <div class="card-progress-bar-container">
+                <div class="card-progress-bar">
+                    <div class="card-progress-fill" id="card-progress-fill-J-03" style="width: 0%"></div>
+                </div>
+                <span class="card-progress-text" id="card-progress-text-J-03">0% пройдено</span>
+            </div>
+            <a href="J-03_Search_Intent.html" class="btn-secondary btn-card-learn">Изучать модуль</a>
+        </div>
+        
+        <div class="module-dashboard-card" data-module-id="J-04">
+            <div class="card-header">
+                <span class="card-mod-num">J-04</span>
+                <span class="card-mod-time">⏱️ 4-5 ч</span>
+            </div>
+            <h3 class="card-mod-title">E-E-A-T базово</h3>
+            <div class="card-progress-bar-container">
+                <div class="card-progress-bar">
+                    <div class="card-progress-fill" id="card-progress-fill-J-04" style="width: 0%"></div>
+                </div>
+                <span class="card-progress-text" id="card-progress-text-J-04">0% пройдено</span>
+            </div>
+            <a href="J-04_EEAT.html" class="btn-secondary btn-card-learn">Изучать модуль</a>
+        </div>
+        
+        <div class="module-dashboard-card" data-module-id="J-05">
+            <div class="card-header">
+                <span class="card-mod-num">J-05</span>
+                <span class="card-mod-time">⏱️ 5-6 ч</span>
+            </div>
+            <h3 class="card-mod-title">On-Page SEO</h3>
+            <div class="card-progress-bar-container">
+                <div class="card-progress-bar">
+                    <div class="card-progress-fill" id="card-progress-fill-J-05" style="width: 0%"></div>
+                </div>
+                <span class="card-progress-text" id="card-progress-text-J-05">0% пройдено</span>
+            </div>
+            <a href="J-05_On_Page_SEO.html" class="btn-secondary btn-card-learn">Изучать модуль</a>
+        </div>
+        
+        <div class="module-dashboard-card" data-module-id="J-06">
+            <div class="card-header">
+                <span class="card-mod-num">J-06</span>
+                <span class="card-mod-time">⏱️ 6-8 ч</span>
+            </div>
+            <h3 class="card-mod-title">HTML/CSS для SEO</h3>
+            <div class="card-progress-bar-container">
+                <div class="card-progress-bar">
+                    <div class="card-progress-fill" id="card-progress-fill-J-06" style="width: 0%"></div>
+                </div>
+                <span class="card-progress-text" id="card-progress-text-J-06">0% пройдено</span>
+            </div>
+            <a href="J-06_HTML_CSS_для_SEO.html" class="btn-secondary btn-card-learn">Изучать модуль</a>
+        </div>
+        
+        <div class="module-dashboard-card" data-module-id="J-07">
+            <div class="card-header">
+                <span class="card-mod-num">J-07</span>
+                <span class="card-mod-time">⏱️ 5-6 ч</span>
+            </div>
+            <h3 class="card-mod-title">Аналитика SEO</h3>
+            <div class="card-progress-bar-container">
+                <div class="card-progress-bar">
+                    <div class="card-progress-fill" id="card-progress-fill-J-07" style="width: 0%"></div>
+                </div>
+                <span class="card-progress-text" id="card-progress-text-J-07">0% пройдено</span>
+            </div>
+            <a href="J-07_Аналитика_SEO.html" class="btn-secondary btn-card-learn">Изучать модуль</a>
+        </div>
+        
+        <div class="module-dashboard-card" data-module-id="J-08">
+            <div class="card-header">
+                <span class="card-mod-num">J-08</span>
+                <span class="card-mod-time">⏱️ 5-6 ч</span>
+            </div>
+            <h3 class="card-mod-title">Базовый Link Building</h3>
+            <div class="card-progress-bar-container">
+                <div class="card-progress-bar">
+                    <div class="card-progress-fill" id="card-progress-fill-J-08" style="width: 0%"></div>
+                </div>
+                <span class="card-progress-text" id="card-progress-text-J-08">0% пройдено</span>
+            </div>
+            <a href="J-08_Link_Building.html" class="btn-secondary btn-card-learn">Изучать модуль</a>
+        </div>
+        
+                </div>
+            </div>
+
+            <div class="dashboard-side-col">
+                <div class="info-widget welcome-widget">
+                    <h4>Начало работы</h4>
+                    <p>Этот портал создан для удобного самостоятельного обучения. Каждый модуль содержит подробную теорию, глоссарий для запоминания терминов и интерактивные чек-листы проверки знаний.</p>
+                    <p>Отмечайте изученные темы галочками внутри каждого модуля — система автоматически запомнит ваш прогресс!</p>
+                </div>
+
+                <div class="info-widget stats-widget">
+                    <h4>Статистика курса</h4>
+                    <div class="stat-row">
+                        <span class="stat-label">Всего модулей:</span>
+                        <span class="stat-val">8 модулей</span>
+                    </div>
+                    <div class="stat-row">
+                        <span class="stat-label">Время теории:</span>
+                        <span class="stat-val">~40-48 часов</span>
+                    </div>
+                    <div class="stat-row">
+                        <span class="stat-label">Степень освоения:</span>
+                        <span class="stat-val" id="stats-total-checked">0 из 0 чек-поинтов</span>
+                    </div>
+                </div>
+                
+                <div class="info-widget practice-widget">
+                    <h4>Практический блок</h4>
+                    <p>Теория бесполезна без реальной практики. После прочтения каждого модуля переходите к практическим заданиям:</p>
+                    <a href="../Practice/Junior_Practice.md" class="btn-primary btn-block text-center">Открыть практику Junior &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+            </main>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

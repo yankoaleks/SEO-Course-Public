@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Панель обучения SEO Middle — Интерактивный Справочник</title>
+    <meta name="description" content="Главная панель обучения курса SEO Junior. Начните обучение прямо сейчас: 8 подробных модулей теории с интерактивным отслеживанием прогресса.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-layout">
+        <aside class="app-sidebar">
+            <div class="sidebar-logo"><h3>Middle SEO Курс</h3><span class="logo-sub">9 Модулей теории</span></div><nav class="sidebar-nav"><a href="index.html" class="sidebar-link active"><span class="link-icon">📊</span> <span class="link-text">Дашборд курса</span></a><div class="nav-divider">МОДУЛИ</div>
+        <a href="M-01_Технический_аудит.html" class="sidebar-link " data-module-id="M-01">
+            <span class="link-icon-num">M-01</span>
+            <div class="link-details">
+                <span class="link-title">Технический аудит</span>
+                <div class="link-meta">
+                    <span class="link-time">⏱️ 8-10 ч</span>
+                    <span class="link-progress-badge" id="badge-M-01">0%</span>
+                </div>
+            </div>
+        </a>
+        
+        <a href="M-02_Семантика_и_структура.html" class="sidebar-link " data-module-id="M-02">
+            <span class="link-icon-num">M-02</span>
+            <div class="link-details">
+                <span class="link-title">Семантика и структура</span>
+                <div class="link-meta">
+                    <span class="link-time">⏱️ 8-10 ч</span>
+                    <span class="link-progress-badge" id="badge-M-02">0%</span>
+                </div>
+            </div>
+        </a>
+        
+        <a href="M-03_Контент_стратегия.html" class="sidebar-link " data-module-id="M-03">
+            <span class="link-icon-num">M-03</span>
+            <div class="link-details">
+                <span class="link-title">Контент-стратегия</span>
+                <div class="link-meta">
+                    <span class="link-time">⏱️ 6-8 ч</span>
+                    <span class="link-progress-badge" id="badge-M-03">0%</span>
+                </div>
+            </div>
+        </a>
+        
+        <a href="M-04_Аналитика_и_отчётность.html" class="sidebar-link " data-module-id="M-04">
+            <span class="link-icon-num">M-04</span>
+            <div class="link-details">
+                <span class="link-title">Аналитика и отчетность</span>
+                <div class="link-meta">
+                    <span class="link-time">⏱️ 6-8 ч</span>
+                    <span class="link-progress-badge" id="badge-M-04">0%</span>
+                </div>
+            </div>
+        </a>
+        
+        <a href="M-05_Python_SQL.html" class="sidebar-link " data-module-id="M-05">
+            <span class="link-icon-num">M-05</span>
+            <div class="link-details">
+                <span class="link-title">Python и SQL для SEO</span>
+                <div class="link-meta">
+                    <span class="link-time">⏱️ 10-12 ч</span>
+                    <span class="link-progress-badge" id="badge-M-05">0%</span>
+                </div>
+            </div>
+        </a>
+        
+        <a href="M-06_Link_Building_Digital_PR.html" class="sidebar-link " data-module-id="M-06">
+            <span class="link-icon-num">M-06</span>
+            <div class="link-details">
+                <span class="link-title">Link Building & Digital PR</span>
+                <div class="link-meta">
+                    <span class="link-time">⏱️ 8-10 ч</span>
+                    <span class="link-progress-badge" id="badge-M-06">0%</span>
+                </div>
+            </div>
+        </a>
+        
+        <a href="M-07_International_Local_Ecommerce.html" class="sidebar-link " data-module-id="M-07">
+            <span class="link-icon-num">M-07</span>
+            <div class="link-details">
+                <span class="link-title">International, Local, E-com</span>
+                <div class="link-meta">
+                    <span class="link-time">⏱️ 10-12 ч</span>
+                    <span class="link-progress-badge" id="badge-M-07">0%</span>
+                </div>
+            </div>
+        </a>
+        
+        <a href="M-08_Стратегия_и_roadmap.html" class="sidebar-link " data-module-id="M-08">
+            <span class="link-icon-num">M-08</span>
+            <div class="link-details">
+                <span class="link-title">Стратегия и roadmap</span>
+                <div class="link-meta">
+                    <span class="link-time">⏱️ 8-10 ч</span>
+                    <span class="link-progress-badge" id="badge-M-08">0%</span>
+                </div>
+            </div>
+        </a>
+        
+        <a href="M-09_AI_и_автоматизация.html" class="sidebar-link " data-module-id="M-09">
+            <span class="link-icon-num">M-09</span>
+            <div class="link-details">
+                <span class="link-title">AI и автоматизация</span>
+                <div class="link-meta">
+                    <span class="link-time">⏱️ 6-8 ч</span>
+                    <span class="link-progress-badge" id="badge-M-09">0%</span>
+                </div>
+            </div>
+        </a>
+
+        <a href="M-11_GEO_AEO_LLMO.html" class="sidebar-link " data-module-id="M-11">
+            <span class="link-icon-num">M-11</span>
+            <div class="link-details">
+                <span class="link-title">GEO/AEO/LLMO</span>
+                <div class="link-meta">
+                    <span class="link-time">⏱️ 10-12 ч</span>
+                    <span class="link-progress-badge" id="badge-M-11">0%</span>
+                </div>
+            </div>
+        </a>
+
+        <a href="M-12_SEO_миграции.html" class="sidebar-link " data-module-id="M-12">
+            <span class="link-icon-num">M-12</span>
+            <div class="link-details">
+                <span class="link-title">SEO-миграции и редизайн</span>
+                <div class="link-meta">
+                    <span class="link-time">⏱️ 10-12 ч</span>
+                    <span class="link-progress-badge" id="badge-M-12">0%</span>
+                </div>
+            </div>
+        </a>
+
+        <a href="M-13_Schema_Structured_Data.html" class="sidebar-link " data-module-id="M-13">
+            <span class="link-icon-num">M-13</span>
+            <div class="link-details">
+                <span class="link-title">Schema.org deep dive</span>
+                <div class="link-meta">
+                    <span class="link-time">⏱️ 10-12 ч</span>
+                    <span class="link-progress-badge" id="badge-M-13">0%</span>
+                </div>
+            </div>
+        </a>
+
+        <a href="M-14_Log_File_Analysis.html" class="sidebar-link " data-module-id="M-14">
+            <span class="link-icon-num">M-14</span>
+            <div class="link-details">
+                <span class="link-title">Log file analysis</span>
+                <div class="link-meta">
+                    <span class="link-time">⏱️ 8-10 ч</span>
+                    <span class="link-progress-badge" id="badge-M-14">0%</span>
+                </div>
+            </div>
+        </a>
+
+        <a href="M-15_Server_Hosting.html" class="sidebar-link " data-module-id="M-15">
+            <span class="link-icon-num">M-15</span>
+            <div class="link-details">
+                <span class="link-title">Серверная часть и hosting</span>
+                <div class="link-meta">
+                    <span class="link-time">⏱️ 8-10 ч</span>
+                    <span class="link-progress-badge" id="badge-M-15">0%</span>
+                </div>
+            </div>
+        </a>
+
+        <a href="M-16_Yandex_SEO.html" class="sidebar-link " data-module-id="M-16">
+            <span class="link-icon-num">M-16</span>
+            <div class="link-details">
+                <span class="link-title">Yandex SEO для RU-рынка</span>
+                <div class="link-meta">
+                    <span class="link-time">⏱️ 8-10 ч</span>
+                    <span class="link-progress-badge" id="badge-M-16">0%</span>
+                </div>
+            </div>
+        </a>
+
+        <a href="M-17_CMS_специфика.html" class="sidebar-link " data-module-id="M-17">
+            <span class="link-icon-num">M-17</span>
+            <div class="link-details">
+                <span class="link-title">CMS-специфика</span>
+                <div class="link-meta">
+                    <span class="link-time">⏱️ 10-12 ч</span>
+                    <span class="link-progress-badge" id="badge-M-17">0%</span>
+                </div>
+            </div>
+        </a>
+
+        <a href="M-18_Forecasting_Business_Case.html" class="sidebar-link " data-module-id="M-18">
+            <span class="link-icon-num">M-18</span>
+            <div class="link-details">
+                <span class="link-title">Forecasting и Business Case</span>
+                <div class="link-meta">
+                    <span class="link-time">⏱️ 6-8 ч</span>
+                    <span class="link-progress-badge" id="badge-M-18">0%</span>
+                </div>
+            </div>
+        </a>
+
+        <a href="M-19_GA4_GTM_BigQuery.html" class="sidebar-link " data-module-id="M-19">
+            <span class="link-icon-num">M-19</span>
+            <div class="link-details">
+                <span class="link-title">GA4, GTM advanced и BigQuery</span>
+                <div class="link-meta">
+                    <span class="link-time">⏱️ 8-10 ч</span>
+                    <span class="link-progress-badge" id="badge-M-19">0%</span>
+                </div>
+            </div>
+        </a>
+
+        <a href="M-20_Programmatic_SEO.html" class="sidebar-link " data-module-id="M-20">
+            <span class="link-icon-num">M-20</span>
+            <div class="link-details">
+                <span class="link-title">Programmatic SEO</span>
+                <div class="link-meta">
+                    <span class="link-time">⏱️ 6-8 ч</span>
+                    <span class="link-progress-badge" id="badge-M-20">0%</span>
+                </div>
+            </div>
+        </a>
+
+        <a href="M-21_SEO_AB_Testing.html" class="sidebar-link " data-module-id="M-21">
+            <span class="link-icon-num">M-21</span>
+            <div class="link-details">
+                <span class="link-title">SEO A/B Testing</span>
+                <div class="link-meta">
+                    <span class="link-time">⏱️ 6-8 ч</span>
+                    <span class="link-progress-badge" id="badge-M-21">0%</span>
+                </div>
+            </div>
+        </a>
+        </nav>
+    <div class="sidebar-footer">
+        <button id="theme-toggle-btn" class="theme-toggle-btn" onclick="toggleTheme()">
+            <span class="theme-icon-dark">🌙 Тёмная Slate</span>
+            <span class="theme-icon-light">☀️ Светлая Sand</span>
+        </button>
+        <div class="course-author">
+            <div class="author-avatar">SEO</div>
+            <div class="author-info">
+                <span class="author-name">Middle SEO</span>
+                <span class="author-role">Справочник</span>
+            </div>
+        </div>
+    </div>
+    
+        </aside>
+
+        <div class="main-wrapper">
+            <header class="app-header">
+                <button class="mobile-nav-toggle" id="mobile-toggle" onclick="toggleMobileSidebar()">
+                    <span></span><span></span><span></span>
+                </button>
+                <div class="header-breadcrumbs">
+                    <span class="crumb">Главная</span>
+                    <span class="crumb-separator">&rarr;</span>
+                    <span class="crumb active">Дашборд курса</span>
+                </div>
+                <div class="header-progress-container index-progress-container">
+                    <span class="progress-label">Общий прогресс курса:</span>
+                    <div class="progress-track">
+                        <div class="progress-fill" id="course-top-progress" style="width: 0%"></div>
+                    </div>
+                    <span class="progress-percent" id="course-top-percent">0%</span>
+                </div>
+            </header>
+
+            <main class="dashboard-scroll-pane">
+                
+    <div class="dashboard-container">
+        <div class="dashboard-hero">
+            <div class="hero-left">
+                <span class="hero-tag">ОБУЧАЮЩИЙ ПОРТАЛ</span>
+                <h1 class="hero-title">SEO Middle: Продвинутые стратегии</h1>
+                <p class="hero-subtitle">Систематизированное руководство по техническому SEO, Python, аналитике и линкбилдингу на продвинутом уровне. 9 учебных модулей для роста до Middle.</p>
+            </div>
+            <div class="hero-right">
+                <div class="overall-progress-circle-container">
+                    <div class="overall-progress-circle">
+                        <svg viewBox="0 0 36 36" class="circular-chart">
+                            <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                            <path class="circle" id="overall-chart-fill" stroke-dasharray="0, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                        </svg>
+                        <div class="circle-text">
+                            <span class="percent" id="overall-chart-percent">0%</span>
+                            <span class="label">Курс пройден</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="dashboard-sections-grid">
+            <div class="dashboard-main-col">
+                <h2 class="dash-section-title">Программа обучения (Middle)</h2>
+                <div class="dashboard-modules-grid">
+                    
+        <div class="module-dashboard-card" data-module-id="M-01">
+            <div class="card-header">
+                <span class="card-mod-num">M-01</span>
+                <span class="card-mod-time">⏱️ 8-10 ч</span>
+            </div>
+            <h3 class="card-mod-title">Технический аудит</h3>
+            <div class="card-progress-bar-container">
+                <div class="card-progress-bar">
+                    <div class="card-progress-fill" id="card-progress-fill-M-01" style="width: 0%"></div>
+                </div>
+                <span class="card-progress-text" id="card-progress-text-M-01">0% пройдено</span>
+            </div>
+            <a href="M-01_Технический_аудит.html" class="btn-secondary btn-card-learn">Изучать модуль</a>
+        </div>
+        
+        <div class="module-dashboard-card" data-module-id="M-02">
+            <div class="card-header">
+                <span class="card-mod-num">M-02</span>
+                <span class="card-mod-time">⏱️ 8-10 ч</span>
+            </div>
+            <h3 class="card-mod-title">Семантика и структура</h3>
+            <div class="card-progress-bar-container">
+                <div class="card-progress-bar">
+                    <div class="card-progress-fill" id="card-progress-fill-M-02" style="width: 0%"></div>
+                </div>
+                <span class="card-progress-text" id="card-progress-text-M-02">0% пройдено</span>
+            </div>
+            <a href="M-02_Семантика_и_структура.html" class="btn-secondary btn-card-learn">Изучать модуль</a>
+        </div>
+        
+        <div class="module-dashboard-card" data-module-id="M-03">
+            <div class="card-header">
+                <span class="card-mod-num">M-03</span>
+                <span class="card-mod-time">⏱️ 6-8 ч</span>
+            </div>
+            <h3 class="card-mod-title">Контент-стратегия</h3>
+            <div class="card-progress-bar-container">
+                <div class="card-progress-bar">
+                    <div class="card-progress-fill" id="card-progress-fill-M-03" style="width: 0%"></div>
+                </div>
+                <span class="card-progress-text" id="card-progress-text-M-03">0% пройдено</span>
+            </div>
+            <a href="M-03_Контент_стратегия.html" class="btn-secondary btn-card-learn">Изучать модуль</a>
+        </div>
+        
+        <div class="module-dashboard-card" data-module-id="M-04">
+            <div class="card-header">
+                <span class="card-mod-num">M-04</span>
+                <span class="card-mod-time">⏱️ 6-8 ч</span>
+            </div>
+            <h3 class="card-mod-title">Аналитика и отчетность</h3>
+            <div class="card-progress-bar-container">
+                <div class="card-progress-bar">
+                    <div class="card-progress-fill" id="card-progress-fill-M-04" style="width: 0%"></div>
+                </div>
+                <span class="card-progress-text" id="card-progress-text-M-04">0% пройдено</span>
+            </div>
+            <a href="M-04_Аналитика_и_отчётность.html" class="btn-secondary btn-card-learn">Изучать модуль</a>
+        </div>
+        
+        <div class="module-dashboard-card" data-module-id="M-05">
+            <div class="card-header">
+                <span class="card-mod-num">M-05</span>
+                <span class="card-mod-time">⏱️ 10-12 ч</span>
+            </div>
+            <h3 class="card-mod-title">Python и SQL для SEO</h3>
+            <div class="card-progress-bar-container">
+                <div class="card-progress-bar">
+                    <div class="card-progress-fill" id="card-progress-fill-M-05" style="width: 0%"></div>
+                </div>
+                <span class="card-progress-text" id="card-progress-text-M-05">0% пройдено</span>
+            </div>
+            <a href="M-05_Python_SQL.html" class="btn-secondary btn-card-learn">Изучать модуль</a>
+        </div>
+        
+        <div class="module-dashboard-card" data-module-id="M-06">
+            <div class="card-header">
+                <span class="card-mod-num">M-06</span>
+                <span class="card-mod-time">⏱️ 8-10 ч</span>
+            </div>
+            <h3 class="card-mod-title">Link Building & Digital PR</h3>
+            <div class="card-progress-bar-container">
+                <div class="card-progress-bar">
+                    <div class="card-progress-fill" id="card-progress-fill-M-06" style="width: 0%"></div>
+                </div>
+                <span class="card-progress-text" id="card-progress-text-M-06">0% пройдено</span>
+            </div>
+            <a href="M-06_Link_Building_Digital_PR.html" class="btn-secondary btn-card-learn">Изучать модуль</a>
+        </div>
+        
+        <div class="module-dashboard-card" data-module-id="M-07">
+            <div class="card-header">
+                <span class="card-mod-num">M-07</span>
+                <span class="card-mod-time">⏱️ 10-12 ч</span>
+            </div>
+            <h3 class="card-mod-title">International, Local, E-com</h3>
+            <div class="card-progress-bar-container">
+                <div class="card-progress-bar">
+                    <div class="card-progress-fill" id="card-progress-fill-M-07" style="width: 0%"></div>
+                </div>
+                <span class="card-progress-text" id="card-progress-text-M-07">0% пройдено</span>
+            </div>
+            <a href="M-07_International_Local_Ecommerce.html" class="btn-secondary btn-card-learn">Изучать модуль</a>
+        </div>
+        
+        <div class="module-dashboard-card" data-module-id="M-08">
+            <div class="card-header">
+                <span class="card-mod-num">M-08</span>
+                <span class="card-mod-time">⏱️ 8-10 ч</span>
+            </div>
+            <h3 class="card-mod-title">Стратегия и roadmap</h3>
+            <div class="card-progress-bar-container">
+                <div class="card-progress-bar">
+                    <div class="card-progress-fill" id="card-progress-fill-M-08" style="width: 0%"></div>
+                </div>
+                <span class="card-progress-text" id="card-progress-text-M-08">0% пройдено</span>
+            </div>
+            <a href="M-08_Стратегия_и_roadmap.html" class="btn-secondary btn-card-learn">Изучать модуль</a>
+        </div>
+        
+        <div class="module-dashboard-card" data-module-id="M-09">
+            <div class="card-header">
+                <span class="card-mod-num">M-09</span>
+                <span class="card-mod-time">⏱️ 6-8 ч</span>
+            </div>
+            <h3 class="card-mod-title">AI и автоматизация</h3>
+            <div class="card-progress-bar-container">
+                <div class="card-progress-bar">
+                    <div class="card-progress-fill" id="card-progress-fill-M-09" style="width: 0%"></div>
+                </div>
+                <span class="card-progress-text" id="card-progress-text-M-09">0% пройдено</span>
+            </div>
+            <a href="M-09_AI_и_автоматизация.html" class="btn-secondary btn-card-learn">Изучать модуль</a>
+        </div>
+
+        <div class="module-dashboard-card" data-module-id="M-11">
+            <div class="card-header">
+                <span class="card-mod-num">M-11</span>
+                <span class="card-mod-time">⏱️ 10-12 ч</span>
+            </div>
+            <h3 class="card-mod-title">GEO/AEO/LLMO</h3>
+            <div class="card-progress-bar-container">
+                <div class="card-progress-bar">
+                    <div class="card-progress-fill" id="card-progress-fill-M-11" style="width: 0%"></div>
+                </div>
+                <span class="card-progress-text" id="card-progress-text-M-11">0% пройдено</span>
+            </div>
+            <a href="M-11_GEO_AEO_LLMO.html" class="btn-secondary btn-card-learn">Изучать модуль</a>
+        </div>
+
+        <div class="module-dashboard-card" data-module-id="M-12">
+            <div class="card-header">
+                <span class="card-mod-num">M-12</span>
+                <span class="card-mod-time">⏱️ 10-12 ч</span>
+            </div>
+            <h3 class="card-mod-title">SEO-миграции и редизайн</h3>
+            <div class="card-progress-bar-container">
+                <div class="card-progress-bar">
+                    <div class="card-progress-fill" id="card-progress-fill-M-12" style="width: 0%"></div>
+                </div>
+                <span class="card-progress-text" id="card-progress-text-M-12">0% пройдено</span>
+            </div>
+            <a href="M-12_SEO_миграции.html" class="btn-secondary btn-card-learn">Изучать модуль</a>
+        </div>
+
+        <div class="module-dashboard-card" data-module-id="M-13">
+            <div class="card-header">
+                <span class="card-mod-num">M-13</span>
+                <span class="card-mod-time">⏱️ 10-12 ч</span>
+            </div>
+            <h3 class="card-mod-title">Schema.org deep dive</h3>
+            <div class="card-progress-bar-container">
+                <div class="card-progress-bar">
+                    <div class="card-progress-fill" id="card-progress-fill-M-13" style="width: 0%"></div>
+                </div>
+                <span class="card-progress-text" id="card-progress-text-M-13">0% пройдено</span>
+            </div>
+            <a href="M-13_Schema_Structured_Data.html" class="btn-secondary btn-card-learn">Изучать модуль</a>
+        </div>
+
+        <div class="module-dashboard-card" data-module-id="M-14">
+            <div class="card-header">
+                <span class="card-mod-num">M-14</span>
+                <span class="card-mod-time">⏱️ 8-10 ч</span>
+            </div>
+            <h3 class="card-mod-title">Log file analysis</h3>
+            <div class="card-progress-bar-container">
+                <div class="card-progress-bar">
+                    <div class="card-progress-fill" id="card-progress-fill-M-14" style="width: 0%"></div>
+                </div>
+                <span class="card-progress-text" id="card-progress-text-M-14">0% пройдено</span>
+            </div>
+            <a href="M-14_Log_File_Analysis.html" class="btn-secondary btn-card-learn">Изучать модуль</a>
+        </div>
+
+        <div class="module-dashboard-card" data-module-id="M-15">
+            <div class="card-header">
+                <span class="card-mod-num">M-15</span>
+                <span class="card-mod-time">⏱️ 8-10 ч</span>
+            </div>
+            <h3 class="card-mod-title">Серверная часть и hosting</h3>
+            <div class="card-progress-bar-container">
+                <div class="card-progress-bar">
+                    <div class="card-progress-fill" id="card-progress-fill-M-15" style="width: 0%"></div>
+                </div>
+                <span class="card-progress-text" id="card-progress-text-M-15">0% пройдено</span>
+            </div>
+            <a href="M-15_Server_Hosting.html" class="btn-secondary btn-card-learn">Изучать модуль</a>
+        </div>
+
+        <div class="module-dashboard-card" data-module-id="M-16">
+            <div class="card-header">
+                <span class="card-mod-num">M-16</span>
+                <span class="card-mod-time">⏱️ 8-10 ч</span>
+            </div>
+            <h3 class="card-mod-title">Yandex SEO для RU-рынка</h3>
+            <div class="card-progress-bar-container">
+                <div class="card-progress-bar">
+                    <div class="card-progress-fill" id="card-progress-fill-M-16" style="width: 0%"></div>
+                </div>
+                <span class="card-progress-text" id="card-progress-text-M-16">0% пройдено</span>
+            </div>
+            <a href="M-16_Yandex_SEO.html" class="btn-secondary btn-card-learn">Изучать модуль</a>
+        </div>
+
+        <div class="module-dashboard-card" data-module-id="M-17">
+            <div class="card-header">
+                <span class="card-mod-num">M-17</span>
+                <span class="card-mod-time">⏱️ 10-12 ч</span>
+            </div>
+            <h3 class="card-mod-title">CMS-специфика</h3>
+            <div class="card-progress-bar-container">
+                <div class="card-progress-bar">
+                    <div class="card-progress-fill" id="card-progress-fill-M-17" style="width: 0%"></div>
+                </div>
+                <span class="card-progress-text" id="card-progress-text-M-17">0% пройдено</span>
+            </div>
+            <a href="M-17_CMS_специфика.html" class="btn-secondary btn-card-learn">Изучать модуль</a>
+        </div>
+
+        <div class="module-dashboard-card" data-module-id="M-18">
+            <div class="card-header">
+                <span class="card-mod-num">M-18</span>
+                <span class="card-mod-time">⏱️ 6-8 ч</span>
+            </div>
+            <h3 class="card-mod-title">Forecasting и Business Case</h3>
+            <div class="card-progress-bar-container">
+                <div class="card-progress-bar">
+                    <div class="card-progress-fill" id="card-progress-fill-M-18" style="width: 0%"></div>
+                </div>
+                <span class="card-progress-text" id="card-progress-text-M-18">0% пройдено</span>
+            </div>
+            <a href="M-18_Forecasting_Business_Case.html" class="btn-secondary btn-card-learn">Изучать модуль</a>
+        </div>
+
+        <div class="module-dashboard-card" data-module-id="M-19">
+            <div class="card-header">
+                <span class="card-mod-num">M-19</span>
+                <span class="card-mod-time">⏱️ 8-10 ч</span>
+            </div>
+            <h3 class="card-mod-title">GA4, GTM advanced и BigQuery</h3>
+            <div class="card-progress-bar-container">
+                <div class="card-progress-bar">
+                    <div class="card-progress-fill" id="card-progress-fill-M-19" style="width: 0%"></div>
+                </div>
+                <span class="card-progress-text" id="card-progress-text-M-19">0% пройдено</span>
+            </div>
+            <a href="M-19_GA4_GTM_BigQuery.html" class="btn-secondary btn-card-learn">Изучать модуль</a>
+        </div>
+
+        <div class="module-dashboard-card" data-module-id="M-20">
+            <div class="card-header">
+                <span class="card-mod-num">M-20</span>
+                <span class="card-mod-time">⏱️ 6-8 ч</span>
+            </div>
+            <h3 class="card-mod-title">Programmatic SEO</h3>
+            <div class="card-progress-bar-container">
+                <div class="card-progress-bar">
+                    <div class="card-progress-fill" id="card-progress-fill-M-20" style="width: 0%"></div>
+                </div>
+                <span class="card-progress-text" id="card-progress-text-M-20">0% пройдено</span>
+            </div>
+            <a href="M-20_Programmatic_SEO.html" class="btn-secondary btn-card-learn">Изучать модуль</a>
+        </div>
+
+        <div class="module-dashboard-card" data-module-id="M-21">
+            <div class="card-header">
+                <span class="card-mod-num">M-21</span>
+                <span class="card-mod-time">⏱️ 6-8 ч</span>
+            </div>
+            <h3 class="card-mod-title">SEO A/B Testing</h3>
+            <div class="card-progress-bar-container">
+                <div class="card-progress-bar">
+                    <div class="card-progress-fill" id="card-progress-fill-M-21" style="width: 0%"></div>
+                </div>
+                <span class="card-progress-text" id="card-progress-text-M-21">0% пройдено</span>
+            </div>
+            <a href="M-21_SEO_AB_Testing.html" class="btn-secondary btn-card-learn">Изучать модуль</a>
+        </div>
+
+                </div>
+            </div>
+
+            <div class="dashboard-side-col">
+                <div class="info-widget welcome-widget">
+                    <h4>Начало работы</h4>
+                    <p>Этот портал создан для удобного самостоятельного обучения. Каждый модуль содержит подробную теорию, глоссарий для запоминания терминов и интерактивные чек-листы проверки знаний.</p>
+                    <p>Отмечайте изученные темы галочками внутри каждого модуля — система автоматически запомнит ваш прогресс!</p>
+                </div>
+
+                <div class="info-widget stats-widget">
+                    <h4>Статистика курса</h4>
+                    <div class="stat-row">
+                        <span class="stat-label">Всего модулей:</span>
+                        <span class="stat-val">9 модулей</span>
+                    </div>
+                    <div class="stat-row">
+                        <span class="stat-label">Время теории:</span>
+                        <span class="stat-val">~70-80 часов</span>
+                    </div>
+                    <div class="stat-row">
+                        <span class="stat-label">Степень освоения:</span>
+                        <span class="stat-val" id="stats-total-checked">0 из 0 чек-поинтов</span>
+                    </div>
+                </div>
+                
+                <div class="info-widget practice-widget">
+                    <h4>Практический блок</h4>
+                    <p>Теория бесполезна без реальной практики. После прочтения каждого модуля переходите к практическим заданиям:</p>
+                    <a href="../Practice/Middle_Practice.md" class="btn-primary btn-block text-center">Открыть практику Middle &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+            </main>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

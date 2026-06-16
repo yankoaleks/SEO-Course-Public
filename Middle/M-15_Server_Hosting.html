@@ -1,0 +1,1435 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Модуль M-15: Серверная часть и hosting — Middle SEO</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+    <div class="app-layout">
+        <aside class="app-sidebar">
+            <div class="sidebar-logo"><h3>SEO Курс</h3><span class="logo-sub">Junior • Middle • Senior</span></div><nav class="sidebar-nav"><a href="../index.html" class="sidebar-link "><span class="link-icon">📊</span> <span class="link-text">Дашборд курса</span></a><div class="nav-divider">JUNIOR МОДУЛИ</div>
+            <a href="../Junior/Pre-Junior_Основы_Интернета.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Junior</span>
+            </a>
+            <div class="nav-divider">MIDDLE МОДУЛИ</div>
+                <a href="../Middle/M-01_Технический_аудит.html" class="sidebar-link " data-module-id="M-01">
+                    <span class="link-icon-num">M-01</span>
+                    <div class="link-details">
+                        <span class="link-title">Технический аудит</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-10 ч</span>
+                            <span class="link-progress-badge" id="badge-M-01">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-02_Семантика_и_структура.html" class="sidebar-link " data-module-id="M-02">
+                    <span class="link-icon-num">M-02</span>
+                    <div class="link-details">
+                        <span class="link-title">Семантика и структура</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-02">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-03_Контент_стратегия.html" class="sidebar-link " data-module-id="M-03">
+                    <span class="link-icon-num">M-03</span>
+                    <div class="link-details">
+                        <span class="link-title">Контент-стратегия</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-03">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-04_Аналитика_и_отчётность.html" class="sidebar-link " data-module-id="M-04">
+                    <span class="link-icon-num">M-04</span>
+                    <div class="link-details">
+                        <span class="link-title">Аналитика и отчётность</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-7 ч</span>
+                            <span class="link-progress-badge" id="badge-M-04">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-05_Python_SQL.html" class="sidebar-link " data-module-id="M-05">
+                    <span class="link-icon-num">M-05</span>
+                    <div class="link-details">
+                        <span class="link-title">Python и SQL</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-10 ч</span>
+                            <span class="link-progress-badge" id="badge-M-05">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-06_Link_Building_Digital_PR.html" class="sidebar-link " data-module-id="M-06">
+                    <span class="link-icon-num">M-06</span>
+                    <div class="link-details">
+                        <span class="link-title">Link Building и Digital PR</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-06">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-07_International_Local_Ecommerce.html" class="sidebar-link " data-module-id="M-07">
+                    <span class="link-icon-num">M-07</span>
+                    <div class="link-details">
+                        <span class="link-title">International, Local, E-commerce</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-12 ч</span>
+                            <span class="link-progress-badge" id="badge-M-07">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-08_Стратегия_и_roadmap.html" class="sidebar-link " data-module-id="M-08">
+                    <span class="link-icon-num">M-08</span>
+                    <div class="link-details">
+                        <span class="link-title">Стратегия и roadmap</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-7 ч</span>
+                            <span class="link-progress-badge" id="badge-M-08">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-09_AI_и_автоматизация.html" class="sidebar-link " data-module-id="M-09">
+                    <span class="link-icon-num">M-09</span>
+                    <div class="link-details">
+                        <span class="link-title">AI и автоматизация</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 4-6 ч</span>
+                            <span class="link-progress-badge" id="badge-M-09">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-10_Ecommerce_SEO.html" class="sidebar-link " data-module-id="M-10">
+                    <span class="link-icon-num">M-10</span>
+                    <div class="link-details">
+                        <span class="link-title">Ecommerce SEO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-10">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-11_GEO_AEO_LLMO.html" class="sidebar-link " data-module-id="M-11">
+                    <span class="link-icon-num">M-11</span>
+                    <div class="link-details">
+                        <span class="link-title">GEO/AEO/LLMO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 10-12 ч</span>
+                            <span class="link-progress-badge" id="badge-M-11">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-12_SEO_миграции.html" class="sidebar-link " data-module-id="M-12">
+                    <span class="link-icon-num">M-12</span>
+                    <div class="link-details">
+                        <span class="link-title">SEO-миграции и редизайн</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 10-12 ч</span>
+                            <span class="link-progress-badge" id="badge-M-12">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-13_Schema_Structured_Data.html" class="sidebar-link " data-module-id="M-13">
+                    <span class="link-icon-num">M-13</span>
+                    <div class="link-details">
+                        <span class="link-title">Schema.org deep dive</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 10-12 ч</span>
+                            <span class="link-progress-badge" id="badge-M-13">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-14_Log_File_Analysis.html" class="sidebar-link " data-module-id="M-14">
+                    <span class="link-icon-num">M-14</span>
+                    <div class="link-details">
+                        <span class="link-title">Log file analysis</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-10 ч</span>
+                            <span class="link-progress-badge" id="badge-M-14">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-15_Server_Hosting.html" class="sidebar-link active" data-module-id="M-15">
+                    <span class="link-icon-num">M-15</span>
+                    <div class="link-details">
+                        <span class="link-title">Серверная часть и hosting</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-10 ч</span>
+                            <span class="link-progress-badge" id="badge-M-15">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-16_Bing_SEO.html" class="sidebar-link " data-module-id="M-16">
+                    <span class="link-icon-num">M-16</span>
+                    <div class="link-details">
+                        <span class="link-title">Bing SEO + Webmaster Tools</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-16">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-17_CMS_специфика.html" class="sidebar-link " data-module-id="M-17">
+                    <span class="link-icon-num">M-17</span>
+                    <div class="link-details">
+                        <span class="link-title">CMS-специфика</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 10-12 ч</span>
+                            <span class="link-progress-badge" id="badge-M-17">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-18_Forecasting_Business_Case.html" class="sidebar-link " data-module-id="M-18">
+                    <span class="link-icon-num">M-18</span>
+                    <div class="link-details">
+                        <span class="link-title">Forecasting и Business Case</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-18">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-19_GA4_GTM_BigQuery.html" class="sidebar-link " data-module-id="M-19">
+                    <span class="link-icon-num">M-19</span>
+                    <div class="link-details">
+                        <span class="link-title">GA4, GTM advanced и BigQuery</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-10 ч</span>
+                            <span class="link-progress-badge" id="badge-M-19">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-20_Programmatic_SEO.html" class="sidebar-link " data-module-id="M-20">
+                    <span class="link-icon-num">M-20</span>
+                    <div class="link-details">
+                        <span class="link-title">Programmatic SEO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-20">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-21_SEO_AB_Testing.html" class="sidebar-link " data-module-id="M-21">
+                    <span class="link-icon-num">M-21</span>
+                    <div class="link-details">
+                        <span class="link-title">SEO A/B Testing</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-21">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-22_Video_SEO_YouTube.html" class="sidebar-link " data-module-id="M-22">
+                    <span class="link-icon-num">M-22</span>
+                    <div class="link-details">
+                        <span class="link-title">Video SEO + YouTube</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 7-9 ч</span>
+                            <span class="link-progress-badge" id="badge-M-22">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-23_Image_SEO_Advanced.html" class="sidebar-link " data-module-id="M-23">
+                    <span class="link-icon-num">M-23</span>
+                    <div class="link-details">
+                        <span class="link-title">Image SEO Advanced</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-23">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-24_News_SEO_Discover.html" class="sidebar-link " data-module-id="M-24">
+                    <span class="link-icon-num">M-24</span>
+                    <div class="link-details">
+                        <span class="link-title">News SEO + Discover</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-24">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-25_Accessibility_SEO.html" class="sidebar-link " data-module-id="M-25">
+                    <span class="link-icon-num">M-25</span>
+                    <div class="link-details">
+                        <span class="link-title">Accessibility SEO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 6-8 ч</span>
+                            <span class="link-progress-badge" id="badge-M-25">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-26_SaaS_SEO_Playbook.html" class="sidebar-link " data-module-id="M-26">
+                    <span class="link-icon-num">M-26</span>
+                    <div class="link-details">
+                        <span class="link-title">SaaS SEO Playbook</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 8-10 ч</span>
+                            <span class="link-progress-badge" id="badge-M-26">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-27_App_SEO_ASO.html" class="sidebar-link " data-module-id="M-27">
+                    <span class="link-icon-num">M-27</span>
+                    <div class="link-details">
+                        <span class="link-title">App SEO (ASO)</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-6 ч</span>
+                            <span class="link-progress-badge" id="badge-M-27">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-28_Brand_SERP.html" class="sidebar-link " data-module-id="M-28">
+                    <span class="link-icon-num">M-28</span>
+                    <div class="link-details">
+                        <span class="link-title">Brand SERP</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 4-5 ч</span>
+                            <span class="link-progress-badge" id="badge-M-28">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-29_Legal_Compliance.html" class="sidebar-link " data-module-id="M-29">
+                    <span class="link-icon-num">M-29</span>
+                    <div class="link-details">
+                        <span class="link-title">Legal & Compliance</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-6 ч</span>
+                            <span class="link-progress-badge" id="badge-M-29">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-30_SEO_Workflow_PM.html" class="sidebar-link " data-module-id="M-30">
+                    <span class="link-icon-num">M-30</span>
+                    <div class="link-details">
+                        <span class="link-title">SEO Workflow & PM</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 5-6 ч</span>
+                            <span class="link-progress-badge" id="badge-M-30">0%</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="../Middle/M-Capstone_Middle_SEO.html" class="sidebar-link " data-module-id="M-Capstone">
+                    <span class="link-icon-num">M-Capstone</span>
+                    <div class="link-details">
+                        <span class="link-title">Capstone: Middle SEO</span>
+                        <div class="link-meta">
+                            <span class="link-time">⏱️ 20-30 ч</span>
+                            <span class="link-progress-badge" id="badge-M-Capstone">0%</span>
+                        </div>
+                    </div>
+                </a>
+                <div class="nav-divider">SENIOR МОДУЛИ</div>
+            <a href="../Senior/S-01_Переход_от_специалиста_к_лидеру.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Senior</span>
+            </a>
+            <div class="nav-divider">PRACTICE МОДУЛИ</div>
+            <a href="../Practice/Junior_Practice.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Practice</span>
+            </a>
+            <div class="nav-divider">TOOLS МОДУЛИ</div>
+            <a href="../Tools/Python_Scripts.html" class="sidebar-link" style="opacity: 0.8;">
+                <span class="link-icon">📁</span>
+                <span class="link-text">Открыть раздел Tools</span>
+            </a>
+            </nav>
+    <div class="sidebar-footer">
+        <button id="theme-toggle-btn" class="theme-toggle-btn" onclick="toggleTheme()">
+            <span class="theme-icon-dark">🌙 Тёмная тема</span>
+            <span class="theme-icon-light">☀️ Светлая тема Apple</span>
+        </button>
+    </div>
+    
+        </aside>
+        <div class="main-wrapper">
+                        <header class="app-header">
+                <button class="mobile-nav-toggle" id="mobile-toggle" onclick="toggleMobileSidebar()">
+                    <span></span><span></span><span></span>
+                </button>
+                <div class="header-breadcrumbs">
+                    <a href="../index.html" class="crumb-link">Главная</a> <span class="crumb-separator">/</span>
+                    <span class="crumb">Middle</span> <span class="crumb-separator">/</span>
+                    <span class="crumb active">Серверная часть и hosting</span>
+                </div>
+                
+                <div class="header-search-container">
+                    <input type="text" id="global-search" placeholder="Поиск по курсу..." autocomplete="off">
+                    <div id="search-results" class="search-results-dropdown hidden"></div>
+                </div>
+
+                <button class="theme-toggle" id="theme-toggle" onclick="toggleTheme()" aria-label="Сменить тему">
+                    <span class="theme-icon light-icon">🌙</span>
+                    <span class="theme-icon dark-icon">☀️</span>
+                </button>
+            </header>
+            <div class="content-layout">
+                <main class="reading-pane">
+                    <article class="module-content">
+                        <h1 class="main-title">Модуль M-15: Серверная часть и hosting для SEO</h1>
+
+<p><strong>Уровень:</strong> SEO Middle</p>
+<p><strong>Блок:</strong> Часть 2, Месяц 10</p>
+<p><strong>Время изучения:</strong> ~8–10 часов</p>
+
+<hr class="section-divider">
+
+<h2 id="goal" class="section-title goal-title"><span class="section-icon">🎯</span> Цель модуля</h2>
+
+<p>Освоить серверную инфраструктуру с точки зрения SEO: понимать HTTP-протокол, заголовки ответа, конфигурацию nginx/.htaccess для редиректов и canonical, работу с CDN (Cloudflare, Fastly), Edge SEO через Workers, базовую безопасность (HSTS, CORS) и geo-targeting. Уметь говорить с devops на одном языке и закрывать SEO-задачи на уровне сервера, а не CMS.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-1" class="section-title"><span class="section-number">1.</span> HTTP/HTTPS/HTTP/2/HTTP/3 — что важно для SEO</h2>
+
+<h3 class="subsection-title">Эволюция протокола</h3>
+
+<div class="table-container"><table><thead><tr><th>Протокол</th><th>Год</th><th>Особенности</th><th>Влияние на SEO</th></tr></thead><tbody><tr><td>HTTP/1.0</td><td>1996</td><td>Один запрос — одно соединение</td><td>Устарел, не используется</td></tr><tr><td>HTTP/1.1</td><td>1997</td><td>Persistent connections, pipelining</td><td>Базовый, работает везде</td></tr><tr><td>HTTPS (SSL/TLS)</td><td>2000+</td><td>Шифрование</td><td>Ranking signal с 2014</td></tr><tr><td><strong>HTTP/2</strong></td><td>2015</td><td>Multiplexing, header compression, server push</td><td>Минимум для современного сайта</td></tr><tr><td><strong>HTTP/3 (QUIC)</strong></td><td>2022</td><td>UDP вместо TCP, быстрее на mobile</td><td>Преимущество в Core Web Vitals</td></tr></tbody></table></div>
+
+<h3 class="subsection-title">Проверка протокола</h3>
+
+<p><strong>В браузере (DevTools):</strong></p>
+<ul class="content-list">
+<li>Chrome DevTools → Network → Protocol column</li>
+<li>Видите: h2 = HTTP/2, h3 = HTTP/3, http/1.1 = HTTP/1.1</li>
+
+</ul>
+<p><strong>Через CLI:</strong></p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">BASH</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-bash">curl -I --http2 https://example.com
+curl -I --http3 https://example.com</code></pre></div>
+
+<p><strong>Online-инструменты:</strong></p>
+<ul class="content-list">
+<li>https://http2.pro/check</li>
+<li>https://http3check.net/</li>
+
+</ul>
+<h3 class="subsection-title">Почему HTTP/2+ важен для SEO</h3>
+
+<p><strong>Core Web Vitals:</strong></p>
+<ul class="content-list">
+<li>Multiplexing → одновременная загрузка ресурсов → быстрее LCP</li>
+<li>Header compression → меньше overhead → быстрее TTFB</li>
+<li>Server Push (HTTP/2) или Early Hints (HTTP/3) → preload критичных ресурсов</li>
+
+</ul>
+<p><strong>Crawl efficiency:</strong></p>
+<p>Googlebot поддерживает HTTP/2 с 2020. Сайт на HTTP/2 = больше URL сканируется за то же время.</p>
+
+<p><strong>Рекомендация Middle:</strong> в 2026 году минимум HTTP/2. HTTP/3 — преимущество для mobile-heavy сайтов.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-2" class="section-title"><span class="section-number">2.</span> Ключевые HTTP-заголовки для SEO</h2>
+
+<h3 class="subsection-title">Response headers и их SEO-значение</h3>
+
+<div class="table-container"><table><thead><tr><th>Заголовок</th><th>Назначение</th><th>SEO-критичность</th></tr></thead><tbody><tr><td><strong>Cache-Control</strong></td><td>Кэширование браузером</td><td>🔴 Влияет на LCP, repeat visits</td></tr><tr><td><strong>ETag / Last-Modified</strong></td><td>Conditional requests</td><td>🔴 Экономит Crawl Budget (304)</td></tr><tr><td><strong>X-Robots-Tag</strong></td><td>Альтернатива meta robots</td><td>🔴 Контроль индексации не-HTML</td></tr><tr><td><strong>Vary</strong></td><td>Различия по User-Agent / Accept-Encoding</td><td>🟠 Mobile / language signaling</td></tr><tr><td><strong>Content-Encoding</strong></td><td>Compression (gzip, brotli)</td><td>🟠 Page speed</td></tr><tr><td><strong>Content-Language</strong></td><td>Язык содержимого</td><td>🟠 International SEO</td></tr><tr><td><strong>Link</strong></td><td>Preload, hreflang в headers</td><td>🟠 Performance + i18n</td></tr><tr><td><strong>Strict-Transport-Security (HSTS)</strong></td><td>Принудительный HTTPS</td><td>🟡 Security signal</td></tr><tr><td><strong>Content-Security-Policy</strong></td><td>CSP rules</td><td>🟢 Security, indirect SEO</td></tr><tr><td><strong>Referrer-Policy</strong></td><td>Контроль referrer</td><td>🟢 Privacy</td></tr></tbody></table></div>
+
+<h3 class="subsection-title">Cache-Control в деталях</h3>
+
+<p><strong>Базовая правильная политика:</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-"># Для HTML страниц
+Cache-Control: public, max-age=300, s-maxage=3600, must-revalidate
+
+# Для статики с хешем в имени (image.abc123.png)
+Cache-Control: public, max-age=31536000, immutable
+
+# Для API
+Cache-Control: no-store
+
+# Для динамичного контента с авторизацией
+Cache-Control: private, no-cache</code></pre></div>
+
+<p><strong>Объяснение директив:</strong></p>
+<ul class="content-list">
+<li>`public` — может кэшировать любой кеш (CDN, proxy)</li>
+<li>`private` — только браузер</li>
+<li>`max-age=N` — время жизни в секундах</li>
+<li>`s-maxage=N` — время жизни для shared caches (CDN)</li>
+<li>`immutable` — никогда не перепроверять (для версионированных файлов)</li>
+<li>`must-revalidate` — проверять перед использованием просроченного</li>
+<li>`no-cache` — каждый раз спрашивать у сервера</li>
+<li>`no-store` — вообще не кэшировать</li>
+
+</ul>
+<h3 class="subsection-title">X-Robots-Tag — мощнее, чем meta robots</h3>
+
+<p><strong>meta robots работает только для HTML. X-Robots-Tag — для ВСЕГО.</strong></p>
+
+<p><strong>Применения:</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">NGINX</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-nginx"># Запрет индексации всех PDF
+location ~* \.pdf$ {
+    add_header X-Robots-Tag "noindex, follow" always;
+}
+
+# Запрет индексации staging
+location / {
+    add_header X-Robots-Tag "noindex, nofollow" always;
+}
+
+# Запрет конкретного типа контента
+location /private-docs/ {
+    add_header X-Robots-Tag "noindex" always;
+}
+
+# Запрет индексации изображений
+location ~* \.(jpg|jpeg|png|gif|webp)$ {
+    add_header X-Robots-Tag "noindex" always;
+}</code></pre></div>
+
+<p><strong>Apache (.htaccess):</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">APACHE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-apache">&lt;FilesMatch "\.(pdf|doc|xls)$"&gt;
+    Header set X-Robots-Tag "noindex, nofollow"
+&lt;/FilesMatch&gt;</code></pre></div>
+
+<h3 class="subsection-title">Vary header: критично для mobile/desktop</h3>
+
+<p>Если разные версии сайта для разных User-Agent:</p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">Vary: User-Agent</code></pre></div>
+
+<p>Это говорит Google: «у меня может быть разный контент для разных ботов». Без этого может быть путаница с mobile-first индексацией.</p>
+
+<p>Если используете компрессию:</p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">Vary: Accept-Encoding</code></pre></div>
+
+<p>Если хотите Multi-language через Accept-Language:</p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">Vary: Accept-Language</code></pre></div>
+
+<h3 class="subsection-title">Link header для hreflang (альтернатива HTML)</h3>
+
+<p>Для не-HTML страниц (PDF, изображения), hreflang через HTML невозможен. Решение — Link header:</p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">Link: &lt;https://example.com/en/page.pdf&gt;; rel="alternate"; hreflang="en",
+      &lt;https://example.com/ru/page.pdf&gt;; rel="alternate"; hreflang="ru",
+      &lt;https://example.com/page.pdf&gt;; rel="alternate"; hreflang="x-default"</code></pre></div>
+
+<h3 class="subsection-title">HSTS — принудительный HTTPS</h3>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">CODE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-">Strict-Transport-Security: max-age=31536000; includeSubDomains; preload</code></pre></div>
+
+<ul class="content-list">
+<li>`max-age=31536000` — 1 год</li>
+<li>`includeSubDomains` — применить ко всем поддоменам</li>
+<li>`preload` — попасть в HSTS preload list браузеров</li>
+
+</ul>
+<p>После включения HSTS клиент будет автоматически использовать HTTPS, даже если ввели HTTP.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-3" class="section-title"><span class="section-number">3.</span> nginx-конфигурация для SEO</h2>
+
+<h3 class="subsection-title">Базовый server block</h3>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">NGINX</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-nginx">server {
+    listen 80;
+    listen [::]:80;
+    server_name example.com www.example.com;
+
+    # 1. HTTP → HTTPS redirect
+    return 301 https://example.com$request_uri;
+}
+
+server {
+    listen 443 ssl http2;
+    listen [::]:443 ssl http2;
+    server_name www.example.com;
+
+    # 2. www → non-www redirect
+    return 301 https://example.com$request_uri;
+}
+
+server {
+    listen 443 ssl http2;
+    listen [::]:443 ssl http2;
+    server_name example.com;
+
+    # 3. SSL config
+    ssl_certificate /etc/letsencrypt/live/example.com/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/example.com/privkey.pem;
+    ssl_protocols TLSv1.2 TLSv1.3;
+    ssl_prefer_server_ciphers off;
+
+    # 4. HSTS
+    add_header Strict-Transport-Security "max-age=31536000; includeSubDomains; preload" always;
+
+    # 5. Security headers
+    add_header X-Frame-Options "SAMEORIGIN" always;
+    add_header X-Content-Type-Options "nosniff" always;
+    add_header Referrer-Policy "strict-origin-when-cross-origin" always;
+
+    # 6. Compression
+    gzip on;
+    gzip_vary on;
+    gzip_min_length 1024;
+    gzip_types text/plain text/css text/xml text/javascript
+               application/javascript application/json application/xml+rss
+               application/xml application/atom+xml image/svg+xml;
+    brotli on;
+    brotli_types text/plain text/css application/javascript application/json;
+
+    # 7. Cache static assets
+    location ~* \.(jpg|jpeg|png|gif|webp|svg|woff2|css|js)$ {
+        expires 1y;
+        add_header Cache-Control "public, immutable" always;
+        access_log off;
+    }
+
+    # 8. HTML pages
+    location / {
+        expires 5m;
+        add_header Cache-Control "public, max-age=300, s-maxage=3600, must-revalidate" always;
+        try_files $uri $uri/ /index.html;
+    }
+
+    # 9. Block bad bots (опционально)
+    if ($http_user_agent ~* (AhrefsBot|SemrushBot)) {
+        return 429;  # NB: только если хотите блочить
+    }
+
+    # 10. robots.txt и sitemap
+    location = /robots.txt {
+        access_log off;
+        log_not_found off;
+    }
+
+    location = /sitemap.xml {
+        access_log off;
+    }
+}</code></pre></div>
+
+<h3 class="subsection-title">Редиректы в nginx</h3>
+
+<p><strong>Простой редирект:</strong></p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">NGINX</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-nginx">location /old-page {
+    return 301 /new-page;
+}</code></pre></div>
+
+<p><strong>Регулярка:</strong></p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">NGINX</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-nginx">location ~ ^/blog/(\d{4})/(\d{2})/(.+)$ {
+    return 301 /articles/$3;
+}</code></pre></div>
+
+<p><strong>Массовые редиректы из map (тысячи URL):</strong></p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">NGINX</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-nginx">map $request_uri $redirect_url {
+    /old-page-1     /new-page-1;
+    /old-page-2     /new-page-2;
+    # ... ещё 10,000 строк
+}
+
+server {
+    # ...
+    if ($redirect_url) {
+        return 301 $redirect_url;
+    }
+}</code></pre></div>
+
+<p><strong>Генерация map из CSV:</strong></p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">PYTHON</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-python">import pandas as pd
+
+df = pd.read_csv('url_mapping.csv')
+with open('/etc/nginx/redirects.map', 'w') as f:
+    for _, row in df.iterrows():
+        f.write(f"{row['old_url']:60} {row['new_url']};\n")</code></pre></div>
+
+<h3 class="subsection-title">Trailing slash handling</h3>
+
+<p><strong>Один вариант (с слешем):</strong></p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">NGINX</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-nginx">rewrite ^(.+[^/])$ $1/ permanent;</code></pre></div>
+
+<p><strong>Один вариант (без слеша):</strong></p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">NGINX</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-nginx">rewrite ^/(.*)/$ /$1 permanent;</code></pre></div>
+
+<p><strong>Главное:</strong> Выберите ОДИН вариант для всего сайта. Дубли по trailing slash — частая SEO-ошибка.</p>
+
+<h3 class="subsection-title">Обработка query parameters</h3>
+
+<p><strong>Запрет индексации параметров сортировки/фильтров:</strong></p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">NGINX</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-nginx"># Установка X-Robots-Tag noindex для URL с параметрами sort, order
+location / {
+    if ($args ~* "sort=|order=|view=") {
+        add_header X-Robots-Tag "noindex, follow" always;
+    }
+    try_files $uri $uri/ /index.html;
+}</code></pre></div>
+
+<p><strong>Удаление query params для canonical (если URL должен быть чистым):</strong></p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">NGINX</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-nginx">if ($args) {
+    return 301 $scheme://$host$uri;
+}</code></pre></div>
+
+<hr class="section-divider">
+
+<h2 id="section-4" class="section-title"><span class="section-number">4.</span> .htaccess (Apache) для shared hosting</h2>
+
+<p>Если у вас shared hosting (Bitrix, WordPress на cPanel), доступ к nginx может отсутствовать. Альтернатива — `.htaccess`.</p>
+
+<h3 class="subsection-title">Базовый .htaccess для SEO</h3>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">APACHE</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-apache"># Включить mod_rewrite
+RewriteEngine On
+
+# 1. HTTP → HTTPS
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# 2. www → non-www
+RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+RewriteRule ^(.*)$ https://%1/$1 [L,R=301]
+
+# 3. Trailing slash добавление
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_URI} !(.*)/$
+RewriteRule ^(.*)$ /$1/ [L,R=301]
+
+# 4. Кэширование
+&lt;IfModule mod_expires.c&gt;
+    ExpiresActive On
+    ExpiresByType image/jpeg "access plus 1 year"
+    ExpiresByType image/png "access plus 1 year"
+    ExpiresByType image/webp "access plus 1 year"
+    ExpiresByType text/css "access plus 1 month"
+    ExpiresByType application/javascript "access plus 1 month"
+    ExpiresByType text/html "access plus 5 minutes"
+&lt;/IfModule&gt;
+
+# 5. Сжатие
+&lt;IfModule mod_deflate.c&gt;
+    AddOutputFilterByType DEFLATE text/html text/css application/javascript
+                                  application/json text/xml application/xml
+&lt;/IfModule&gt;
+
+# 6. Security headers
+&lt;IfModule mod_headers.c&gt;
+    Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains" env=HTTPS
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+&lt;/IfModule&gt;
+
+# 7. Запрет индексации PDF
+&lt;FilesMatch "\.pdf$"&gt;
+    Header set X-Robots-Tag "noindex, follow"
+&lt;/FilesMatch&gt;
+
+# 8. Custom 404
+ErrorDocument 404 /404.html
+
+# 9. Массовые редиректы
+Redirect 301 /old-page-1 /new-page-1
+Redirect 301 /old-page-2 /new-page-2</code></pre></div>
+
+<h3 class="subsection-title">.htaccess антипаттерны</h3>
+
+<p>❌ Дублирующие RewriteRule (теряется логика)</p>
+<p>❌ Цепочки редиректов (HTTP → HTTPS → www → ...)</p>
+<p>❌ R=302 вместо R=301</p>
+<p>❌ Отсутствие `[L]` flag (бесконечные циклы)</p>
+<p>❌ Огромный .htaccess (&gt;10K строк) — выносите в nginx или DB</p>
+
+<hr class="section-divider">
+
+<h2 id="section-5" class="section-title"><span class="section-number">5.</span> CDN: Cloudflare и Fastly для SEO</h2>
+
+<h3 class="subsection-title">Зачем CDN</h3>
+
+<div class="table-container"><table><thead><tr><th>Преимущество</th><th>SEO-эффект</th></tr></thead><tbody><tr><td>Скорость для глобальных пользователей</td><td>Лучше Core Web Vitals</td></tr><tr><td>DDoS защита</td><td>Сайт не падает</td></tr><tr><td>HTTP/3 поддержка</td><td>Mobile preferred</td></tr><tr><td>Edge caching</td><td>Меньше нагрузка на сервер</td></tr><tr><td>Image optimization</td><td>Меньше LCP</td></tr><tr><td>Brotli compression</td><td>Меньше payload</td></tr><tr><td>Bot management</td><td>Защита от scraping</td></tr></tbody></table></div>
+
+<h3 class="subsection-title">Cloudflare для SEO: must-have настройки</h3>
+
+<p><strong>1. SSL/TLS → Full (Strict)</strong></p>
+<ul class="content-list">
+<li>HSTS включён</li>
+<li>TLS 1.2+ only</li>
+
+</ul>
+<p><strong>2. Speed → Auto Minify</strong></p>
+<ul class="content-list">
+<li>HTML, CSS, JS — включить</li>
+
+</ul>
+<p><strong>3. Speed → Brotli</strong></p>
+<ul class="content-list">
+<li>Включить (меньше payload, чем gzip)</li>
+
+</ul>
+<p><strong>4. Speed → Mirage / Polish</strong></p>
+<ul class="content-list">
+<li>Mirage: lazy load images</li>
+<li>Polish: оптимизация изображений (Lossy для WebP)</li>
+
+</ul>
+<p><strong>5. Caching → Configuration → Browser Cache TTL</strong></p>
+<ul class="content-list">
+<li>Установить «Respect Existing Headers» (если у вас правильные Cache-Control в origin)</li>
+
+</ul>
+<p><strong>6. Caching → Cache Rules</strong></p>
+<ul class="content-list">
+<li>Cache HTML pages с short TTL (5 min)</li>
+<li>Cache static assets с long TTL (1 year)</li>
+<li>Cache /sitemap.xml: 1h</li>
+
+</ul>
+<p><strong>7. Rules → Page Rules (или Cache Rules)</strong></p>
+<ul class="content-list">
+<li>Bypass cache для wp-admin, /api/, /checkout</li>
+<li>Cache Everything для /blog/*</li>
+
+</ul>
+<p><strong>8. Network → HTTP/3 (QUIC)</strong></p>
+<ul class="content-list">
+<li>Включить</li>
+
+</ul>
+<p><strong>9. Network → 0-RTT Connection Resumption</strong></p>
+<ul class="content-list">
+<li>Включить (для HTTPS speed)</li>
+
+</ul>
+<p><strong>10. Network → Pseudo IPv4</strong></p>
+<ul class="content-list">
+<li>На уровне «Add Header» если есть проблемы с IPv4-only хостами</li>
+
+</ul>
+<h3 class="subsection-title">Cloudflare настройки, которые могут сломать SEO</h3>
+
+<p>❌ <strong>Bot Fight Mode</strong> — может блочить Googlebot если плохо настроен</p>
+<p>❌ <strong>Rocket Loader</strong> — может ломать JS (особенно tracking коды)</p>
+<p>❌ <strong>Hotlink Protection</strong> — может ломать Image Search</p>
+<p>❌ <strong>Always Online</strong> — может показывать устаревшую версию страницы Google</p>
+<p>❌ <strong>Mirage без proxied origin</strong> — может конфликтовать с WebP</p>
+
+<h3 class="subsection-title">Fastly для enterprise</h3>
+
+<p>Fastly даёт больше контроля через VCL:</p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">VCL</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-vcl">sub vcl_recv {
+    # Force HTTPS
+    if (req.http.X-Forwarded-Proto != "https") {
+        return (synth(301));
+    }
+
+    # Remove trailing slash
+    if (req.url ~ "(.+)/$") {
+        set req.url = regsub(req.url, "/$", "");
+        return (synth(301));
+    }
+
+    # Strip tracking params for cache key
+    set req.url = regsuball(req.url, "(\?|&amp;)(utm_[^=]*|gclid|fbclid)=[^&amp;]*", "");
+}
+
+sub vcl_deliver {
+    # X-Robots-Tag для PDF
+    if (req.url ~ "\.pdf$") {
+        set resp.http.X-Robots-Tag = "noindex, follow";
+    }
+}</code></pre></div>
+
+<hr class="section-divider">
+
+<h2 id="section-6" class="section-title"><span class="section-number">6.</span> Edge SEO: Cloudflare Workers / Fastly Compute</h2>
+
+<h3 class="subsection-title">Что такое Edge SEO</h3>
+
+<p><strong>Edge SEO</strong> = выполнение SEO-задач на edge (CDN), а не в origin.</p>
+
+<p><strong>Зачем:</strong></p>
+<ol class="content-list numbered-list">
+<li>Изменение HTML без доступа к origin (полезно для legacy CMS)</li>
+<li>A/B тесты Title без deploy</li>
+<li>Динамические редиректы из БД</li>
+<li>На лету генерация Schema markup</li>
+<li>Trim non-essential JS для рендера</li>
+
+</ol>
+<h3 class="subsection-title">Cloudflare Worker: пример Title rewrite</h3>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">JAVASCRIPT</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-javascript">addEventListener('fetch', event =&gt; {
+  event.respondWith(handleRequest(event.request))
+})
+
+async function handleRequest(request) {
+  const response = await fetch(request)
+  const url = new URL(request.url)
+
+  // Apply only to HTML
+  const contentType = response.headers.get('content-type') || ''
+  if (!contentType.includes('text/html')) {
+    return response
+  }
+
+  // Title rewrite для product страниц
+  if (url.pathname.startsWith('/product/')) {
+    return new HTMLRewriter()
+      .on('title', {
+        element(el) {
+          el.setInnerContent(rewriteTitle(url.pathname))
+        }
+      })
+      .on('meta[name="description"]', {
+        element(el) {
+          el.setAttribute('content', generateDescription(url.pathname))
+        }
+      })
+      .transform(response)
+  }
+
+  return response
+}
+
+function rewriteTitle(path) {
+  const productSlug = path.split('/').pop()
+  return `${productSlug.replace(/-/g, ' ')} — купить с доставкой | Acme`
+}</code></pre></div>
+
+<h3 class="subsection-title">Cloudflare Worker: Schema injection</h3>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">JAVASCRIPT</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-javascript">async function handleRequest(request) {
+  const response = await fetch(request)
+  const url = new URL(request.url)
+
+  if (url.pathname.startsWith('/article/')) {
+    const articleSchema = await generateArticleSchema(url.pathname)
+    const schemaScript = `&lt;script type="application/ld+json"&gt;${JSON.stringify(articleSchema)}&lt;/script&gt;`
+
+    return new HTMLRewriter()
+      .on('head', {
+        element(el) {
+          el.append(schemaScript, { html: true })
+        }
+      })
+      .transform(response)
+  }
+
+  return response
+}</code></pre></div>
+
+<h3 class="subsection-title">Cloudflare Worker: динамические редиректы</h3>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">JAVASCRIPT</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-javascript">addEventListener('fetch', event =&gt; {
+  event.respondWith(handleRequest(event.request))
+})
+
+const REDIRECTS = {
+  '/old-page-1': '/new-page-1',
+  '/old-page-2': '/new-page-2',
+  // или загружаем из KV / D1 для тысяч редиректов
+}
+
+async function handleRequest(request) {
+  const url = new URL(request.url)
+  const target = REDIRECTS[url.pathname] || await REDIRECTS_KV.get(url.pathname)
+
+  if (target) {
+    return Response.redirect(`${url.origin}${target}`, 301)
+  }
+
+  return fetch(request)
+}</code></pre></div>
+
+<h3 class="subsection-title">Когда не использовать Edge SEO</h3>
+
+<ul class="content-list">
+<li>Когда origin доступен и dev-команда есть → лучше делать в origin</li>
+<li>Когда нужен жёсткий контроль версионирования (Edge скрипты деплоятся отдельно)</li>
+<li>При высокой нагрузке (Edge скрипты добавляют 5-20ms на каждый запрос)</li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="section-7" class="section-title"><span class="section-number">7.</span> Geo-targeting и server-side i18n</h2>
+
+<h3 class="subsection-title">Геотаргетинг через IP</h3>
+
+<p><strong>На уровне nginx (с GeoIP2 модулем):</strong></p>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">NGINX</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-nginx">http {
+    geoip2 /usr/share/geoip2/GeoLite2-Country.mmdb {
+        auto_reload 5m;
+        $geoip2_country_code default=US source=$remote_addr country iso_code;
+    }
+}
+
+server {
+    location / {
+        # Редирект европейских пользователей на /eu/ версию
+        if ($geoip2_country_code ~ "DE|FR|ES|IT|NL") {
+            rewrite ^/$ /eu/ redirect;
+        }
+    }
+}</code></pre></div>
+
+<p><strong>⚠️ Важно для SEO:</strong></p>
+<ul class="content-list">
+<li>Googlebot обычно из USA. Если редиректите по IP, Google увидит только US-версию.</li>
+<li>Решение: НЕ редиректить ботов, а только пользователей.</li>
+
+</ul>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">NGINX</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-nginx">if ($http_user_agent ~* (Googlebot|Bingbot)) {
+    set $is_bot 1;
+}
+
+if ($is_bot != 1) {
+    if ($geoip2_country_code = "DE") {
+        rewrite ^/$ /de/ redirect;
+    }
+}</code></pre></div>
+
+<p><strong>Лучший подход:</strong></p>
+<ul class="content-list">
+<li>Не редиректить, а показывать banner: «Перейти на немецкую версию?»</li>
+<li>Использовать hreflang для signaling Google</li>
+<li>Дать пользователю выбор</li>
+
+</ul>
+<h3 class="subsection-title">Cloudflare Workers для geo-detection</h3>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">JAVASCRIPT</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-javascript">async function handleRequest(request) {
+  const country = request.cf.country  // ISO код страны
+  const url = new URL(request.url)
+
+  // Banner injection для разных стран
+  if (country === 'DE' &amp;&amp; url.pathname === '/') {
+    const response = await fetch(request)
+    return new HTMLRewriter()
+      .on('body', {
+        element(el) {
+          el.prepend(`&lt;div class="locale-banner"&gt;Eine deutsche Version dieser Seite ist &lt;a href="/de/"&gt;verfügbar&lt;/a&gt;&lt;/div&gt;`, { html: true })
+        }
+      })
+      .transform(response)
+  }
+
+  return fetch(request)
+}</code></pre></div>
+
+<hr class="section-divider">
+
+<h2 id="section-8" class="section-title"><span class="section-number">8.</span> Server-side rendering (SSR) для SPA</h2>
+
+<h3 class="subsection-title">Проблема CSR (Client-Side Rendering)</h3>
+
+<p>React/Vue/Angular SPA по умолчанию:</p>
+<ul class="content-list">
+<li>HTML почти пустой (`&lt;div id="root"&gt;&lt;/div&gt;`)</li>
+<li>Контент рендерится в браузере JS</li>
+<li>Googlebot выполняет JS, но с задержкой (вторая wave рендера)</li>
+<li>LCP плохой (нужно сначала загрузить JS, потом отрисовать)</li>
+
+</ul>
+<h3 class="subsection-title">Решения</h3>
+
+<p><strong>1. SSR (Server-Side Rendering)</strong></p>
+<p>Сервер генерирует полный HTML для каждого запроса.</p>
+<ul class="content-list">
+<li>Next.js (React), Nuxt (Vue), Angular Universal</li>
+<li>Хорошо для SEO, средне для performance (TTFB больше)</li>
+
+</ul>
+<p><strong>2. SSG (Static Site Generation)</strong></p>
+<p>HTML генерируется при сборке, не на каждый запрос.</p>
+<ul class="content-list">
+<li>Next.js (getStaticProps), Gatsby, Hugo, Eleventy</li>
+<li>Лучшее SEO, лучший performance, но нет real-time данных</li>
+
+</ul>
+<p><strong>3. ISR (Incremental Static Regeneration)</strong></p>
+<p>SSG + revalidation каждые N секунд.</p>
+<ul class="content-list">
+<li>Next.js (revalidate option)</li>
+<li>Гибрид SSG и SSR</li>
+
+</ul>
+<p><strong>4. Streaming SSR</strong></p>
+<p>HTML отправляется по частям, важный контент — первым.</p>
+<ul class="content-list">
+<li>React 18, Next.js 13+</li>
+<li>Лучший TTFB при SSR</li>
+
+</ul>
+<p><strong>5. Hybrid (по типам страниц)</strong></p>
+<p>Категории/товары — SSG/ISR. Поиск/корзина — SSR/CSR.</p>
+
+<h3 class="subsection-title">Конфигурация nginx для Next.js SSR</h3>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">NGINX</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-nginx">upstream nextjs_upstream {
+    server localhost:3000;
+}
+
+server {
+    listen 443 ssl http2;
+    server_name example.com;
+
+    location /_next/static {
+        proxy_cache my_cache;
+        proxy_pass http://nextjs_upstream;
+        proxy_cache_valid 60m;
+        add_header X-Cache-Status $upstream_cache_status;
+    }
+
+    location / {
+        proxy_pass http://nextjs_upstream;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+        proxy_cache my_cache;
+        proxy_cache_valid 200 5m;
+    }
+}</code></pre></div>
+
+<hr class="section-divider">
+
+<h2 id="section-9" class="section-title"><span class="section-number">9.</span> Практический кейс: оптимизация TTFB и LCP</h2>
+
+<h3 class="subsection-title">Контекст</h3>
+
+<p><strong>Сайт:</strong> Wordpress блог о маркетинге</p>
+<p><strong>Размер:</strong> 1,200 статей, 480K сессий/мес</p>
+<p><strong>Проблема:</strong> Core Web Vitals: LCP 3.8s, TTFB 1.2s. Сайт «Poor» в PageSpeed Insights.</p>
+
+<h3 class="subsection-title">Аудит</h3>
+
+<p><strong>Текущий стек:</strong></p>
+<ul class="content-list">
+<li>WordPress на shared hosting (Hetzner cPanel)</li>
+<li>nginx (но без HTTP/2!)</li>
+<li>Нет CDN</li>
+<li>Нет page caching на сервере</li>
+<li>Изображения в JPG (без WebP)</li>
+<li>Скрипты грузятся синхронно в `&lt;head&gt;`</li>
+
+</ul>
+<h3 class="subsection-title">План оптимизации</h3>
+
+<p><strong>Шаг 1: Включение HTTP/2 + Brotli</strong></p>
+
+<p>Обновили nginx конфиг:</p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">NGINX</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-nginx">listen 443 ssl http2;
+brotli on;
+brotli_types text/html text/css application/javascript;</code></pre></div>
+
+<p>Эффект: TTFB 1.2s → 0.9s</p>
+
+<p><strong>Шаг 2: Cloudflare CDN</strong></p>
+
+<p>Подключили Cloudflare (free tier):</p>
+<ul class="content-list">
+<li>Page Rule: Cache Everything на /blog/*</li>
+<li>Brotli compression</li>
+<li>HTTP/3 enabled</li>
+<li>Auto Minify HTML/CSS/JS</li>
+
+</ul>
+<p>Эффект: TTFB 0.9s → 0.3s (для cached), 0.6s (для uncached)</p>
+
+<p><strong>Шаг 3: Cache plugin для WordPress</strong></p>
+
+<p>Установили WP Rocket с:</p>
+<ul class="content-list">
+<li>Page cache</li>
+<li>Lazy load images</li>
+<li>Critical CSS</li>
+<li>Database optimization</li>
+
+</ul>
+<p>Эффект: LCP 3.8s → 2.4s</p>
+
+<p><strong>Шаг 4: Image optimization</strong></p>
+
+<ul class="content-list">
+<li>Установили ShortPixel plugin</li>
+<li>Все JPG → WebP с fallback</li>
+<li>srcset для responsive images</li>
+<li>LCP image preload через Cloudflare Worker</li>
+
+</ul>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">JAVASCRIPT</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-javascript">// Cloudflare Worker
+async function handleRequest(request) {
+  const response = await fetch(request)
+  return new HTMLRewriter()
+    .on('head', {
+      element(el) {
+        el.append('&lt;link rel="preload" as="image" href="/hero.webp" fetchpriority="high"&gt;', { html: true })
+      }
+    })
+    .transform(response)
+}</code></pre></div>
+
+<p>Эффект: LCP 2.4s → 1.6s</p>
+
+<p><strong>Шаг 5: JavaScript optimization</strong></p>
+
+<ul class="content-list">
+<li>Defer / async для не-критичных скриптов</li>
+<li>Remove unused plugins</li>
+<li>GTM → server-side tagging</li>
+
+</ul>
+<p>Эффект: LCP 1.6s → 1.4s, INP 280ms → 120ms</p>
+
+<p><strong>Шаг 6: Server-side cache</strong></p>
+
+<p>Установили nginx FastCGI cache (для logged-out users):</p>
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">NGINX</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-nginx">fastcgi_cache_path /var/cache/nginx/fastcgi levels=1:2 keys_zone=WORDPRESS:100m inactive=60m;
+fastcgi_cache_key "$scheme$request_method$host$request_uri";
+
+location ~ \.php$ {
+    fastcgi_cache WORDPRESS;
+    fastcgi_cache_valid 200 60m;
+    fastcgi_cache_use_stale error timeout updating http_500;
+    # ... rest
+}</code></pre></div>
+
+<p>Эффект: TTFB cached page: 0.3s → 0.08s</p>
+
+<h3 class="subsection-title">Результаты</h3>
+
+<div class="table-container"><table><thead><tr><th>Метрика</th><th>До</th><th>После</th><th>Δ</th></tr></thead><tbody><tr><td>TTFB (uncached)</td><td>1.2s</td><td>0.4s</td><td><strong>-67%</strong></td></tr><tr><td>TTFB (cached)</td><td>n/a</td><td>0.08s</td><td>—</td></tr><tr><td>LCP</td><td>3.8s</td><td>1.4s</td><td><strong>-63%</strong></td></tr><tr><td>INP</td><td>280ms</td><td>120ms</td><td><strong>-57%</strong></td></tr><tr><td>CLS</td><td>0.15</td><td>0.04</td><td><strong>-73%</strong></td></tr><tr><td>PageSpeed Mobile</td><td>38</td><td>92</td><td><strong>+142%</strong></td></tr><tr><td>Bounce rate</td><td>62%</td><td>41%</td><td><strong>-34%</strong></td></tr><tr><td>Organic sessions</td><td>480K</td><td>612K</td><td><strong>+27.5%</strong></td></tr></tbody></table></div>
+
+<p><strong>ROI:</strong> Затраты — $89/мес (Cloudflare Pro + WP Rocket) + 40 часов работы. Прирост трафика +132K сессий/мес → +$8K доп. revenue. Payback: 2 недели.</p>
+
+<hr class="section-divider">
+
+<h2 id="section-10" class="section-title"><span class="section-number">10.</span> Безопасность как SEO-фактор</h2>
+
+<h3 class="subsection-title">Что Google считает signals</h3>
+
+<ol class="content-list numbered-list">
+<li><strong>HTTPS</strong> — обязательно с 2014</li>
+<li><strong>No malware/phishing</strong> — Safe Browsing</li>
+<li><strong>Valid SSL</strong> — проверка expiration, chain trust</li>
+<li><strong>No mixed content</strong> — все ресурсы по HTTPS</li>
+
+</ol>
+<h3 class="subsection-title">Что мониторить</h3>
+
+<div class="table-container"><table><thead><tr><th>Сервис</th><th>Что показывает</th></tr></thead><tbody><tr><td><strong>Google Safe Browsing API</strong></td><td>Помечен ли сайт как malware</td></tr><tr><td><strong>GSC → Security & Manual Actions</strong></td><td>Действия Google</td></tr><tr><td><strong>SSL Labs (ssllabs.com)</strong></td><td>SSL grade (целевой: A или A+)</td></tr><tr><td><strong>securityheaders.com</strong></td><td>Оценка security headers</td></tr><tr><td><strong>Mozilla Observatory</strong></td><td>Оценка общей security</td></tr></tbody></table></div>
+
+<h3 class="subsection-title">Полный set security headers (целевая конфигурация)</h3>
+
+<div class="code-wrapper"><div class="code-header"><span class="code-lang">NGINX</span><button class="copy-code-btn" onclick="copyCode(this)">Копировать</button></div><pre><code class="language-nginx">add_header Strict-Transport-Security "max-age=31536000; includeSubDomains; preload" always;
+add_header X-Frame-Options "SAMEORIGIN" always;
+add_header X-Content-Type-Options "nosniff" always;
+add_header Referrer-Policy "strict-origin-when-cross-origin" always;
+add_header Permissions-Policy "geolocation=(), microphone=(), camera=()" always;
+add_header Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com" always;
+add_header Cross-Origin-Opener-Policy "same-origin" always;
+add_header Cross-Origin-Resource-Policy "same-origin" always;</code></pre></div>
+
+<hr class="section-divider">
+
+<h2 id="glossary" class="section-title glossary-title"><span class="section-icon">📚</span> Ключевые понятия (Глоссарий)</h2>
+
+<ul class="content-list">
+<li><strong>HTTP/2 / HTTP/3</strong> — современные версии HTTP-протокола с multiplexing, header compression.</li>
+<li><strong>TLS / SSL</strong> — протокол шифрования для HTTPS.</li>
+<li><strong>HSTS (Strict-Transport-Security)</strong> — заголовок принудительного HTTPS.</li>
+<li><strong>TTFB (Time To First Byte)</strong> — время до первого байта ответа от сервера.</li>
+<li><strong>Cache-Control</strong> — заголовок управления кэшированием браузером и CDN.</li>
+<li><strong>ETag / Last-Modified</strong> — заголовки для conditional requests (304 Not Modified).</li>
+<li><strong>X-Robots-Tag</strong> — HTTP-альтернатива meta robots, работает для всех типов файлов.</li>
+<li><strong>Vary</strong> — указывает кэшу различия по User-Agent / Accept-Encoding.</li>
+<li><strong>CDN (Content Delivery Network)</strong> — Cloudflare, Fastly, CloudFront — глобальная сеть кэширования.</li>
+<li><strong>Edge SEO</strong> — выполнение SEO-задач на edge (CDN), не в origin.</li>
+<li><strong>Cloudflare Workers / Fastly Compute</strong> — серверы edge для JS-кода.</li>
+<li><strong>SSR (Server-Side Rendering)</strong> — рендер HTML на сервере.</li>
+<li><strong>SSG (Static Site Generation)</strong> — генерация HTML при сборке.</li>
+<li><strong>ISR (Incremental Static Regeneration)</strong> — гибрид SSR+SSG с revalidation.</li>
+<li><strong>CSR (Client-Side Rendering)</strong> — рендер в браузере (плохо для SEO).</li>
+<li><strong>GeoIP</strong> — определение геолокации по IP.</li>
+<li><strong>nginx / Apache</strong> — веб-серверы.</li>
+<li><strong>.htaccess</strong> — конфиг Apache на уровне директории.</li>
+<li><strong>mod_rewrite</strong> — модуль Apache для URL rewriting.</li>
+<li><strong>Map directive</strong> — nginx-конструкция для массовых редиректов.</li>
+<li><strong>Brotli</strong> — алгоритм сжатия (лучше gzip).</li>
+<li><strong>Critical CSS</strong> — минимальный CSS для first paint, инлайнится в head.</li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="checklist" class="section-title checklist-title"><span class="section-icon">✓</span> Чек-лист знаний модуля</h2>
+
+<ul class="content-list">
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-15-19574" class="checklist-checkbox" > <span class="checklist-text">Я понимаю разницу HTTP/1.1, HTTP/2, HTTP/3 и их SEO-эффект.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-15-51992" class="checklist-checkbox" > <span class="checklist-text">Я могу настроить Cache-Control правильно для разных типов файлов.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-15-54483" class="checklist-checkbox" > <span class="checklist-text">Я знаю 5+ HTTP-заголовков, влияющих на SEO.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-15-83277" class="checklist-checkbox" > <span class="checklist-text">Я могу написать базовый nginx server block с HTTPS, HSTS, gzip, redirects.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-15-1728" class="checklist-checkbox" > <span class="checklist-text">Я могу настроить массовые редиректы через map в nginx.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-15-15747" class="checklist-checkbox" > <span class="checklist-text">Я могу писать .htaccess для Apache shared hosting.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-15-47751" class="checklist-checkbox" > <span class="checklist-text">Я понимаю Cloudflare must-have настройки для SEO.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-15-8276" class="checklist-checkbox" > <span class="checklist-text">Я знаю Cloudflare настройки, которые могут СЛОМАТЬ SEO.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-15-52385" class="checklist-checkbox" > <span class="checklist-text">Я могу написать Cloudflare Worker для Title rewrite или Schema injection.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-15-180" class="checklist-checkbox" > <span class="checklist-text">Я понимаю Edge SEO и когда его использовать.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-15-29476" class="checklist-checkbox" > <span class="checklist-text">Я знаю разницу SSR/SSG/ISR/CSR и могу рекомендовать стек.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-15-86623" class="checklist-checkbox" > <span class="checklist-text">Я могу настроить geo-targeting без вреда для SEO.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-15-13402" class="checklist-checkbox" > <span class="checklist-text">Я могу провести оптимизацию TTFB и LCP на уровне сервера.</span></label></li>
+<li class="checklist-item"><label class="checklist-label"><input type="checkbox" id="chk-M-15-24852" class="checklist-checkbox" > <span class="checklist-text">Я понимаю security headers и могу проверить через SSL Labs / SecurityHeaders.</span></label></li>
+
+</ul>
+<hr class="section-divider">
+
+<h2 id="questions" class="section-title questions-title"><span class="section-icon">❓</span> Контрольные вопросы</h2>
+
+<ol class="content-list numbered-list">
+<li>Чем HTTP/2 отличается от HTTP/1.1 в контексте SEO?</li>
+<li>Как правильно настроить Cache-Control для HTML, статики и API?</li>
+<li>Что такое X-Robots-Tag и для чего он нужен (если есть meta robots)?</li>
+<li>Когда нужен Vary header? Какие 3 типичных значения?</li>
+<li>Как настроить HSTS правильно? Что значит preload?</li>
+<li>Опишите nginx server block с базовыми SEO-настройками.</li>
+<li>Как реализовать массовые редиректы (10K+) в nginx? Что не работает на большом объёме?</li>
+<li>Чем .htaccess отличается от nginx config? Когда какой использовать?</li>
+<li>Какие 5 Cloudflare настроек обязательны для SEO?</li>
+<li>Какие 3 Cloudflare настройки могут СЛОМАТЬ SEO?</li>
+<li>Опишите архитектуру Cloudflare Worker для Title rewrite.</li>
+<li>Что такое Edge SEO и когда его НЕ нужно использовать?</li>
+<li>SSR vs SSG vs ISR vs CSR — кратко плюсы и минусы каждого.</li>
+<li>Почему геотаргетинг по IP может сломать SEO?</li>
+<li>Как настроить geo-redirect, не сломав индексацию Googlebot?</li>
+<li>Что такое Critical CSS и как его внедрить?</li>
+<li>Какие 6 security headers нужно установить?</li>
+<li>Как замерить TTFB и где его оптимизировать?</li>
+<li>Опишите кейс оптимизации LCP с 3.8s до 1.4s.</li>
+<li>Чем Brotli лучше gzip? Когда использовать?</li>
+
+</ol>
+<hr class="section-divider">
+
+<h2 id="section-11" class="section-title"><span class="section-number">11.</span> Практические задания</h2>
+
+<h3 class="subsection-title">Задание M15.1 — nginx config audit</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Возьмите реальный сайт с доступом к nginx config.</li>
+<li>Проведите аудит по чек-листу: HTTPS, HSTS, gzip/brotli, Cache-Control, security headers.</li>
+<li>Подготовьте оптимизированный config.</li>
+<li>Применить и замерить эффект.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> До/После config + метрики (TTFB, PageSpeed).</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание M15.2 — Massive redirects через map</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Возьмите URL mapping с 1000+ редиректами.</li>
+<li>Сгенерируйте nginx map file через Python.</li>
+<li>Внедрите.</li>
+<li>Проверьте корректность через bulk-checker.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> map file + skрипт генерации + результаты проверки.</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание M15.3 — Cloudflare setup для SEO</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Подключите Cloudflare к тестовому сайту.</li>
+<li>Настройте Page Rules / Cache Rules.</li>
+<li>Включите HTTP/3, Brotli, Auto Minify.</li>
+<li>Замерьте до/после: TTFB, LCP.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Cloudflare настройки (скриншоты) + метрики.</p>
+
+<hr class="section-divider">
+
+<h3 class="subsection-title">Задание M15.4 — Cloudflare Worker для SEO-задачи</h3>
+
+<p><strong>Что делать:</strong></p>
+<ol class="content-list numbered-list">
+<li>Напишите Cloudflare Worker для одной из задач:</li>
+</ol>
+<ul class="content-list">
+<li>Title rewrite для категорий</li>
+<li>Schema injection</li>
+<li>Динамические редиректы из KV</li>
+</ul>
+<ol class="content-list numbered-list">
+<li>Деплойните на тестовом домене.</li>
+<li>Проверьте работу.</li>
+
+</ol>
+<p><strong>Артефакт:</strong> Worker code + URL для тестирования.</p>
+
+<hr class="section-divider">
+
+<h2 id="result" class="section-title result-title"><span class="section-icon">🏆</span> Результат модуля</h2>
+
+<p>Вы свободно работаете с серверной частью с точки зрения SEO. Можете настраивать nginx/Apache, понимать заголовки ответа и их влияние, использовать CDN правильно, программировать Edge SEO через Cloudflare Workers, выбирать правильный рендеринг (SSR/SSG/ISR), и оптимизировать Core Web Vitals на уровне сервера. Вы говорите с devops на одном языке и можете самостоятельно закрывать инфраструктурные SEO-задачи.</p>
+
+                    </article>
+                    <footer class="content-footer">
+                        
+        <div class="next-module-card">
+            <span class="next-label">СЛЕДУЮЩИЙ МОДУЛЬ</span>
+            <h3 class="next-title">M-16: Bing SEO + Webmaster Tools</h3>
+            <a href="M-16_Bing_SEO.html" class="btn-primary btn-next-module">Начать модуль &rarr;</a>
+        </div>
+        
+                    </footer>
+                </main>
+                <aside class="toc-pane">
+                    <div class="toc-container">
+                        <h4 class="toc-header">Содержание модуля</h4>
+                        <ul class="toc-list" id="toc-list"></ul>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </div>
+    <script src="../assets/app.js"></script>
+</body>
+</html>
